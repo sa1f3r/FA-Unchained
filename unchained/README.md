@@ -51,7 +51,7 @@ adds `INSTALL.txt` and `УСТАНОВКА.txt`, writes `install.cfg`, rewrites 
 - `fingerprints/`: per-tick world fingerprints, standard build (`.plain.fp`) and FA-Unchained (`.opt.fp`): identical.
 - `game-logs/`: in-game runs (`ui-live-*`) and the shader tour (`tour-*`).
 - `engine-stubs/`: engine functions that are still stubs, and which of them FAF 3841's scripts call.
-- `build-logs/`: the build outputs of the measured builds.
+- `compile-logs/`: the build outputs of the measured builds.
 
 ## reports/ru/
 

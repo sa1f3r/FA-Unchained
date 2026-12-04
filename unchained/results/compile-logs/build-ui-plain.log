@@ -1,0 +1,3 @@
+﻿build_ui: 284 of 284 objects to compile, 12 jobs, target x86_64-windows-gnu
+build_ui: WARNING: no dxcompiler.dll beside D:\my_games\fa-remaster\build-ui\moho64ui.exe: put one there before a map is opened
+build_ui: built D:\my_games\fa-remaster\build-ui\moho64ui.exe

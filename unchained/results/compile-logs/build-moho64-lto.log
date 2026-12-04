@@ -1,0 +1,3 @@
+﻿build_zig: 117 of 117 objects to compile, 12 jobs, target x86_64-windows-gnu
+build_zig: 5 file(s) with warnings (this build's compiled files): build-zig-lto\warnings.txt
+build_zig: built build-zig-lto\moho64.exe
