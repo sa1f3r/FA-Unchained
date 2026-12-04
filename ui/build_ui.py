@@ -30,6 +30,10 @@ with are not the ones it was compiled with (kept beside the objects, obj/flags.j
                                           compiled to bitcode (-flto), lld optimises across them at the link. Its
                                           objects go to <out>/obj-lto, so a plain and an LTO build into the same --out
                                           do not rebuild each other; every link optimises the whole program again.
+    py ui/build_ui.py --lto --pgo-use moho64.profdata
+                                          profile-guided optimisation from the engine's own profile (docs/engine-pgo.md):
+                                          the simulation and the Lua VM, which the interface compiles from the same
+                                          sources, get the engine's PGO build's code; objects in <out>/obj-lto-pgo.
     py ui/build_ui.py --gui                 Windows: the program is linked for the GUI subsystem, so a start from a
                                           shortcut or Explorer opens no console window (the packaged build is
                                           --lto --gui: ui/tools/package.py). Only the link differs: the objects are
@@ -128,14 +132,20 @@ def main():
                     "the link optimises the whole program each time, so a one-file change costs a full optimising link)")
     ap.add_argument("--gui", action="store_true", help="Windows: link for the GUI subsystem (no console window at a start from a shortcut; "
                     "the same objects, only the link differs)")
+    ap.add_argument("--pgo-use", metavar="PROFDATA", help="profile-guided optimisation from the ENGINE's merged profile (tools/build_zig.py "
+                    "--pgo-generate's training runs, docs/engine-pgo.md); with or without --lto; objects in <out>/obj-pgo or obj-lto-pgo, "
+                    "rebuilt when the profile is newer. The shared sources (src/, the Lua VM) take their counts from it; the "
+                    "interface's and the renderer's own files have none in it and compile as without a profile")
     a = ap.parse_args()
+    if a.pgo_use and not os.path.isfile(a.pgo_use):
+        sys.exit("build_ui: no profile " + a.pgo_use)
     if not a.out:  # (the profiler build in its own folder still: two whole sets of objects, no compiling again at each switch)
         a.out = os.path.join(ROOT, "build-ui-tracy" if a.tracy else "build-ui")
     target = a.target or ("x86_64-windows-gnu" if os.name == "nt" else None)
     windows = (target or "").find("windows") >= 0 or (target is None and os.name == "nt")
     tflag = ["-target", target] if target else []
     sdl = (a.sdl or not windows) and not a.headless
-    objdir = os.path.join(a.out, "obj-lto" if a.lto else "obj")
+    objdir = os.path.join(a.out, "obj" + ("-lto" if a.lto else "") + ("-pgo" if a.pgo_use else ""))
     if not a.dry_run:
         os.makedirs(objdir, exist_ok=True)
     # -mcpu=x86_64_v2, as the engine's own build has it since 2026-11-09 (tools/build_zig.py; Chris's word, the README
@@ -156,10 +166,19 @@ def main():
     # on the link line makes zig 0.16 build its own libc with LTO, which fails (lld-link: undefined symbol __SNANL), so
     # the link line gets none (lld optimises the bitcode objects all the same); and mimalloc's static.c as bitcode
     # defines std::get_new_handler a second time beside libc++abi's, so mimalloc stays a plain object.
+    # --pgo-use: as tools/build_zig.py --pgo-use (the same flags; inlining, block layout and hot/cold splitting only, no
+    # floating-point flag changes). The profile is the engine's (moho64's training runs): it names a file-local function
+    # by its source path as the compiler was given it, relative to the repository, so every file is compiled from ROOT
+    # by that relative path, as the engine's training build compiled it. A function whose code differs here (an
+    # interface-only #if) loses its counts and compiles as without a profile (-Wno-profile-instr-*).
+    pgo = (["-fprofile-use=" + os.path.abspath(a.pgo_use), "-Wno-profile-instr-unprofiled", "-Wno-profile-instr-out-of-date",
+            "-Wno-profile-instr-missing"] if a.pgo_use else [])
+
     def add(src, flags, cxx):
         obj = os.path.join(objdir, os.path.relpath(src, ROOT).replace(os.sep, "_").replace("/", "_") + ".o")
         lto = ["-flto"] if a.lto and os.path.join("third_party", "mimalloc") not in src else []
-        cmd = zig("c++" if cxx else "cc", *tflag, *common, *lto, *flags, "-c", src, "-o", obj)
+        arg = os.path.relpath(src, ROOT) if pgo else src
+        cmd = zig("c++" if cxx else "cc", *tflag, *common, *lto, *pgo, *flags, "-c", arg, "-o", obj)
         jobs.append((src, obj, cmd))
 
     std_c = ["-std=c99", "-w"]
@@ -227,11 +246,14 @@ def main():
     # a crash's "crash: build" line): this build's commit, "-dirty" with uncommitted changes. Without the build's
     # time, unlike tools/build_zig.py's: the option would then differ at every build and the object be compiled each
     # time (Flags); the exe's own time says when it was built.
-    add(os.path.join(ROOT, "src", "core", "build_stamp.cpp"), cxxflags + ['-DMOHO64_BUILD_STAMP="' + commit + ', moho64ui, x86-64-v2' + (", LTO" if a.lto else "") + '"'], True)
+    add(os.path.join(ROOT, "src", "core", "build_stamp.cpp"), cxxflags + ['-DMOHO64_BUILD_STAMP="' + commit + ', moho64ui, x86-64-v2' + (", LTO" if a.lto else "")
+                                                                         + ((", PGO " + os.path.basename(a.pgo_use)) if a.pgo_use else "") + '"'], True)
 
     newest_header = max(os.path.getmtime(h)
                         for pat in ("src/**/*.h", "src/**/*.inc", "third_party/**/*.h", "ui/**/*.h", "ui/**/*.inc", "render/*.h")
                         for h in glob.glob(os.path.join(ROOT, pat), recursive=True))
+    if a.pgo_use:  # a new profile recompiles every file
+        newest_header = max(newest_header, os.path.getmtime(a.pgo_use))
     # What to compile: an object that is not there or older than its source or the newest header (the commit's stamp:
     # when its text changes), and one compiled with other options than these (Flags).
     flags = Flags(objdir)
@@ -252,7 +274,7 @@ def main():
     failed = []
     flags.forget(todo)
     with cf.ThreadPoolExecutor(a.jobs) as ex:
-        futs = {ex.submit(subprocess.run, j[2], capture_output=True, text=True): j for j in todo}
+        futs = {ex.submit(subprocess.run, j[2], capture_output=True, text=True, cwd=ROOT): j for j in todo}
         for fu in cf.as_completed(futs):
             r, j = fu.result(), futs[fu]
             if r.returncode != 0:
