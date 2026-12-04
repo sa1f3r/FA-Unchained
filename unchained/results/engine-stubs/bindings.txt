@@ -1,0 +1,815 @@
+info: moho64ui: compiled shaders shipped with the build: none (no folder shaders_shipped beside the program)
+info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: checking D:\Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\mods
+info: checking D:\Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\maps
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\ambience.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\editor.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\lua.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\mohodata.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\moholua.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\schook.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\ultra-shields-fix', mounted as '/mods/ultra-shields-fix/'
+info: moho64ui: our mod fix /mods/ultra-shields-fix from d:\my_games\fa-remaster\mods\ultra-shields-fix
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\m28-variant', mounted as '/mods/m28-variant/'
+info: moho64ui: M28AI is our variant: d:\my_games\fa-remaster\mods\m28-variant
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\ui\data', mounted as '/moho64ui/'
+info: moho64ui: 22 search paths, 24915 files
+info: moho64ui: the game: the original game's files (no FAF version file)
+info: moho64ui: the game: mods found: 7: campaignbranch v1; chess v1; m28-variant (M28AI (FA Remastered variant) v326); nothingbuttime v1; resourcerich v1; retirement v1; ultra-shields-fix (Ultra Shields fix (FA Remastered) v1)
+info: moho64ui: built from commit fecdcf7c25db
+info: moho64ui: sound: 76 sound banks read, 71 wave banks mapped (283 MB of files), 7 streamed, 0 read whole, in 5901.4 ms
+info: adding font file /fonts/arial.ttf
+info: adding font file /fonts/arialbd.ttf
+info: adding font file /fonts/arialbi.ttf
+info: adding font file /fonts/ariali.ttf
+info: adding font file /fonts/arialn.ttf
+info: adding font file /fonts/arialnb.ttf
+info: adding font file /fonts/arialnbi.ttf
+info: adding font file /fonts/arialni.ttf
+info: adding font file /fonts/ariblk.ttf
+info: adding font file /fonts/arlrdbd.ttf
+info: adding font file /fonts/butterbe.ttf
+info: adding font file /fonts/vdub.ttf
+info: adding font file /fonts/wintermu.ttf
+info: adding font file /fonts/zeroes_3.ttf
+info: Hooked /lua/userInit.lua with /schook/lua/userInit.lua
+info: Hooked /lua/globalInit.lua with /schook/lua/globalInit.lua
+debug: Loading module '	/lua/sim/buffdefinitions.lua	'
+debug: Loading module '	/lua/sim/adjacencybuffs.lua	'
+debug: Loading module '	/lua/sim/adjacencybufffunctions.lua	'
+debug: Loading module '	/lua/sim/cheatbuffs.lua	'
+info: moho64ui: /lua/userInit.lua ok
+info: moho64ui: screen 1: 1920x1080 at 0,0, 165 pictures a second (the main one)
+debug: Loading module '	/lua/user/prefs.lua	'
+debug: Loading module '	/lua/options/optionslogic.lua	'
+debug: Loading module '	/lua/options/options.lua	'
+info: Hooked /lua/options/options.lua with /moho64ui/hook/lua/options/options.lua
+debug: Loading module '	/lua/ui/help/tooltips.lua	'
+info: Hooked /lua/ui/help/tooltips.lua with /moho64ui/hook/lua/ui/help/tooltips.lua
+debug: moho64ui: SavePreferences: no preferences file, kept in memory
+info: moho64ui: event     9.049 console remaster_look remastered
+info: moho64ui: event     9.050 console remaster_frame_rate vsync
+info: moho64ui: event     9.050 console remaster_low_latency 1
+info: moho64ui: event     9.051 console remaster_graphics_api d3d12
+info: moho64ui: event     9.051 console remaster_upscale 1
+info: moho64ui: event     9.051 console remaster_temporal_upscale 0
+info: moho64ui: event     9.051 console remaster_frame_generation 0
+info: moho64ui: event     9.052 console remaster_atmosphere 1
+info: moho64ui: event     9.052 console remaster_cloud_layout 1
+info: moho64ui: event     9.053 console remaster_storm_clouds 1
+info: moho64ui: event     9.053 console remaster_night_sky 1
+info: moho64ui: event     9.053 console remaster_haze_mist 1
+info: moho64ui: event     9.054 console remaster_soft_shadows 1
+info: moho64ui: event     9.054 console remaster_outside_shadows 1
+info: moho64ui: event     9.055 console remaster_ray_tracing 1
+info: moho64ui: event     9.055 console remaster_rich_ground 1
+info: moho64ui: event     9.055 console remaster_ground_detail 1
+info: moho64ui: event     9.056 console remaster_snow_tracks 1
+info: moho64ui: event     9.056 console remaster_weather_effects 1
+info: moho64ui: event     9.057 console remaster_season 0
+info: moho64ui: event     9.057 console remaster_water_ripples 1
+info: moho64ui: event     9.057 console remaster_ocean_glitter 1
+info: moho64ui: event     9.058 console remaster_sea_sparkle 0
+info: moho64ui: event     9.058 console remaster_shore_soak 1
+info: moho64ui: event     9.058 console remaster_land_mirror 1
+info: moho64ui: event     9.059 console remaster_water_mirror 1
+info: moho64ui: event     9.059 console remaster_effects 1
+info: moho64ui: event     9.060 console remaster_effects_quality 1
+info: moho64ui: event     9.060 console remaster_tracers 1
+info: moho64ui: event     9.060 console remaster_contrail_vapour 1
+info: moho64ui: event     9.061 console remaster_battle_effects 1
+info: moho64ui: event     9.061 console remaster_scorch 1
+info: moho64ui: event     9.062 console remaster_energy_shields 1
+info: moho64ui: event     9.062 console remaster_shield_bend 1
+info: moho64ui: event     9.062 console remaster_gateway 1
+info: moho64ui: event     9.063 console remaster_warpin_colours 1
+info: moho64ui: event     9.063 console remaster_unit_detail 1
+info: moho64ui: event     9.064 console remaster_unit_glow 0.75
+info: moho64ui: event     9.064 console remaster_lamp_colour 1
+info: moho64ui: event     9.064 console remaster_head_lamp_colour 2
+info: moho64ui: event     9.065 console remaster_hidden_outlines 1
+info: moho64ui: event     9.065 console remaster_ghost_look 1
+info: moho64ui: event     9.065 console remaster_guide 1
+info: moho64ui: event     9.066 console remaster_cloak_look 1
+info: moho64ui: event     9.066 console remaster_stealth_veil 1
+info: moho64ui: event     9.066 console remaster_wrecks_once_seen 0
+info: moho64ui: event     9.067 console remaster_wreck_poses 1
+info: moho64ui: event     9.068 console remaster_allies_pause_marks 1
+info: moho64ui: event     9.068 console remaster_photo_look 0
+info: moho64ui: event     9.069 console remaster_sharpen 0.5
+info: moho64ui: event     9.070 console remaster_lens 1
+debug: Loading module '	/lua/ui/uiutil.lua	'
+debug: Loading module '	/lua/lazyvar.lua	'
+debug: Loading module '	/lua/maui/layouthelpers.lua	'
+debug: Loading module '	/lua/maui/group.lua	'
+debug: Loading module '	/lua/maui/control.lua	'
+debug: Loading module '	/lua/maui/text.lua	'
+debug: Loading module '	/lua/maui/multilinetext.lua	'
+debug: Loading module '	/lua/maui/button.lua	'
+debug: Loading module '	/lua/maui/bitmap.lua	'
+debug: Loading module '	/lua/maui/dragger.lua	'
+debug: Loading module '	/lua/maui/edit.lua	'
+debug: Loading module '	/lua/maui/checkbox.lua	'
+debug: Loading module '	/lua/maui/scrollbar.lua	'
+debug: Loading module '	/lua/maui/cursor.lua	'
+debug: Loading module '	/lua/maui/border.lua	'
+debug: Loading module '	/lua/maui/itemlist.lua	'
+debug: Loading module '	/lua/skins/layouts.lua	'
+info: moho64ui: event     9.115 console SC_ToggleCursorClip 0
+info: moho64ui: event     9.115 console remaster_color_vision 0
+info: moho64ui: event     9.116 console ui_DrawPathPreview 0
+info: moho64ui: event     9.116 console remaster_menu_background flight
+info: moho64ui: event     9.117 console remaster_menu_sound off
+info: moho64ui: event     9.117 console cam_ZoomAmount 0.40000000596046
+info: moho64ui: event     9.117 console ui_AlwaysRenderStrategicIcons 0
+info: moho64ui: event     9.118 console ui_ScreenEdgeScrollView 1
+info: moho64ui: event     9.118 console ui_ArrowKeysScrollView 1
+info: moho64ui: event     9.119 console ui_KeyboardPanSpeed 90
+info: moho64ui: event     9.119 console ui_KeyboardPanAccelerateMultiplier 4
+info: moho64ui: event     9.119 console ui_KeyboardRotateSpeed 10
+info: moho64ui: event     9.120 console ui_KeyboardRotateAccelerateMultiplier 2
+info: moho64ui: event     9.120 console SC_SecondaryAdapter false
+info: moho64ui: event     9.121 console graphics_Fidelity 2
+info: moho64ui: event     9.121 console shadow_Fidelity 3
+info: moho64ui: event     9.122 console ren_MipSkipLevels 0
+info: moho64ui: event     9.122 console SC_CameraScaleLOD 2
+info: moho64ui: event     9.122 console ren_bloom 1
+info: moho64ui: event     9.123 console SC_AntiAliasingSamples 4
+debug: Loading module '	/lua/maui/frame.lua	'
+debug: Loading module '	/lua/ui/uimain.lua	'
+info: Hooked /lua/ui/uimain.lua with /moho64ui/hook/lua/ui/uimain.lua
+debug: Loading module '	/lua/multiplayer/onlineprovider.lua	'
+debug: Loading module '	/lua/ui/campaign/campaignmanager.lua	'
+info: Hooked /lua/ui/campaign/campaignmanager.lua with /moho64ui/hook/lua/ui/campaign/campaignmanager.lua
+debug: Loading module '	/lua/skins/skins.lua	'
+info: moho64ui: uimain.SetupUI ok
+debug: Loading module '	/lua/keymap/keynames.lua	'
+debug: Loading module '	/lua/keymap/keymapper.lua	'
+info: Hooked /lua/keymap/keymapper.lua with /moho64ui/hook/lua/keymap/keymapper.lua
+warning: ...er-rebuild\gamedata\lua.scd\lua\keymap\keymapper.lua(291): access to nonexistent global variable "GetCurrentKeyBinding"
+warning: stack traceback:
+warning:         [C]: in function `error'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\config.lua(53): in function <...-rebuild\gamedata\mohodata.scd\lua\system\config.lua:52>
+warning:         ...er-rebuild\gamedata\lua.scd\lua\keymap\keymapper.lua(291): in main chunk
+warning:         [C]: in function `doscript'
+warning:         [C]: in function `pcall'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(48): in function `import'
+debug: Loading module '	/lua/keymap/defaultkeymap.lua	'
+debug: Loading module '	/lua/ui/menus/main.lua	'
+info: Hooked /lua/ui/menus/main.lua with /moho64ui/hook/lua/ui/menus/main.lua
+debug: Loading module '	/lua/maui/effecthelpers.lua	'
+debug: Loading module '	/lua/ui/menus/menucommon.lua	'
+debug: Loading module '	/lua/ui/game/tooltip.lua	'
+debug: Loading module '	/lua/ui/maputil.lua	'
+debug: Loading module '	/lua/maui/movie.lua	'
+debug: Loading module '	/lua/mods.lua	'
+info: Hooked /lua/mods.lua with /moho64ui/hook/lua/mods.lua
+debug: Loading module '	/lua/ui/game/gamemain.lua	'
+info: Hooked /lua/ui/game/gamemain.lua with /moho64ui/hook/lua/ui/game/gamemain.lua
+debug: Loading module '	/lua/ui/game/wlduiprovider.lua	'
+debug: Loading module '	/lua/ui/game/gamecommon.lua	'
+warning: ...er-rebuild\gamedata\lua.scd\lua\ui\game\gamemain.lua(855): access to nonexistent global variable "StartupSequence"
+warning: stack traceback:
+warning:         [C]: in function `error'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\config.lua(53): in function <...-rebuild\gamedata\mohodata.scd\lua\system\config.lua:52>
+warning:         ...er-rebuild\gamedata\lua.scd\lua\ui\game\gamemain.lua(855): in main chunk
+warning:         [C]: in function `doscript'
+warning:         [C]: in function `pcall'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(48): in function `import'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(37): in function `import'
+warning:         ...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua(53): in function <...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua:50>
+warning:         [C]: in function `pcall'
+warning:         ...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua(1245): in function `CreateUI'
+warning:         ...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua(59): in function <...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua:46>
+warning: ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(37): Error importing '/lua/ui/game/gamemain.lua'
+warning: stack traceback:
+warning:         [C]: in function `error'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(52): in function `import'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\import.lua(37): in function `import'
+warning:         ...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua(53): in function <...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua:50>
+warning:         [C]: in function `pcall'
+warning:         ...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua(1245): in function `CreateUI'
+warning:         ...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua(59): in function <...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua:46>
+warning: stack traceback:
+warning:         [C]: ?
+warning:         [C]: in function `error'
+warning:         ...ander-rebuild\gamedata\lua.scd\lua\ui\menus\main.lua(1247): in function `CreateUI'
+warning:         ...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua(59): in function <...commander-rebuild\gamedata\lua.scd\lua\ui\uimain.lua:46>
+info: moho64ui: uimain.StartFrontEndUI FAILED
+info: moho64ui: long frames (over 100 ms of the interface's work): 0, the longest 0 ms
+info: moho64ui: the interface's last 71 event(s) (the program ends; times in seconds since the program started):
+info: moho64ui:   event     9.049 console remaster_look remastered
+info: moho64ui:   event     9.050 console remaster_frame_rate vsync
+info: moho64ui:   event     9.050 console remaster_low_latency 1
+info: moho64ui:   event     9.051 console remaster_graphics_api d3d12
+info: moho64ui:   event     9.051 console remaster_upscale 1
+info: moho64ui:   event     9.051 console remaster_temporal_upscale 0
+info: moho64ui:   event     9.051 console remaster_frame_generation 0
+info: moho64ui:   event     9.052 console remaster_atmosphere 1
+info: moho64ui:   event     9.052 console remaster_cloud_layout 1
+info: moho64ui:   event     9.053 console remaster_storm_clouds 1
+info: moho64ui:   event     9.053 console remaster_night_sky 1
+info: moho64ui:   event     9.053 console remaster_haze_mist 1
+info: moho64ui:   event     9.054 console remaster_soft_shadows 1
+info: moho64ui:   event     9.054 console remaster_outside_shadows 1
+info: moho64ui:   event     9.055 console remaster_ray_tracing 1
+info: moho64ui:   event     9.055 console remaster_rich_ground 1
+info: moho64ui:   event     9.055 console remaster_ground_detail 1
+info: moho64ui:   event     9.056 console remaster_snow_tracks 1
+info: moho64ui:   event     9.056 console remaster_weather_effects 1
+info: moho64ui:   event     9.057 console remaster_season 0
+info: moho64ui:   event     9.057 console remaster_water_ripples 1
+info: moho64ui:   event     9.057 console remaster_ocean_glitter 1
+info: moho64ui:   event     9.058 console remaster_sea_sparkle 0
+info: moho64ui:   event     9.058 console remaster_shore_soak 1
+info: moho64ui:   event     9.058 console remaster_land_mirror 1
+info: moho64ui:   event     9.059 console remaster_water_mirror 1
+info: moho64ui:   event     9.059 console remaster_effects 1
+info: moho64ui:   event     9.060 console remaster_effects_quality 1
+info: moho64ui:   event     9.060 console remaster_tracers 1
+info: moho64ui:   event     9.060 console remaster_contrail_vapour 1
+info: moho64ui:   event     9.061 console remaster_battle_effects 1
+info: moho64ui:   event     9.061 console remaster_scorch 1
+info: moho64ui:   event     9.062 console remaster_energy_shields 1
+info: moho64ui:   event     9.062 console remaster_shield_bend 1
+info: moho64ui:   event     9.062 console remaster_gateway 1
+info: moho64ui:   event     9.063 console remaster_warpin_colours 1
+info: moho64ui:   event     9.063 console remaster_unit_detail 1
+info: moho64ui:   event     9.064 console remaster_unit_glow 0.75
+info: moho64ui:   event     9.064 console remaster_lamp_colour 1
+info: moho64ui:   event     9.064 console remaster_head_lamp_colour 2
+info: moho64ui:   event     9.065 console remaster_hidden_outlines 1
+info: moho64ui:   event     9.065 console remaster_ghost_look 1
+info: moho64ui:   event     9.065 console remaster_guide 1
+info: moho64ui:   event     9.066 console remaster_cloak_look 1
+info: moho64ui:   event     9.066 console remaster_stealth_veil 1
+info: moho64ui:   event     9.066 console remaster_wrecks_once_seen 0
+info: moho64ui:   event     9.067 console remaster_wreck_poses 1
+info: moho64ui:   event     9.068 console remaster_allies_pause_marks 1
+info: moho64ui:   event     9.068 console remaster_photo_look 0
+info: moho64ui:   event     9.069 console remaster_sharpen 0.5
+info: moho64ui:   event     9.070 console remaster_lens 1
+info: moho64ui:   event     9.115 console SC_ToggleCursorClip 0
+info: moho64ui:   event     9.115 console remaster_color_vision 0
+info: moho64ui:   event     9.116 console ui_DrawPathPreview 0
+info: moho64ui:   event     9.116 console remaster_menu_background flight
+info: moho64ui:   event     9.117 console remaster_menu_sound off
+info: moho64ui:   event     9.117 console cam_ZoomAmount 0.40000000596046
+info: moho64ui:   event     9.117 console ui_AlwaysRenderStrategicIcons 0
+info: moho64ui:   event     9.118 console ui_ScreenEdgeScrollView 1
+info: moho64ui:   event     9.118 console ui_ArrowKeysScrollView 1
+info: moho64ui:   event     9.119 console ui_KeyboardPanSpeed 90
+info: moho64ui:   event     9.119 console ui_KeyboardPanAccelerateMultiplier 4
+info: moho64ui:   event     9.119 console ui_KeyboardRotateSpeed 10
+info: moho64ui:   event     9.120 console ui_KeyboardRotateAccelerateMultiplier 2
+info: moho64ui:   event     9.120 console SC_SecondaryAdapter false
+info: moho64ui:   event     9.121 console graphics_Fidelity 2
+info: moho64ui:   event     9.121 console shadow_Fidelity 3
+info: moho64ui:   event     9.122 console ren_MipSkipLevels 0
+info: moho64ui:   event     9.122 console SC_CameraScaleLOD 2
+info: moho64ui:   event     9.122 console ren_bloom 1
+info: moho64ui:   event     9.123 console SC_AntiAliasingSamples 4
+info: moho64ui: binding stub  AITarget
+info: moho64ui: binding built Basename
+info: moho64ui: binding built BeginLoggingStats
+info: moho64ui: binding built BlueprintLoaderUpdateProgress
+info: moho64ui: binding built CreatePrefetchSet
+info: moho64ui: binding built CurrentThread
+info: moho64ui: binding built Dirname
+info: moho64ui: binding built DiskFindFiles
+info: moho64ui: binding built DiskGetFileInfo
+info: moho64ui: binding built DiskToLocal
+info: moho64ui: binding built EndLoggingStats
+info: moho64ui: binding stub  EntityCategoryEmpty
+info: moho64ui: binding stub  EntityCategoryGetUnitList
+info: moho64ui: binding built EnumColorNames
+info: moho64ui: binding built EulerToQuaternion
+info: moho64ui: binding built FileCollapsePath
+info: moho64ui: binding built ForkThread
+info: moho64ui: binding built GetCueBank
+info: moho64ui: binding built GetMovieDuration
+info: moho64ui: binding built GetVersion
+info: moho64ui: binding built IsDestroyed
+info: moho64ui: binding built KillThread
+info: moho64ui: binding built LOG
+info: moho64ui: binding built MATH_IRound
+info: moho64ui: binding built MATH_Lerp
+info: moho64ui: binding built MinLerp
+info: moho64ui: binding built MinSlerp
+info: moho64ui: binding built OrientFromDir
+info: moho64ui: binding stub  PointVector
+info: moho64ui: binding built RPCSound
+info: moho64ui: binding built Rect
+info: moho64ui: binding built RegisterBeamBlueprint
+info: moho64ui: binding built RegisterEmitterBlueprint
+info: moho64ui: binding built RegisterMeshBlueprint
+info: moho64ui: binding built RegisterProjectileBlueprint
+info: moho64ui: binding built RegisterPropBlueprint
+info: moho64ui: binding built RegisterTrailEmitterBlueprint
+info: moho64ui: binding built RegisterUnitBlueprint
+info: moho64ui: binding built ResumeThread
+info: moho64ui: binding built SPEW
+info: moho64ui: binding built STR_GetTokens
+info: moho64ui: binding built STR_Utf8Len
+info: moho64ui: binding built STR_Utf8SubString
+info: moho64ui: binding built STR_itox
+info: moho64ui: binding built STR_xtoi
+info: moho64ui: binding built SecondsPerTick
+info: moho64ui: binding built Sound
+info: moho64ui: binding built SpecFootprints
+info: moho64ui: binding built SuspendCurrentThread
+info: moho64ui: binding built Trace
+info: moho64ui: binding built VAdd
+info: moho64ui: binding built VDiff
+info: moho64ui: binding built VDist2
+info: moho64ui: binding built VDist2Sq
+info: moho64ui: binding built VDist3
+info: moho64ui: binding built VDist3Sq
+info: moho64ui: binding built VDot
+info: moho64ui: binding built VMult
+info: moho64ui: binding built VPerpDot
+info: moho64ui: binding built Vector
+info: moho64ui: binding built Vector2
+info: moho64ui: binding built WARN
+info: moho64ui: binding built WaitFor
+info: moho64ui: binding built doscript
+info: moho64ui: binding built exists
+info: moho64ui: binding stub  CPrefetchSet:Reset
+info: moho64ui: binding stub  CPrefetchSet:Update
+info: moho64ui: binding stub  EntityCategory:__add
+info: moho64ui: binding stub  EntityCategory:__mul
+info: moho64ui: binding stub  EntityCategory:__sub
+info: moho64ui: binding stub  AddBlinkyBox
+info: moho64ui: binding stub  AddCommandFeedbackBlip
+info: moho64ui: binding built AddConsoleOutputReciever
+info: moho64ui: binding built AddInputCapture
+info: moho64ui: binding stub  AddSelectUnits
+info: moho64ui: binding stub  AddToSessionExtraSelectList
+info: moho64ui: binding built AnyInputCapture
+info: moho64ui: binding built AudioSetLanguage
+info: moho64ui: binding stub  ClearBuildTemplates
+info: moho64ui: binding stub  ClearCurrentFactoryForQueueDisplay
+info: moho64ui: binding built ClearFrame
+info: moho64ui: binding stub  ClearSessionExtraSelectList
+info: moho64ui: binding built ConExecute
+info: moho64ui: binding built ConExecuteSave
+info: moho64ui: binding built ConTextMatches
+info: moho64ui: binding built CopyCurrentReplay
+info: moho64ui: binding stub  CreateUnitAtMouse
+info: moho64ui: binding built CurrentTime
+info: moho64ui: binding built DebugFacilitiesEnabled
+info: moho64ui: binding stub  DecreaseBuildCountInQueue
+info: moho64ui: binding stub  DeleteCommand
+info: moho64ui: binding built DisableWorldSounds
+info: moho64ui: binding stub  EjectSessionClient
+info: moho64ui: binding built EnableWorldSounds
+info: moho64ui: binding stub  EngineStartFrontEndUI
+info: moho64ui: binding stub  EngineStartSplashScreens
+info: moho64ui: binding stub  EntityCategoryContains
+info: moho64ui: binding stub  EntityCategoryFilterDown
+info: moho64ui: binding stub  EntityCategoryFilterOut
+info: moho64ui: binding stub  ExecLuaInSim
+info: moho64ui: binding built ExitApplication
+info: moho64ui: binding built ExitGame
+info: moho64ui: binding built FlushEvents
+info: moho64ui: binding built FormatTime
+info: moho64ui: binding built GameTick
+info: moho64ui: binding stub  GameTime
+info: moho64ui: binding stub  GenerateBuildTemplateFromSelection
+info: moho64ui: binding stub  GetActiveBuildTemplate
+info: moho64ui: binding built GetAntiAliasingOptions
+info: moho64ui: binding stub  GetArmiesTable
+info: moho64ui: binding stub  GetArmyAvatars
+info: moho64ui: binding built GetArmyScore
+info: moho64ui: binding stub  GetAssistingUnitsList
+info: moho64ui: binding stub  GetAttachedUnitsList
+info: moho64ui: binding stub  GetBlueprint
+info: moho64ui: binding built GetCamera
+info: moho64ui: binding built GetCommandLineArg
+info: moho64ui: binding built GetCurrentUIState
+info: moho64ui: binding built GetCursor
+info: moho64ui: binding stub  GetEconomyTotals
+info: moho64ui: binding stub  GetFireState
+info: moho64ui: binding stub  GetFocusArmy
+info: moho64ui: binding built GetFrame
+info: moho64ui: binding built GetFrontEndData
+info: moho64ui: binding stub  GetGameSpeed
+info: moho64ui: binding stub  GetGameTime
+info: moho64ui: binding stub  GetGameTimeSeconds
+info: moho64ui: binding stub  GetIdleEngineers
+info: moho64ui: binding stub  GetIdleFactories
+info: moho64ui: binding built GetInputCapture
+info: moho64ui: binding stub  GetIsAutoMode
+info: moho64ui: binding stub  GetIsAutoSurfaceMode
+info: moho64ui: binding stub  GetIsPaused
+info: moho64ui: binding stub  GetIsSubmerged
+info: moho64ui: binding built GetMouseScreenPos
+info: moho64ui: binding built GetMouseWorldPos
+info: moho64ui: binding built GetMovieVolume
+info: moho64ui: binding built GetNumRootFrames
+info: moho64ui: binding built GetOptions
+info: moho64ui: binding built GetPreference
+info: moho64ui: binding stub  GetResourceSharing
+info: moho64ui: binding stub  GetRolloverInfo
+info: moho64ui: binding stub  GetScriptBit
+info: moho64ui: binding stub  GetSelectedUnits
+info: moho64ui: binding stub  GetSessionClients
+info: moho64ui: binding stub  GetSimRate
+info: moho64ui: binding stub  GetSimTicksPerSecond
+info: moho64ui: binding built GetSpecialFileInfo
+info: moho64ui: binding built GetSpecialFilePath
+info: moho64ui: binding built GetSpecialFiles
+info: moho64ui: binding built GetSpecialFolder
+info: moho64ui: binding built GetSystemTime
+info: moho64ui: binding built GetSystemTimeSeconds
+info: moho64ui: binding built GetTextureDimensions
+info: moho64ui: binding built GetUIControlsAlpha
+info: moho64ui: binding stub  GetUnitById
+info: moho64ui: binding stub  GetUnitCommandData
+info: moho64ui: binding stub  GetUnitCommandFromCommandCap
+info: moho64ui: binding stub  GetValidAttackingUnits
+info: moho64ui: binding built GetVolume
+info: moho64ui: binding built GpgNetActive
+info: moho64ui: binding built GpgNetSend
+info: moho64ui: binding built HasCommandLineArg
+info: moho64ui: binding built HasLocalizedVO
+info: moho64ui: binding built IN_AddKeyMapTable
+info: moho64ui: binding built IN_ClearKeyMap
+info: moho64ui: binding built IN_RemoveKeyMapTable
+info: moho64ui: binding stub  IncreaseBuildCountInQueue
+info: moho64ui: binding built InternalCreateBitmap
+info: moho64ui: binding built InternalCreateBorder
+info: moho64ui: binding built InternalCreateDiscoveryService
+info: moho64ui: binding built InternalCreateDragger
+info: moho64ui: binding built InternalCreateEdit
+info: moho64ui: binding built InternalCreateFrame
+info: moho64ui: binding built InternalCreateGroup
+info: moho64ui: binding built InternalCreateHistogram
+info: moho64ui: binding built InternalCreateItemList
+info: moho64ui: binding built InternalCreateLobby
+info: moho64ui: binding built InternalCreateMapPreview
+info: moho64ui: binding built InternalCreateMesh
+info: moho64ui: binding built InternalCreateMovie
+info: moho64ui: binding built InternalCreateScrollbar
+info: moho64ui: binding built InternalCreateText
+info: moho64ui: binding built InternalCreateWldUIProvider
+info: moho64ui: binding stub  InternalCreateWorldMesh
+info: moho64ui: binding stub  InternalSaveGame
+info: moho64ui: binding stub  IsAlly
+info: moho64ui: binding stub  IsEnemy
+info: moho64ui: binding built IsKeyDown
+info: moho64ui: binding stub  IsNeutral
+info: moho64ui: binding stub  IsObserver
+info: moho64ui: binding stub  IssueBlueprintCommand
+info: moho64ui: binding stub  IssueCommand
+info: moho64ui: binding stub  IssueDockCommand
+info: moho64ui: binding stub  IssueUnitCommand
+info: moho64ui: binding built KeycodeMSWToMaui
+info: moho64ui: binding built KeycodeMauiToMSW
+info: moho64ui: binding stub  LaunchGPGNet
+info: moho64ui: binding built LaunchReplaySession
+info: moho64ui: binding built LaunchSinglePlayerSession
+info: moho64ui: binding built LoadSavedGame
+info: moho64ui: binding built MapBorderAdd
+info: moho64ui: binding built MapBorderClear
+info: moho64ui: binding built OpenURL
+info: moho64ui: binding stub  ParseEntityCategory
+info: moho64ui: binding built PauseSound
+info: moho64ui: binding built PauseVoice
+info: moho64ui: binding built PlaySound
+info: moho64ui: binding built PlayTutorialVO
+info: moho64ui: binding built PlayVoice
+info: moho64ui: binding built PostDragger
+info: moho64ui: binding stub  PrefetchSession
+info: moho64ui: binding built Random
+info: moho64ui: binding built RemoveConsoleOutputReciever
+info: moho64ui: binding stub  RemoveFromSessionExtraSelectList
+info: moho64ui: binding built RemoveInputCapture
+info: moho64ui: binding built RemoveProfileDirectories
+info: moho64ui: binding built RemoveSpecialFile
+info: moho64ui: binding stub  RenderOverlayEconomy
+info: moho64ui: binding stub  RenderOverlayIntel
+info: moho64ui: binding stub  RenderOverlayMilitary
+info: moho64ui: binding built RestartSession
+info: moho64ui: binding built SavePreferences
+info: moho64ui: binding built SelectUnits
+info: moho64ui: binding built SessionCanRestart
+info: moho64ui: binding stub  SessionEndGame
+info: moho64ui: binding stub  SessionGetCommandSourceNames
+info: moho64ui: binding stub  SessionGetLocalCommandSource
+info: moho64ui: binding stub  SessionGetScenarioInfo
+info: moho64ui: binding built SessionIsActive
+info: moho64ui: binding stub  SessionIsBeingRecorded
+info: moho64ui: binding stub  SessionIsGameOver
+info: moho64ui: binding stub  SessionIsMultiplayer
+info: moho64ui: binding stub  SessionIsObservingAllowed
+info: moho64ui: binding stub  SessionIsPaused
+info: moho64ui: binding built SessionIsReplay
+info: moho64ui: binding stub  SessionRequestPause
+info: moho64ui: binding stub  SessionResume
+info: moho64ui: binding stub  SessionSendChatMessage
+info: moho64ui: binding stub  SetActiveBuildTemplate
+info: moho64ui: binding stub  SetAutoMode
+info: moho64ui: binding stub  SetAutoSurfaceMode
+info: moho64ui: binding stub  SetCurrentFactoryForQueueDisplay
+info: moho64ui: binding built SetCursor
+info: moho64ui: binding stub  SetFireState
+info: moho64ui: binding stub  SetFocusArmy
+info: moho64ui: binding built SetFrontEndData
+info: moho64ui: binding stub  SetGameSpeed
+info: moho64ui: binding built SetMovieVolume
+info: moho64ui: binding stub  SetOverlayFilter
+info: moho64ui: binding stub  SetOverlayFilters
+info: moho64ui: binding stub  SetPaused
+info: moho64ui: binding built SetPreference
+info: moho64ui: binding built SetUIControlsAlpha
+info: moho64ui: binding built SetVolume
+info: moho64ui: binding stub  SimCallback
+info: moho64ui: binding built SoundIsPrepared
+info: moho64ui: binding built StartSound
+info: moho64ui: binding built StopAllSounds
+info: moho64ui: binding built StopSound
+info: moho64ui: binding built SyncPlayableRect
+info: moho64ui: binding stub  TeamColorMode
+info: moho64ui: binding stub  ToggleFireState
+info: moho64ui: binding stub  ToggleScriptBit
+info: moho64ui: binding stub  UISelectAndZoomTo
+info: moho64ui: binding stub  UISelectionByCategory
+info: moho64ui: binding stub  UIZoomTo
+info: moho64ui: binding built UnProject
+info: moho64ui: binding built ValidateIPAddress
+info: moho64ui: binding stub  ValidateUnitsList
+info: moho64ui: binding built WorldIsLoading
+info: moho64ui: binding built WorldIsPlaying
+info: moho64ui: binding built _c_CreateCursor
+info: moho64ui: binding stub  _c_CreateDecal
+info: moho64ui: binding stub  _c_CreatePathDebugger
+info: moho64ui: binding built print
+info: moho64ui: binding built CDiscoveryService:Destroy
+info: moho64ui: binding built CDiscoveryService:GetGameCount
+info: moho64ui: binding built CDiscoveryService:Reset
+info: moho64ui: binding built CLobby:BroadcastData
+info: moho64ui: binding built CLobby:ConnectToPeer
+info: moho64ui: binding built CLobby:DebugDump
+info: moho64ui: binding built CLobby:Destroy
+info: moho64ui: binding built CLobby:DisconnectFromPeer
+info: moho64ui: binding built CLobby:EjectPeer
+info: moho64ui: binding built CLobby:GetLocalPlayerID
+info: moho64ui: binding built CLobby:GetLocalPlayerName
+info: moho64ui: binding built CLobby:GetLocalPort
+info: moho64ui: binding built CLobby:GetPeer
+info: moho64ui: binding built CLobby:GetPeers
+info: moho64ui: binding built CLobby:HostGame
+info: moho64ui: binding built CLobby:IsHost
+info: moho64ui: binding built CLobby:JoinGame
+info: moho64ui: binding built CLobby:LaunchGame
+info: moho64ui: binding built CLobby:MakeValidGameName
+info: moho64ui: binding built CLobby:MakeValidPlayerName
+info: moho64ui: binding built CLobby:SendData
+info: moho64ui: binding built CLuaWldUIProvider:Destroy
+info: moho64ui: binding built CMauiBitmap:GetFrame
+info: moho64ui: binding built CMauiBitmap:GetNumFrames
+info: moho64ui: binding built CMauiBitmap:InternalSetSolidColor
+info: moho64ui: binding built CMauiBitmap:Loop
+info: moho64ui: binding built CMauiBitmap:Play
+info: moho64ui: binding built CMauiBitmap:SetBackwardPattern
+info: moho64ui: binding built CMauiBitmap:SetForwardPattern
+info: moho64ui: binding built CMauiBitmap:SetFrame
+info: moho64ui: binding built CMauiBitmap:SetFramePattern
+info: moho64ui: binding built CMauiBitmap:SetFrameRate
+info: moho64ui: binding built CMauiBitmap:SetLoopPingPongPattern
+info: moho64ui: binding built CMauiBitmap:SetNewTexture
+info: moho64ui: binding built CMauiBitmap:SetPingPongPattern
+info: moho64ui: binding built CMauiBitmap:SetTiled
+info: moho64ui: binding built CMauiBitmap:SetUV
+info: moho64ui: binding built CMauiBitmap:ShareTextures
+info: moho64ui: binding built CMauiBitmap:Stop
+info: moho64ui: binding built CMauiBitmap:UseAlphaHitTest
+info: moho64ui: binding built CMauiBorder:SetNewTextures
+info: moho64ui: binding built CMauiBorder:SetSolidColor
+info: moho64ui: binding built CMauiControl:AbandonKeyboardFocus
+info: moho64ui: binding built CMauiControl:AcquireKeyboardFocus
+info: moho64ui: binding built CMauiControl:ApplyFunction
+info: moho64ui: binding built CMauiControl:ClearChildren
+info: moho64ui: binding built CMauiControl:Destroy
+info: moho64ui: binding built CMauiControl:DisableHitTest
+info: moho64ui: binding built CMauiControl:Dump
+info: moho64ui: binding built CMauiControl:EnableHitTest
+info: moho64ui: binding built CMauiControl:GetAlpha
+info: moho64ui: binding built CMauiControl:GetCurrentFocusControl
+info: moho64ui: binding built CMauiControl:GetName
+info: moho64ui: binding built CMauiControl:GetParent
+info: moho64ui: binding built CMauiControl:GetRenderPass
+info: moho64ui: binding built CMauiControl:GetRootFrame
+info: moho64ui: binding built CMauiControl:Hide
+info: moho64ui: binding built CMauiControl:HitTest
+info: moho64ui: binding built CMauiControl:IsHidden
+info: moho64ui: binding built CMauiControl:IsHitTestDisabled
+info: moho64ui: binding built CMauiControl:NeedsFrameUpdate
+info: moho64ui: binding built CMauiControl:SetAlpha
+info: moho64ui: binding built CMauiControl:SetHidden
+info: moho64ui: binding built CMauiControl:SetName
+info: moho64ui: binding built CMauiControl:SetNeedsFrameUpdate
+info: moho64ui: binding built CMauiControl:SetParent
+info: moho64ui: binding built CMauiControl:SetRenderPass
+info: moho64ui: binding built CMauiControl:Show
+info: moho64ui: binding built CMauiCursor:Hide
+info: moho64ui: binding built CMauiCursor:ResetToDefault
+info: moho64ui: binding built CMauiCursor:SetDefaultTexture
+info: moho64ui: binding built CMauiCursor:SetNewTexture
+info: moho64ui: binding built CMauiCursor:Show
+info: moho64ui: binding built CMauiEdit:AbandonFocus
+info: moho64ui: binding built CMauiEdit:AcquireFocus
+info: moho64ui: binding built CMauiEdit:ClearText
+info: moho64ui: binding built CMauiEdit:DisableInput
+info: moho64ui: binding built CMauiEdit:EnableInput
+info: moho64ui: binding built CMauiEdit:GetBackgroundColor
+info: moho64ui: binding built CMauiEdit:GetCaretColor
+info: moho64ui: binding built CMauiEdit:GetCaretPosition
+info: moho64ui: binding built CMauiEdit:GetFontHeight
+info: moho64ui: binding built CMauiEdit:GetForegroundColor
+info: moho64ui: binding built CMauiEdit:GetHighlightBackgroundColor
+info: moho64ui: binding built CMauiEdit:GetHighlightForegroundColor
+info: moho64ui: binding built CMauiEdit:GetMaxChars
+info: moho64ui: binding built CMauiEdit:GetStringAdvance
+info: moho64ui: binding built CMauiEdit:GetText
+info: moho64ui: binding built CMauiEdit:IsBackgroundVisible
+info: moho64ui: binding built CMauiEdit:IsCaretVisible
+info: moho64ui: binding built CMauiEdit:IsEnabled
+info: moho64ui: binding built CMauiEdit:SetCaretCycle
+info: moho64ui: binding built CMauiEdit:SetCaretPosition
+info: moho64ui: binding built CMauiEdit:SetDropShadow
+info: moho64ui: binding built CMauiEdit:SetMaxChars
+info: moho64ui: binding built CMauiEdit:SetNewBackgroundColor
+info: moho64ui: binding built CMauiEdit:SetNewCaretColor
+info: moho64ui: binding built CMauiEdit:SetNewFont
+info: moho64ui: binding built CMauiEdit:SetNewForegroundColor
+info: moho64ui: binding built CMauiEdit:SetNewHighlightBackgroundColor
+info: moho64ui: binding built CMauiEdit:SetNewHighlightForegroundColor
+info: moho64ui: binding built CMauiEdit:SetText
+info: moho64ui: binding built CMauiEdit:ShowBackground
+info: moho64ui: binding built CMauiEdit:ShowCaret
+info: moho64ui: binding built CMauiFrame:GetTargetHead
+info: moho64ui: binding built CMauiFrame:GetTopmostDepth
+info: moho64ui: binding built CMauiFrame:SetTargetHead
+info: moho64ui: binding built CMauiHistogram:SetData
+info: moho64ui: binding built CMauiHistogram:SetXIncrement
+info: moho64ui: binding built CMauiHistogram:SetYIncrement
+info: moho64ui: binding built CMauiItemList:AddItem
+info: moho64ui: binding built CMauiItemList:DeleteAllItems
+info: moho64ui: binding built CMauiItemList:DeleteItem
+info: moho64ui: binding built CMauiItemList:Empty
+info: moho64ui: binding built CMauiItemList:GetItem
+info: moho64ui: binding built CMauiItemList:GetItemCount
+info: moho64ui: binding built CMauiItemList:GetRowHeight
+info: moho64ui: binding built CMauiItemList:GetSelection
+info: moho64ui: binding built CMauiItemList:GetStringAdvance
+info: moho64ui: binding built CMauiItemList:ModifyItem
+info: moho64ui: binding built CMauiItemList:NeedsScrollBar
+info: moho64ui: binding built CMauiItemList:ScrollToBottom
+info: moho64ui: binding built CMauiItemList:ScrollToTop
+info: moho64ui: binding built CMauiItemList:SetNewColors
+info: moho64ui: binding built CMauiItemList:SetNewFont
+info: moho64ui: binding built CMauiItemList:SetSelection
+info: moho64ui: binding built CMauiItemList:ShowItem
+info: moho64ui: binding built CMauiItemList:ShowMouseoverItem
+info: moho64ui: binding built CMauiItemList:ShowSelection
+info: moho64ui: binding built CMauiLuaDragger:Destroy
+info: moho64ui: binding stub  CMauiMesh:SetMesh
+info: moho64ui: binding stub  CMauiMesh:SetOrientation
+info: moho64ui: binding built CMauiMovie:GetFrameRate
+info: moho64ui: binding built CMauiMovie:GetNumFrames
+info: moho64ui: binding built CMauiMovie:InternalSet
+info: moho64ui: binding built CMauiMovie:IsLoaded
+info: moho64ui: binding built CMauiMovie:Loop
+info: moho64ui: binding built CMauiMovie:Play
+info: moho64ui: binding built CMauiMovie:Stop
+info: moho64ui: binding built CMauiScrollbar:DoScrollLines
+info: moho64ui: binding built CMauiScrollbar:DoScrollPages
+info: moho64ui: binding built CMauiScrollbar:SetNewTextures
+info: moho64ui: binding built CMauiScrollbar:SetScrollable
+info: moho64ui: binding built CMauiText:GetStringAdvance
+info: moho64ui: binding built CMauiText:GetText
+info: moho64ui: binding built CMauiText:SetCenteredHorizontally
+info: moho64ui: binding built CMauiText:SetCenteredVertically
+info: moho64ui: binding built CMauiText:SetDropShadow
+info: moho64ui: binding built CMauiText:SetNewClipToWidth
+info: moho64ui: binding built CMauiText:SetNewColor
+info: moho64ui: binding built CMauiText:SetNewFont
+info: moho64ui: binding built CMauiText:SetText
+info: moho64ui: binding stub  CPathDebugger:Destroy
+info: moho64ui: binding built CUIMapPreview:ClearTexture
+info: moho64ui: binding built CUIMapPreview:SetTexture
+info: moho64ui: binding built CUIMapPreview:SetTextureFromMap
+info: moho64ui: binding stub  CUIWorldMesh:Destroy
+info: moho64ui: binding stub  CUIWorldMesh:GetInterpolatedAlignedBox
+info: moho64ui: binding stub  CUIWorldMesh:GetInterpolatedOrientedBox
+info: moho64ui: binding stub  CUIWorldMesh:GetInterpolatedPosition
+info: moho64ui: binding stub  CUIWorldMesh:GetInterpolatedScroll
+info: moho64ui: binding stub  CUIWorldMesh:GetInterpolatedSphere
+info: moho64ui: binding stub  CUIWorldMesh:IsHidden
+info: moho64ui: binding stub  CUIWorldMesh:SetAuxiliaryParameter
+info: moho64ui: binding stub  CUIWorldMesh:SetColor
+info: moho64ui: binding stub  CUIWorldMesh:SetFractionCompleteParameter
+info: moho64ui: binding stub  CUIWorldMesh:SetFractionHealthParameter
+info: moho64ui: binding stub  CUIWorldMesh:SetHidden
+info: moho64ui: binding stub  CUIWorldMesh:SetLifetimeParameter
+info: moho64ui: binding stub  CUIWorldMesh:SetMesh
+info: moho64ui: binding stub  CUIWorldMesh:SetScale
+info: moho64ui: binding stub  CUIWorldMesh:SetStance
+info: moho64ui: binding built CUIWorldView:CameraReset
+info: moho64ui: binding built CUIWorldView:EnableResourceRendering
+info: moho64ui: binding built CUIWorldView:GetRightMouseButtonOrder
+info: moho64ui: binding stub  CUIWorldView:GetScreenPos
+info: moho64ui: binding built CUIWorldView:GetsGlobalCameraCommands
+info: moho64ui: binding built CUIWorldView:HasHighlightCommand
+info: moho64ui: binding built CUIWorldView:IsCartographic
+info: moho64ui: binding built CUIWorldView:IsInputLocked
+info: moho64ui: binding built CUIWorldView:IsResourceRenderingEnabled
+info: moho64ui: binding built CUIWorldView:LockInput
+info: moho64ui: binding built CUIWorldView:Project
+info: moho64ui: binding built CUIWorldView:SetCartographic
+info: moho64ui: binding built CUIWorldView:SetHighlightEnabled
+info: moho64ui: binding built CUIWorldView:ShowConvertToPatrolCursor
+info: moho64ui: binding built CUIWorldView:UnlockInput
+info: moho64ui: binding built CUIWorldView:ZoomScale
+info: moho64ui: binding built CUIWorldView:__init
+info: moho64ui: binding built CameraImpl:DisableEaseInOut
+info: moho64ui: binding built CameraImpl:EnableEaseInOut
+info: moho64ui: binding built CameraImpl:GetFocusPosition
+info: moho64ui: binding built CameraImpl:GetMaxZoom
+info: moho64ui: binding built CameraImpl:GetMinZoom
+info: moho64ui: binding built CameraImpl:GetTargetZoom
+info: moho64ui: binding built CameraImpl:GetZoom
+info: moho64ui: binding built CameraImpl:HoldRotation
+info: moho64ui: binding built CameraImpl:MoveTo
+info: moho64ui: binding built CameraImpl:MoveToRegion
+info: moho64ui: binding built CameraImpl:NoseCam
+info: moho64ui: binding built CameraImpl:Reset
+info: moho64ui: binding built CameraImpl:RestoreSettings
+info: moho64ui: binding built CameraImpl:RevertRotation
+info: moho64ui: binding built CameraImpl:SaveSettings
+info: moho64ui: binding built CameraImpl:SetAccMode
+info: moho64ui: binding built CameraImpl:SetMaxZoomMult
+info: moho64ui: binding built CameraImpl:SetTargetZoom
+info: moho64ui: binding built CameraImpl:SetZoom
+info: moho64ui: binding built CameraImpl:SnapTo
+info: moho64ui: binding built CameraImpl:Spin
+info: moho64ui: binding built CameraImpl:TargetEntities
+info: moho64ui: binding built CameraImpl:TrackEntities
+info: moho64ui: binding built CameraImpl:UseGameClock
+info: moho64ui: binding built CameraImpl:UseSystemClock
+info: moho64ui: binding stub  ScriptedDecal:Destroy
+info: moho64ui: binding stub  ScriptedDecal:SetPosition
+info: moho64ui: binding stub  ScriptedDecal:SetPositionByScreen
+info: moho64ui: binding stub  ScriptedDecal:SetScale
+info: moho64ui: binding stub  ScriptedDecal:SetTexture
+info: moho64ui: binding stub  UserUnit:AddSelectionSet
+info: moho64ui: binding stub  UserUnit:CanAttackTarget
+info: moho64ui: binding stub  UserUnit:GetArmy
+info: moho64ui: binding stub  UserUnit:GetBlueprint
+info: moho64ui: binding stub  UserUnit:GetBuildRate
+info: moho64ui: binding stub  UserUnit:GetCommandQueue
+info: moho64ui: binding stub  UserUnit:GetCreator
+info: moho64ui: binding stub  UserUnit:GetCustomName
+info: moho64ui: binding stub  UserUnit:GetEconData
+info: moho64ui: binding stub  UserUnit:GetEntityId
+info: moho64ui: binding stub  UserUnit:GetFocus
+info: moho64ui: binding stub  UserUnit:GetFootPrintSize
+info: moho64ui: binding stub  UserUnit:GetFuelRatio
+info: moho64ui: binding stub  UserUnit:GetGuardedEntity
+info: moho64ui: binding stub  UserUnit:GetHealth
+info: moho64ui: binding stub  UserUnit:GetMaxHealth
+info: moho64ui: binding stub  UserUnit:GetMissileInfo
+info: moho64ui: binding stub  UserUnit:GetPosition
+info: moho64ui: binding stub  UserUnit:GetSelectionSets
+info: moho64ui: binding stub  UserUnit:GetShieldRatio
+info: moho64ui: binding stub  UserUnit:GetStat
+info: moho64ui: binding stub  UserUnit:GetUnitId
+info: moho64ui: binding stub  UserUnit:GetWorkProgress
+info: moho64ui: binding stub  UserUnit:HasSelectionSet
+info: moho64ui: binding stub  UserUnit:HasUnloadCommandQueuedUp
+info: moho64ui: binding stub  UserUnit:IsAutoMode
+info: moho64ui: binding stub  UserUnit:IsAutoSurfaceMode
+info: moho64ui: binding stub  UserUnit:IsDead
+info: moho64ui: binding stub  UserUnit:IsIdle
+info: moho64ui: binding stub  UserUnit:IsInCategory
+info: moho64ui: binding stub  UserUnit:IsOverchargePaused
+info: moho64ui: binding stub  UserUnit:IsRepeatQueue
+info: moho64ui: binding stub  UserUnit:IsStunned
+info: moho64ui: binding stub  UserUnit:ProcessInfo
+info: moho64ui: binding stub  UserUnit:RemoveSelectionSet
+info: moho64ui: binding stub  UserUnit:SetCustomName
+info: moho64ui: 363 of 531 engine functions built

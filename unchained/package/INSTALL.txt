@@ -1,0 +1,148 @@
+FA-UNCHAINED: INSTALL AND PLAY
+==============================
+
+FA-Unchained is Supreme Commander: Forged Alliance on the 64-bit, multicore FA Remastered engine (an open-source
+engine by invictus-1, MIT licence), in our ready-to-play build that the compiler optimises with LTO + PGO. The
+simulation runs 10-15% faster than the same engine built the standard way, and plays out bit for bit the same.
+Project page: https://github.com/sa1f3r/FA-Unchained
+
+The engine runs YOUR OWN copy of the game. It reads the models, maps and sounds from your installed game (Steam)
+and from FAF, and never writes to them. There is not a single game file in this folder, so it will not start
+without your own Forged Alliance and FAF.
+
+
+1. WHAT YOU NEED
+----------------
+- Windows 10 or 11, 64-bit.
+- A CPU with SSE4.2 and POPCNT: about 2009 or newer. Any Ryzen, any Intel Core from the 2nd generation on.
+- A graphics card with Direct3D 12 and Shader Model 6.0, with a recent driver.
+  NVIDIA GTX 900 / AMD RX 400 / Intel UHD 600 and newer.
+  Ray tracing only on RTX 20xx / RX 6000 and newer; on other cards it is simply off.
+- RAM: 8 GB at least, 16 GB is better.
+- Supreme Commander: Forged Alliance, installed (Steam or another licence).
+- The FAF client (Forged Alliance Forever, faforever.com) with an account. The game must have been started through
+  it at least once: that is when FAF downloads its game files to C:\ProgramData\FAForever.
+
+
+2. PREPARE FAF (ONCE PER PC)
+----------------------------
+1) Install the FAF client from faforever.com and log in.
+2) In the client's settings, set the game folder: the one that holds bin\SupremeCommander.exe. For example:
+     D:\SteamLibrary\steamapps\common\Supreme Commander Forged Alliance
+3) Start a game through FAF once: Play -> Custom -> Create, and wait for the lobby.
+   The client downloads FAF's files at that moment. Then close the game.
+4) Check that both files are there:
+     C:\ProgramData\FAForever\bin\init_faf.lua
+     C:\ProgramData\FAForever\fa_path.lua
+
+IMPORTANT: FAF HAS TWO DIFFERENT FOLDERS. Do not mix them up:
+  - the FAF client's PROGRAM folder (faf-client.exe), wherever its installer put it, for example
+    D:\Programs\FAF Client. The engine does NOT need it;
+  - FAF's DATA folder (bin\init_faf.lua, gamedata\*.nx2, fa_path.lua), which the client makes by itself,
+    C:\ProgramData\FAForever by default, even when the client itself is installed on drive D. This is the one the
+    engine needs, and the one install.cfg names.
+
+
+3. WHAT IS IN THIS FOLDER
+-------------------------
+  FA Unchained.exe         the game: the FA Remastered engine, FA-Unchained build (LTO + PGO)
+  dxcompiler.dll           Microsoft's shader compiler; the game does not start without it
+  dxcompiler-LICENSE.txt   its licence
+  install.cfg              where FAF is, one line:  faf = C:/ProgramData/FAForever
+  shaders_shipped\         shaders compiled in advance: the first start takes seconds, not minutes
+  data\                    the engine's Lua: its changes on top of FAF, the interface, the AI
+  mods\                    mods that come with the engine: M28AI-variant (a faster M28) and ultra-shields-fix
+  LICENSE.txt, README.txt  the engine's licence (MIT) and the engine's own description
+  manifest.json            every file with its checksum
+  INSTALL.txt              this guide
+  УСТАНОВКА.txt            this guide in Russian
+
+
+4. INSTALL
+----------
+1) Unzip FA-Unchained-v1.0.0-win64.zip anywhere, for example to D:\Games\FA-Unchained.
+   The path may have spaces and non-Latin letters. Leave the Steam game and FAF folders alone.
+2) install.cfg usually needs no change. Only if C:\ProgramData\FAForever has no bin\init_faf.lua (the FAF client's
+   data folder was moved), open install.cfg in Notepad and write the folder that holds bin\init_faf.lua, with
+   forward slashes:
+     faf = E:/FAForever
+   Do not write the FAF client's program folder there.
+3) Run FA Unchained.exe. Make a desktop shortcut if you like (right-click -> Send to -> Desktop).
+
+If Windows shows a blue "Windows protected your PC" box: the program has no paid code-signing certificate, which
+is normal for open-source projects. Click "More info" -> "Run anyway". The release page gives the zip's SHA-256,
+so you can check your download.
+
+The game's window and messages call it FA Remastered: that is the engine's name, all is well.
+
+On the first start:
+- the engine reads your Forged Alliance profile settings once, and changes nothing in them;
+- the first game on a new PC loads for longer, up to a minute: the graphics driver prepares its pipelines for this
+  card once ("Preparing graphics for this PC" on the loading screen). After that loading is quick;
+- the shaders are already compiled, in shaders_shipped. If some rare setting needs one that is not there, the game
+  compiles it in a few seconds.
+
+If a box says "FA Remastered needs Forged Alliance Forever (FAF)...", FAF was not found: install.cfg has a wrong
+path, or the game has never been started through FAF (see section 2). (The box mentions an "installer". This
+build has none: the path is set in install.cfg.)
+
+
+5. HOW TO PLAY
+--------------
+- Main menu -> Skirmish: pick a map, add AIs, set the teams, Start.
+- Lobby option Simulation Order = Remastered (the default). That is the multicore mode: keep it.
+  Original is the original game's order on one core, only needed for old replays.
+- AI: every FAF AI (Adaptive, Rush, Turtle, Tech and the others). For M28AI the engine puts in its own faster
+  version, which makes the same decisions.
+- Mods: the Mods button in the lobby. Every mod in FAF's mods folder shows up:
+    Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\mods
+  Install mods through the FAF client (Vault -> Mods -> Install) or unzip them into that folder by hand.
+  Tick them in the lobby as usual.
+- Graphics. The game starts at the top settings: the Ultra preset, with ray tracing where the card can do it.
+  * On the first start a "Recommended settings for this PC" box may come up in the main menu. It means the top
+    settings are heavy for your card. Click "Use recommended": preset, textures and shadows are chosen for your
+    video memory. The box comes up once.
+  * In the first game, the game may ask whether to turn ray tracing off, if frames are slow.
+  * Later, everything is in Options -> the Remastered tab. At the bottom there is a bar of the video memory in use
+    and the same Use recommended button. Then Apply / OK.
+  A CARD WITH 8 GB OR LESS: take Use recommended. By the engine author's measurements, a late game at 1440p on the
+  top settings takes about 7.8 GB of video memory, right at the 8 GB edge, and it starts to stutter.
+  The Look option switches between the Remastered look and one close to the original.
+
+
+6. WHERE THINGS ARE KEPT
+------------------------
+- Settings, logs and replays: %LOCALAPPDATA%\FA Remastered\ (paste that into Explorer's address bar). The folder is
+  shared by every build of the FA Remastered engine.
+- The logs of the last 10 starts are in its logs\ subfolder. If something breaks, the newest log is the one needed.
+- The engine never changes the Steam game's files or FAF's.
+- To uninstall: delete this folder and %LOCALAPPDATA%\FA Remastered\.
+
+
+7. WHAT WORKS AND WHAT DOES NOT
+-------------------------------
+Works:
+  + Skirmish against AI, every faction, maps from FAF and Steam.
+  + Multicore simulation and 64-bit: no 2-4 GB memory ceiling of the old exe.
+  + Mods from FAF's mods folder, UI and gameplay. A mod that calls an engine function not written yet may work
+    only in part.
+  + Replays of your own games.
+  + The current FAF (3841): every engine change on top of it was checked.
+Does not work, or not checked:
+  - Saving in the middle of a game: the engine's save function is not written yet. Replays work.
+  - The lobby option Prebuilt units (a starting base) does nothing.
+  - Some effects (teleport and the like) look different: three emitter functions are not written.
+  - Online play through FAF: the FAF client starts its own old exe; this engine is separate.
+  - The campaign: not checked.
+  - Compiled-in-advance shaders are for Direct3D 12 only (the default). If you switch Options -> Graphics API to
+    Vulkan, the first start spends a few minutes compiling shaders.
+  - FAF's standard AI sometimes logs an error at aiutilities.lua(3526). One of its engineers then drops the
+    building it was on. Most likely FAF's AI script and the engine disagree there; the cause is not proven yet.
+
+When FAF releases a new version, the engine usually keeps working.
+
+
+8. IF SOMETHING GOES WRONG
+--------------------------
+Open an issue at https://github.com/sa1f3r/FA-Unchained/issues with the newest log from
+%LOCALAPPDATA%\FA Remastered\logs\ attached. Say your graphics card, CPU, and what you did before the error.

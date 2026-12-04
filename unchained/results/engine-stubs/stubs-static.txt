@@ -1,0 +1,84 @@
+﻿# names with no string literal anywhere in the sources outside the generated tables: certainly stubs
+## sim
+core	CPrefetchSet	Reset
+core	CPrefetchSet	Update
+sim		ArmyInitializePrebuiltUnits
+sim		AudioSetLanguage
+sim		CoordinateAttacks
+sim		CreateUnit2
+sim		DrawCircle
+sim		DrawLine
+sim		DrawLinePop
+sim		EntityCategoryCountAroundPosition
+sim		GetEntitiesInRect
+sim		HasLocalizedVO
+sim		LUnitMove
+sim		LUnitMoveNear
+sim		MetaImpact
+sim		PlayLoop
+sim		SelectedUnit
+sim		SetAlliedVictory
+sim		SetArmyStatsSyncArmy
+sim		SetTerrainType
+sim		SetTerrainTypeRect
+sim		SimConExecute
+sim		SplitProp
+sim		StopLoop
+sim		SubmitXMLArmyStats
+sim	CAiAttackerImpl	AttackerWeaponsBusy
+sim	CAiAttackerImpl	FindBestEnemy
+sim	CAiAttackerImpl	ForceEngage
+sim	CAiAttackerImpl	GetDesiredTarget
+sim	CAiAttackerImpl	GetMaxWeaponRange
+sim	CAiAttackerImpl	GetPrimaryWeapon
+sim	CAiAttackerImpl	GetTargetWeapon
+sim	CAiAttackerImpl	HasSlavedTarget
+sim	CAiAttackerImpl	IsTargetExempt
+sim	CAiAttackerImpl	IsTooClose
+sim	CAiAttackerImpl	IsWithinAttackRange
+sim	CAiAttackerImpl	ResetReportingState
+sim	CAiAttackerImpl	SetDesiredTarget
+sim	CBoneEntityManipulator	SetPivot
+sim	CDamage	GetInstigator
+sim	CDamage	GetTarget
+sim	CDamage	SetInstigator
+sim	CDamage	SetTarget
+sim	Entity	AddLocalImpulse
+sim	Entity	AddShooter
+sim	Entity	AddWorldImpulse
+sim	Entity	PushOver
+sim	Entity	RemoveShooter
+sim	IEffect	OffsetEmitter
+sim	IEffect	ResizeEmitterCurve
+sim	IEffect	SetEmitterCurveParam
+sim	Prop	AddBoundedProp
+sim	Unit	EnableManipulators
+sim	Unit	GetAttacker
+sim	Unit	HasMeleeSpaceAroundTarget
+sim	Unit	KillManipulator
+sim	Unit	KillManipulators
+sim	Unit	MeleeWarpAdjacentToTarget
+sim	Unit	PrintCommandQueue
+sim	Unit	RecoilImpulse
+sim	Unit	ScaleGetBuiltEmitter
+sim	UnitWeapon	DoInstaHit
+## ui
+core		AITarget
+core		PointVector
+user		AddBlinkyBox
+user		CreateUnitAtMouse
+user		EngineStartFrontEndUI
+user		EngineStartSplashScreens
+user		GetResourceSharing
+user		InternalSaveGame
+user		LaunchGPGNet
+user		PrefetchSession
+user		RenderOverlayIntel
+user		RenderOverlayMilitary
+user		_c_CreatePathDebugger
+user	CUIWorldMesh	GetInterpolatedAlignedBox
+user	CUIWorldMesh	GetInterpolatedOrientedBox
+user	CUIWorldMesh	GetInterpolatedScroll
+user	CUIWorldMesh	GetInterpolatedSphere
+user	CUIWorldView	GetScreenPos
+user	UserUnit	GetFootPrintSize

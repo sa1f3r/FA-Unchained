@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="424" viewBox="0 0 760 424" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Simulation time per tick: slowest 1% (p99). Lower is better. Same games, same seed, builds run in turns (interleaved A/B).">
+<rect x="0.5" y="0.5" width="759" height="423" rx="12" fill="#ffffff" stroke="rgba(11,11,11,0.10)"/>
+<text x="24.0" y="38.0" font-size="18" font-weight="600" fill="#191919" text-anchor="start">Simulation time per tick: slowest 1% (p99)</text>
+<text x="24.0" y="60.0" font-size="13" font-weight="400" fill="#666666" text-anchor="start">Lower is better. Same games, same seed, builds run in turns (interleaved A/B).</text>
+<rect x="24" y="78" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="42.0" y="88.0" font-size="13" font-weight="400" fill="#666666" text-anchor="start">FA-Remaster, standard build</text>
+<rect x="262" y="78" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="280.0" y="88.0" font-size="13" font-weight="400" fill="#666666" text-anchor="start">FA-Unchained (LTO + PGO)</text>
+<line x1="262.0" y1="104" x2="262.0" y2="362" stroke="#c2c2c2" stroke-width="1"/>
+<text x="262.0" y="380.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0%</text>
+<line x1="357.0" y1="104" x2="357.0" y2="362" stroke="#e7e7e7" stroke-width="1"/>
+<text x="357.0" y="380.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">25%</text>
+<line x1="452.0" y1="104" x2="452.0" y2="362" stroke="#e7e7e7" stroke-width="1"/>
+<text x="452.0" y="380.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">50%</text>
+<line x1="547.0" y1="104" x2="547.0" y2="362" stroke="#e7e7e7" stroke-width="1"/>
+<text x="547.0" y="380.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">75%</text>
+<line x1="642.0" y1="104" x2="642.0" y2="362" stroke="#e7e7e7" stroke-width="1"/>
+<text x="642.0" y="380.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">100%</text>
+<text x="452.0" y="402.0" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">tick time, % of the standard build's</text>
+<text x="24.0" y="127.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Skirmish, 4 standard AIs</text>
+<text x="24.0" y="145.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Seton's Clutch, 15 min, 12 threads</text>
+<path d="M263.0,112.0 H638.0 Q642.0,112.0 642.0,116.0 V124.0 Q642.0,128.0 638.0,128.0 H263.0 Z" fill="#f47230"/>
+<path d="M263.0,132.0 H579.4 Q583.4,132.0 583.4,136.0 V144.0 Q583.4,148.0 579.4,148.0 H263.0 Z" fill="#257de0"/>
+<text x="650.0" y="124.5" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">15.3 ms</text>
+<text x="591.4" y="144.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">12.9 ms<tspan dx="7">−15%</tspan></text>
+<text x="24.0" y="193.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Battle, 16,000 units</text>
+<text x="24.0" y="211.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">12 threads</text>
+<path d="M263.0,178.0 H638.0 Q642.0,178.0 642.0,182.0 V190.0 Q642.0,194.0 638.0,194.0 H263.0 Z" fill="#f47230"/>
+<path d="M263.0,198.0 H589.0 Q593.0,198.0 593.0,202.0 V210.0 Q593.0,214.0 589.0,214.0 H263.0 Z" fill="#257de0"/>
+<text x="650.0" y="190.5" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">35.9 ms</text>
+<text x="601.0" y="210.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">31.3 ms<tspan dx="7">−13%</tspan></text>
+<text x="24.0" y="259.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Skirmish, 4 × M28 AI</text>
+<text x="24.0" y="277.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Seton's Clutch, 15 min, 6 threads</text>
+<path d="M263.0,244.0 H638.0 Q642.0,244.0 642.0,248.0 V256.0 Q642.0,260.0 638.0,260.0 H263.0 Z" fill="#f47230"/>
+<path d="M263.0,264.0 H587.8 Q591.8,264.0 591.8,268.0 V276.0 Q591.8,280.0 587.8,280.0 H263.0 Z" fill="#257de0"/>
+<text x="650.0" y="256.5" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">17.8 ms</text>
+<text x="599.8" y="276.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">15.4 ms<tspan dx="7">−13%</tspan></text>
+<text x="24.0" y="325.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Skirmish, 4 × M28 AI</text>
+<text x="24.0" y="343.0" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Seton's Clutch, 15 min, 12 threads</text>
+<path d="M263.0,310.0 H638.0 Q642.0,310.0 642.0,314.0 V322.0 Q642.0,326.0 638.0,326.0 H263.0 Z" fill="#f47230"/>
+<path d="M263.0,330.0 H603.6 Q607.6,330.0 607.6,334.0 V342.0 Q607.6,346.0 603.6,346.0 H263.0 Z" fill="#257de0"/>
+<text x="650.0" y="322.5" font-size="12.5" font-weight="400" fill="#666666" text-anchor="start">17.0 ms</text>
+<text x="615.6" y="342.5" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">15.5 ms<tspan dx="7">−9%</tspan></text>
+</svg>
