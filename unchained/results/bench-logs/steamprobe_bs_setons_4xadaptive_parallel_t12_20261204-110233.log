@@ -1,0 +1,85 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: checking D:\Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\mods
+info: checking D:\Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\maps
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\ambience.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\editor.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\lua.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\mohodata.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\moholua.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\schook.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\my_games\supreme-commander-rebuild', mounted as '/'
+info: moho64: 19 search paths, 24758 files
+info: moho64: session /maps/SCMP_009/SCMP_009.scmap: 6 armies, 0 command sources, focus army 0, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_009'
+info: moho64: the sim's worker pool: 12 thread(s)
+info: Active game mods for blueprint loading: 	{ }
+info: Loading blueprints...
+info: Extracting mesh blueprints.
+info: Warning: 	/projectiles/tananglertorpedo06/tananglertorpedo06_proj.bp	 has mesh defined both inline and by reference
+info: Modding blueprints.
+info: Registering blueprints...
+info: Blueprints loaded
+warning: moho64: this game was made with parallel order version 0; this engine plays version 2: it may play differently from how it was played
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_009/scmp_009.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 3778 (1269 entity), 1430 categories
+warning: moho64: the remaster alias /effects/emitters/remaster/small_land_death_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/small_air_death_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/medium_fire_cloud_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/small_fire_cloud_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/explosion_effects_sml01_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/explosion_effects_med01_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/default_hit_explosion01_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/default_hit_explosion02_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/default_missile_hit01_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+warning: moho64: the remaster alias /effects/emitters/remaster/cybran_missile_hit02_fire_01_emit.bp has no stock emitter /effects/emitters/small_test_fire.bp
+info: moho64: 0 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with /schook/lua/simInit.lua
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/globalInit.lua with /schook/lua/globalInit.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Loading module '	/lua/sim/buffdefinitions.lua	'
+debug: Loading module '	/lua/sim/adjacencybuffs.lua	'
+debug: Loading module '	/lua/sim/adjacencybufffunctions.lua	'
+debug: Loading module '	/lua/sim/cheatbuffs.lua	'
+info: Active mods in sim: 	{ }
+info: Hooked /lua/SimSync.lua with /schook/lua/SimSync.lua
+warning: ...mander-rebuild\gamedata\mohodata.scd\lua\siminit.lua(232): access to nonexistent global variable "CreatePrefetchSet"
+warning: stack traceback:
+warning:         [C]: ?
+warning:         [C]: in function `error'
+warning:         ...-rebuild\gamedata\mohodata.scd\lua\system\config.lua(53): in function <...-rebuild\gamedata\mohodata.scd\lua\system\config.lua:52>
+warning:         ...mander-rebuild\gamedata\mohodata.scd\lua\siminit.lua(232): in main chunk
+info: moho64: sim start-up FAILED
+info: moho64: ran 0 ticks
+info: moho64: timing: rules 4.93 s, sim start-up 0.46 s, 0 ticks 0.00 s (0.00 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0

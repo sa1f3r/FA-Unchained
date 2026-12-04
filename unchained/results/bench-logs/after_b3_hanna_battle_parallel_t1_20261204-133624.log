@@ -1,0 +1,149 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\РЎР°Р№С„РµСЂ\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: moho64: 26 search paths, 29127 files
+info: moho64: session /maps/SCMP_028/SCMP_028.scmap: 2 armies, 2 command sources, focus army 1, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_028'
+info: Active game mods for blueprint loading:
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 0 modded, and 69 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: Background task "Map loader /maps/scmp_028/scmp_028.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5334 (1635 entity), 1877 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_028/SCMP_028_save.lua
+info: Loading script file: 	/maps/SCMP_028/SCMP_028_script.lua
+debug: moho64: SetupSession 0.00 s
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+debug: moho64: CreateArmies 0.01 s
+warning:  NUM PROPS = 10280
+debug: moho64: map props 1.62 s
+info: Initialize Armies brain nickname is UEF
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Initialize Armies brain nickname is Cybran
+debug: moho64: BeginSession 0.04 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+info: moho64: sim start-up ok
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64 stats tick 600: units 16002 (aircraft 0, flying 0, dying 0), created 16002, projectiles 0; lua heap 223486 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 163 (effects 28, decals to expire 15)
+info: moho64 stats tick 600: collector at the beat's end: longest 15.32 ms (last 600 beats) / 15.32 ms (all), mean 0.150 ms, beats over 2/5/10/20/50 ms: 6/5/4/0/0
+info: moho64 stats tick 600: incremental collector: objects 1006906 (alive after the last cycle 719280), cycles 11, last step 0 units (largest 240000), last atomic 26119 units (largest 26119; of it re-graying 26118 units for 20986 written tables, largest 26118 / 20986), verify failures 0
+info: moho64 profile tick 1000 (ms/tick): economy 0.22 navigators+paths 4.25 steering 17.94 weapons 3.65 commands 1.40 threads 0.34 entitypass 33.20 anim 0.02 projectiles 0.14 recon 1.56 formations 0.00 killcleanup 0.11 advancecoords 1.90 destroy+sync 0.16
+info: moho64 profile tick 1000 lua (ms/tick): economy 0.01 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.00 threads 0.15 entitypass 3.37 anim 0.00 projectiles 0.00 recon 0.01 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.01
+info: moho64 stats tick 1200: units 16002 (aircraft 0, flying 0, dying 0), created 16002, projectiles 0; lua heap 242643 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 163 (effects 27, decals to expire 16)
+info: moho64 stats tick 1200: collector at the beat's end: longest 0.00 ms (last 600 beats) / 15.32 ms (all), mean 0.075 ms, beats over 2/5/10/20/50 ms: 6/5/4/0/0
+info: moho64 stats tick 1200: incremental collector: objects 1432113 (alive after the last cycle 719280), cycles 11, last step 0 units (largest 240000), last atomic 26119 units (largest 26119; of it re-graying 26118 units for 20986 written tables, largest 26118 / 20986), verify failures 0
+info: moho64: ran 1200 ticks
+info: moho64: timing: rules 0.68 s, sim start-up 1.89 s, 1200 ticks 78.74 s (65.62 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+landnav profile: execute 3.86 s, path work 0.80 s, deliver 0.36 s, background 0.00 s (1200 ticks)
+landnav profile: pre-pass 0.02 s; clusters made ahead 0 (taken by searches 0, dropped 0), made by searches themselves 2873 (2873 of them in the queues' work)
+profile: 1200 ticks, tick time 78.0 s: mean 65.033 ms, p50 65.468, p95 76.112, p99 81.432, max 184.901; 15.4 ticks/s (1.5 x game speed); Lua 4.3 s = 5.5% of the tick time (and 0.69 s between ticks); peak working set 1160 MB
+profile: phase economy              0.26 s (  0.3%), Lua     0.01 s (  3.1% of the phase)
+profile: phase navigators+paths     5.05 s (  6.5%), Lua     0.00 s (  0.0% of the phase)
+profile: phase steering            21.09 s ( 27.0%), Lua     0.00 s (  0.0% of the phase)
+profile: phase weapons              4.39 s (  5.6%), Lua     0.00 s (  0.0% of the phase)
+profile: phase commands             1.66 s (  2.1%), Lua     0.00 s (  0.0% of the phase)
+profile: phase threads              0.38 s (  0.5%), Lua     0.15 s ( 40.5% of the phase)
+profile: phase entitypass          40.57 s ( 52.0%), Lua     4.12 s ( 10.2% of the phase)
+profile: phase anim                 0.02 s (  0.0%), Lua     0.00 s (  0.0% of the phase)
+profile: phase projectiles          0.17 s (  0.2%), Lua     0.00 s (  0.0% of the phase)
+profile: phase recon                1.87 s (  2.4%), Lua     0.01 s (  0.7% of the phase)
+profile: phase formations           0.00 s (  0.0%), Lua     0.00 s (  0.0% of the phase)
+profile: phase killcleanup          0.13 s (  0.2%), Lua     0.00 s (  0.0% of the phase)
+profile: phase advancecoords        2.29 s (  2.9%), Lua     0.00 s (  0.0% of the phase)
+profile: phase destroy+sync         0.17 s (  0.2%), Lua     0.01 s (  6.4% of the phase)
+profile: Lua source threads-ai           0.03 s
+profile: Lua source threads-unit         0.08 s
+profile: Lua source threads-other        0.04 s
+profile: Lua source calls-unit           4.46 s
+profile: Lua source calls-projectile     0.00 s
+profile: Lua source calls-weapon         0.00 s
+profile: Lua source calls-brain          0.01 s
+profile: Lua source calls-entity         0.00 s
+profile: Lua source calls-other          0.00 s
+profile: Lua source sim-callbacks        0.00 s
+profile: Lua source engine               0.37 s
+profile: parallel advancecoords: commit     1199 calls, wall     0.36 s, busy     0.36 s (1.00 x on 1 threads), longest task 0.797 ms, waiting 0.00 s
+profile: parallel advancecoords: grid spans     1199 calls, wall     0.53 s, busy     0.53 s (1.00 x on 1 threads), longest task 1.221 ms, waiting 0.00 s
+profile: parallel beat-start snapshot      1200 calls, wall     0.99 s, busy     0.99 s (1.00 x on 1 threads), longest task 2.102 ms, waiting 0.00 s
+profile: parallel navigators snapshot      1200 calls, wall     1.46 s, busy     1.46 s (1.00 x on 1 threads), longest task 4.522 ms, waiting 0.00 s
+profile: parallel path grid build            20 calls, wall     1.47 s, busy     1.47 s (1.00 x on 1 threads), longest task 116.380 ms, waiting 0.00 s
+profile: parallel steering snapshot        1200 calls, wall     0.31 s, busy     0.31 s (1.00 x on 1 threads), longest task 0.771 ms, waiting 0.00 s
+profile: serial share of the beats 93.4% (parallel stages 5.12 s of the tick time 78.04 s)

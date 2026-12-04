@@ -1,0 +1,184 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\РЎР°Р№С„РµСЂ\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: moho64: 26 search paths, 29127 files
+info: moho64: session /maps/SCMP_028/SCMP_028.scmap: 2 armies, 2 command sources, focus army 1, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_028'
+info: moho64: the sim's worker pool: 12 thread(s)
+info: Active game mods for blueprint loading:
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 0 modded, and 69 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_028/scmp_028.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5334 (1635 entity), 1877 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_028/SCMP_028_save.lua
+info: Loading script file: 	/maps/SCMP_028/SCMP_028_script.lua
+debug: moho64: SetupSession 0.00 s
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+debug: moho64: CreateArmies 0.01 s
+warning:  NUM PROPS = 10280
+debug: moho64: map props 0.44 s
+info: Initialize Armies brain nickname is UEF
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Initialize Armies brain nickname is Cybran
+debug: moho64: BeginSession 0.04 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+info: moho64: sim start-up ok
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64: MOHO64_PAR_PATH=on (the default: a game with the fixes, more than one thread): the path searches are played ahead (beats of 4 searches or more)
+info: moho64: MOHO64_PAR_RECON=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64: MOHO64_PAR_BLIPS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 2048 items
+info: moho64: MOHO64_PAR_INTELCOORDS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64 stats tick 600: units 16002 (aircraft 0, flying 0, dying 0), created 16002, projectiles 0; lua heap 223486 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 163 (effects 28, decals to expire 15)
+info: moho64 stats tick 600: collector at the beat's end: longest 15.80 ms (last 600 beats) / 15.80 ms (all), mean 0.145 ms, beats over 2/5/10/20/50 ms: 7/5/3/0/0
+info: moho64 stats tick 600: incremental collector: objects 1006906 (alive after the last cycle 719280), cycles 11, last step 0 units (largest 240000), last atomic 26119 units (largest 26119; of it re-graying 26118 units for 20986 written tables, largest 26118 / 20986), verify failures 0
+info: moho64 profile tick 1000 (ms/tick): economy 0.17 navigators+paths 2.73 steering 5.56 weapons 1.97 commands 1.43 threads 0.33 entitypass 9.95 anim 0.01 projectiles 0.12 recon 1.10 formations 0.00 killcleanup 0.10 advancecoords 0.91 destroy+sync 0.16
+info: moho64 profile tick 1000 lua (ms/tick): economy 0.01 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.00 threads 0.14 entitypass 2.82 anim 0.00 projectiles 0.00 recon 0.01 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.01
+info: moho64 stats tick 1200: units 16002 (aircraft 0, flying 0, dying 0), created 16002, projectiles 0; lua heap 242643 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 163 (effects 27, decals to expire 16)
+info: moho64 stats tick 1200: collector at the beat's end: longest 0.01 ms (last 600 beats) / 15.80 ms (all), mean 0.072 ms, beats over 2/5/10/20/50 ms: 7/5/3/0/0
+info: moho64 stats tick 1200: incremental collector: objects 1432113 (alive after the last cycle 719280), cycles 11, last step 0 units (largest 240000), last atomic 26119 units (largest 26119; of it re-graying 26118 units for 20986 written tables, largest 26118 / 20986), verify failures 0
+info: moho64: ran 1200 ticks
+info: moho64: timing: rules 0.65 s, sim start-up 0.69 s, 1200 ticks 29.94 s (24.95 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation PATH (path searches): made 37428, taken 32169, changed 0, none 0, thrown 0, checked 0; beats ahead 1197 (items 37428), under the minimum 0; taken over the work units left 2271; serial: after a stop 433 (0.00 s), no result 55 (0.00 s)
+info: moho64 speculation PATH (second plays, the searches the units cut): made 2700, taken 2700, made but not the units left 0, thrown 0, checked 0
+moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+landnav profile: execute 1.76 s, path work 0.24 s, deliver 0.32 s, background 0.00 s (1200 ticks)
+landnav profile: pre-pass 0.79 s; clusters made ahead 78471 (taken by searches 2873, dropped 179), made by searches themselves 0 (0 of them in the queues' work)
+path ahead stops taken: dirty 433 stale 0 map 0 unitgrid 0 cache 0
+moho64 speculation PATH (path searches): made 37428, taken 32169, changed 0, none 0, thrown 0, checked 0; beats ahead 1197 (items 37428), under the minimum 0; taken over the work units left 2271; serial: after a stop 433 (0.00 s), no result 55 (0.00 s)
+moho64 speculation PATH (second plays, the searches the units cut): made 2700, taken 2700, made but not the units left 0, thrown 0, checked 0
+profile: 1200 ticks, tick time 29.3 s: mean 24.399 ms, p50 24.108, p95 27.593, p99 30.613, max 149.807; 41.0 ticks/s (4.1 x game speed); Lua 3.6 s = 12.4% of the tick time (and 0.66 s between ticks); peak working set 1186 MB
+profile: phase economy              0.20 s (  0.7%), Lua     0.01 s (  3.4% of the phase)
+profile: phase navigators+paths     3.12 s ( 10.7%), Lua     0.00 s (  0.0% of the phase)
+profile: phase steering             6.55 s ( 22.4%), Lua     0.00 s (  0.0% of the phase)
+profile: phase weapons              2.37 s (  8.1%), Lua     0.00 s (  0.0% of the phase)
+profile: phase commands             1.69 s (  5.8%), Lua     0.00 s (  0.0% of the phase)
+profile: phase threads              0.37 s (  1.3%), Lua     0.15 s ( 40.6% of the phase)
+profile: phase entitypass          12.12 s ( 41.4%), Lua     3.46 s ( 28.6% of the phase)
+profile: phase anim                 0.02 s (  0.1%), Lua     0.00 s (  0.0% of the phase)
+profile: phase projectiles          0.14 s (  0.5%), Lua     0.00 s (  0.0% of the phase)
+profile: phase recon                1.33 s (  4.5%), Lua     0.01 s (  0.9% of the phase)
+profile: phase formations           0.00 s (  0.0%), Lua     0.00 s (  0.0% of the phase)
+profile: phase killcleanup          0.12 s (  0.4%), Lua     0.00 s (  0.0% of the phase)
+profile: phase advancecoords        1.09 s (  3.7%), Lua     0.00 s (  0.0% of the phase)
+profile: phase destroy+sync         0.17 s (  0.6%), Lua     0.01 s (  6.5% of the phase)
+profile: Lua source threads-ai           0.03 s
+profile: Lua source threads-unit         0.08 s
+profile: Lua source threads-other        0.04 s
+profile: Lua source calls-unit           3.78 s
+profile: Lua source calls-projectile     0.00 s
+profile: Lua source calls-weapon         0.00 s
+profile: Lua source calls-brain          0.01 s
+profile: Lua source calls-entity         0.00 s
+profile: Lua source calls-other          0.00 s
+profile: Lua source sim-callbacks        0.00 s
+profile: Lua source engine               0.36 s
+profile: parallel advancecoords: commit     1199 calls, wall     0.26 s, busy     2.14 s (8.32 x on 12 threads), longest task 0.369 ms, waiting 0.95 s
+profile: parallel advancecoords: grid spans     1199 calls, wall     0.20 s, busy     1.83 s (9.07 x on 12 threads), longest task 0.322 ms, waiting 0.59 s
+profile: parallel beat-start snapshot      1200 calls, wall     0.59 s, busy     6.02 s (10.20 x on 12 threads), longest task 0.611 ms, waiting 1.07 s
+profile: parallel entity pass A            1200 calls, wall     3.04 s, busy    35.53 s (11.68 x on 12 threads), longest task 2.581 ms, waiting 0.97 s
+profile: parallel entity pass C            1200 calls, wall     2.14 s, busy    24.70 s (11.56 x on 12 threads), longest task 2.135 ms, waiting 0.94 s
+profile: parallel entity pass C1           1200 calls, wall     0.86 s, busy     9.52 s (11.11 x on 12 threads), longest task 0.759 ms, waiting 0.76 s
+profile: parallel entity pass D            1200 calls, wall     0.55 s, busy     5.87 s (10.70 x on 12 threads), longest task 0.505 ms, waiting 0.71 s
+profile: parallel intel coords: sources     1199 calls, wall     0.29 s, busy     2.94 s (10.29 x on 12 threads), longest task 0.306 ms, waiting 0.49 s
+profile: parallel lua: weak tables cleared        2 calls, wall     0.00 s, busy     0.01 s (10.33 x on 12 threads), longest task 0.775 ms, waiting 0.00 s
+profile: parallel lua: weak tables' modes        2 calls, wall     0.00 s, busy     0.01 s (10.00 x on 12 threads), longest task 0.123 ms, waiting 0.00 s
+profile: parallel navigators               1200 calls, wall     0.56 s, busy     6.05 s (10.88 x on 12 threads), longest task 1.256 ms, waiting 0.62 s
+profile: parallel navigators snapshot      1200 calls, wall     0.84 s, busy     8.98 s (10.69 x on 12 threads), longest task 0.831 ms, waiting 1.10 s
+profile: parallel path clusters ahead (32)      682 calls, wall     0.04 s, busy     0.18 s (4.04 x on 1 threads), longest task 0.273 ms, waiting 0.34 s
+profile: parallel path clusters ahead (8)      689 calls, wall     0.62 s, busy     6.31 s (10.13 x on 1 threads), longest task 2.649 ms, waiting 1.15 s
+profile: parallel path grid build            20 calls, wall     0.28 s, busy     3.00 s (10.74 x on 12 threads), longest task 11.272 ms, waiting 0.35 s
+profile: parallel path searches ahead      1197 calls, wall     0.22 s, busy     1.73 s (7.72 x on 12 threads), longest task 0.330 ms, waiting 0.96 s
+profile: parallel recon blip refresh       1198 calls, wall     0.31 s, busy     2.90 s (9.32 x on 12 threads), longest task 0.445 ms, waiting 0.83 s
+profile: parallel recon detect ahead       1199 calls, wall     0.18 s, busy     1.66 s (9.24 x on 12 threads), longest task 0.262 ms, waiting 0.50 s
+profile: parallel steering                 1200 calls, wall     2.46 s, busy    28.13 s (11.43 x on 12 threads), longest task 4.683 ms, waiting 1.41 s
+profile: parallel steering snapshot        1200 calls, wall     0.17 s, busy     1.46 s (8.55 x on 12 threads), longest task 0.306 ms, waiting 0.59 s
+profile: parallel unit grid                1199 calls, wall     0.07 s, busy     0.35 s (5.03 x on 12 threads), longest task 0.227 ms, waiting 0.49 s
+profile: parallel weapons acquire          1200 calls, wall     0.82 s, busy     9.13 s (11.08 x on 12 threads), longest task 1.445 ms, waiting 0.75 s
+profile: serial share of the beats 50.5% (parallel stages 14.50 s of the tick time 29.28 s)

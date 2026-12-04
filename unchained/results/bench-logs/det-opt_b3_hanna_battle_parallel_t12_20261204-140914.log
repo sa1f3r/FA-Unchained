@@ -1,0 +1,126 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\РЎР°Р№С„РµСЂ\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: moho64: 26 search paths, 29127 files
+info: moho64: session /maps/SCMP_028/SCMP_028.scmap: 2 armies, 2 command sources, focus army 1, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_028'
+info: moho64: the sim's worker pool: 12 thread(s)
+info: Active game mods for blueprint loading:
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 0 modded, and 69 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_028/scmp_028.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5334 (1635 entity), 1877 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_028/SCMP_028_save.lua
+info: Loading script file: 	/maps/SCMP_028/SCMP_028_script.lua
+debug: moho64: SetupSession 0.00 s
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+debug: moho64: CreateArmies 0.01 s
+warning:  NUM PROPS = 10280
+debug: moho64: map props 0.53 s
+info: Initialize Armies brain nickname is UEF
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Initialize Armies brain nickname is Cybran
+debug: moho64: BeginSession 0.05 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+info: moho64: sim start-up ok
+info: moho64: fingerprint to D:\my_games\fa-remaster-notes\logs\fingerprints\b3_hanna_battle_parallel_b3_battle_16000_t12.opt.fp
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64: MOHO64_PAR_PATH=on (the default: a game with the fixes, more than one thread): the path searches are played ahead (beats of 4 searches or more)
+info: moho64: MOHO64_PAR_RECON=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64: MOHO64_PAR_BLIPS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 2048 items
+info: moho64: MOHO64_PAR_INTELCOORDS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: fingerprint: 601 beats, 5.48 s spent hashing (9.126 ms a beat: rng, sim and armies 0.120, units 5.765, projectiles 0.001, props 0.733 + their order 0.079, other entities 2.420, the line 0.008)
+info: moho64: ran 600 ticks
+info: moho64: timing: rules 0.78 s, sim start-up 0.89 s, 600 ticks 24.67 s (41.12 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation PATH (path searches): made 23429, taken 20571, changed 0, none 0, thrown 0, checked 0; beats ahead 597 (items 23429), under the minimum 0; taken over the work units left 1071; serial: after a stop 0 (0.00 s), no result 0 (0.00 s)
+info: moho64 speculation PATH (second plays, the searches the units cut): made 1500, taken 1500, made but not the units left 0, thrown 0, checked 0
+moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation PATH (path searches): made 23429, taken 20571, changed 0, none 0, thrown 0, checked 0; beats ahead 597 (items 23429), under the minimum 0; taken over the work units left 1071; serial: after a stop 0 (0.00 s), no result 0 (0.00 s)
+moho64 speculation PATH (second plays, the searches the units cut): made 1500, taken 1500, made but not the units left 0, thrown 0, checked 0

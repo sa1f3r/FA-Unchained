@@ -1,0 +1,622 @@
+info: moho64ui: the machine: (what this run ran on, for a report; no names, no paths)
+info: moho64ui: the machine: our build: commit fecdcf7c25db-dirty, 64-bit
+info: moho64ui: the machine: system: Windows 11 IoT Enterprise LTSC 2024 24H2, 10.0 build 26100.9974
+info: moho64ui: the machine: processor: AMD Ryzen 5 5600 6-Core Processor, 6 cores, 12 threads
+info: moho64ui: the machine: memory: 15.9 GB, 5.2 GB free at the start
+info: moho64ui: the machine: graphics 0: NVIDIA GeForce RTX 3070, 8018 MB own memory, 8155 MB shared, vendor 10de device 2484, driver 32.0.16.1088 (NVIDIA 610.88)
+info: moho64ui: the machine: graphics 1: Microsoft Basic Render Driver (software), 0 MB own memory, 8155 MB shared, vendor 1414 device 008c, driver 10.0.26100.9818
+info: moho64ui: the machine: screen 0 (main): 1920x1080, 165 Hz, scale 100 %, 32-bit colour
+info: moho64ui: a run that closes in order ends this log with the line 'moho64ui: closed in order'
+info: moho64ui: compiled shaders shipped with the build: D:\my_games\fa-remaster-notes\shaders_shipped
+info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\<user>\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\ultra-shields-fix', mounted as '/mods/ultra-shields-fix/'
+info: moho64ui: our mod fix /mods/ultra-shields-fix from d:\my_games\fa-remaster\mods\ultra-shields-fix
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\m28-variant', mounted as '/mods/m28-variant/'
+info: moho64ui: M28AI is our variant: d:\my_games\fa-remaster\mods\m28-variant
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\ui\data', mounted as '/moho64ui/'
+info: moho64ui: 29 search paths, 29284 files
+info: moho64ui: the game: FAF's game files, version 3841
+info: moho64ui: the game: mods found: 7: campaignbranch v1; chess v1; m28-variant (M28AI (FA Remastered variant) v326); nothingbuttime v1; resourcerich v1; retirement v1; ultra-shields-fix (Ultra Shields fix (FA Remastered) v1)
+info: moho64ui: built from commit fecdcf7c25db-dirty
+info: moho64ui: sound: 76 sound banks read, 71 wave banks mapped (283 MB of files), 7 streamed, 0 read whole, in 28.4 ms
+info: moho64ui: sound: device open, 22.0 ms under way at most
+info: adding font file /fonts/arial.ttf
+info: adding font file /fonts/arialbd.ttf
+info: adding font file /fonts/arialbi.ttf
+info: adding font file /fonts/ariali.ttf
+info: adding font file /fonts/arialn.ttf
+info: adding font file /fonts/arialnb.ttf
+info: adding font file /fonts/arialnbi.ttf
+info: adding font file /fonts/arialni.ttf
+info: adding font file /fonts/ariblk.ttf
+info: adding font file /fonts/arlrdbd.ttf
+info: adding font file /fonts/butterbe.ttf
+info: adding font file /fonts/vdub.ttf
+info: adding font file /fonts/wintermu.ttf
+info: adding font file /fonts/zeroes_3.ttf
+info: Hooked /lua/mods.lua with /moho64ui/hook/lua/mods.lua
+debug: Lua user environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: moho64ui: /lua/userInit.lua ok
+info: moho64ui: screen 1: 1920x1080 at 0,0, 165 pictures a second (the main one)
+info: Hooked /lua/options/options.lua with /moho64ui/hook/lua/options/options.lua
+info: Hooked /lua/ui/help/tooltips.lua with /moho64ui/hook/lua/ui/help/tooltips.lua
+info: moho64ui: event     0.574 console remaster_look original
+info: moho64ui: event     0.574 console remaster_frame_rate vsync
+info: moho64ui: event     0.574 console remaster_low_latency 1
+info: moho64ui: event     0.574 console remaster_graphics_api d3d12
+info: moho64ui: event     0.574 console remaster_upscale 1
+info: moho64ui: event     0.574 console remaster_temporal_upscale 0
+info: moho64ui: event     0.574 console remaster_frame_generation 0
+info: moho64ui: event     0.574 console remaster_atmosphere 0
+info: moho64ui: event     0.574 console remaster_cloud_layout 0
+info: moho64ui: event     0.574 console remaster_storm_clouds 0
+info: moho64ui: event     0.574 console remaster_night_sky 0
+info: moho64ui: event     0.575 console remaster_haze_mist 1
+info: moho64ui: event     0.575 console remaster_soft_shadows 0
+info: moho64ui: event     0.575 console remaster_outside_shadows 1
+info: moho64ui: event     0.575 console remaster_ray_tracing 0
+info: moho64ui: event     0.575 console remaster_rich_ground 0
+info: moho64ui: event     0.575 console remaster_ground_detail 0
+info: moho64ui: event     0.575 console remaster_snow_tracks 0
+info: moho64ui: event     0.575 console remaster_weather_effects 0
+info: moho64ui: event     0.575 console remaster_season 0
+info: moho64ui: event     0.575 console remaster_water_ripples 0
+info: moho64ui: event     0.575 console remaster_ocean_glitter 0
+info: moho64ui: event     0.575 console remaster_sea_sparkle 0
+info: moho64ui: event     0.575 console remaster_shore_soak 0
+info: moho64ui: event     0.575 console remaster_land_mirror 1
+info: moho64ui: event     0.575 console remaster_water_mirror 0
+info: moho64ui: event     0.575 console remaster_effects 0
+info: moho64ui: event     0.575 console remaster_effects_quality 1
+info: moho64ui: event     0.575 console remaster_tracers 0
+info: moho64ui: event     0.575 console remaster_contrail_vapour 1
+info: moho64ui: event     0.575 console remaster_battle_effects 0
+info: moho64ui: event     0.575 console remaster_scorch 1
+info: moho64ui: event     0.575 console remaster_energy_shields 0
+info: moho64ui: event     0.575 console remaster_shield_bend 2
+info: moho64ui: event     0.575 console remaster_gateway 0
+info: moho64ui: event     0.575 console remaster_warpin_colours 0
+info: moho64ui: event     0.575 console remaster_unit_detail 0
+info: moho64ui: event     0.575 console remaster_unit_glow 1
+info: moho64ui: event     0.575 console remaster_lamp_colour 1
+info: moho64ui: event     0.575 console remaster_head_lamp_colour 2
+info: moho64ui: event     0.575 console remaster_hidden_outlines 0
+info: moho64ui: event     0.575 console remaster_ghost_look 1
+info: moho64ui: event     0.575 console remaster_guide 0
+info: moho64ui: event     0.575 console remaster_cloak_look 1
+info: moho64ui: event     0.575 console remaster_stealth_veil 0
+info: moho64ui: event     0.575 console remaster_wrecks_once_seen 0
+info: moho64ui: event     0.575 console remaster_wreck_poses 1
+info: moho64ui: event     0.575 console remaster_allies_pause_marks 1
+info: moho64ui: event     0.575 console remaster_photo_look 0
+info: moho64ui: event     0.575 console remaster_sharpen 0
+info: moho64ui: event     0.575 console remaster_lens 1
+info: moho64ui: event     0.575 console UI_ForceLifbarsOnEnemy 0
+info: moho64ui: event     0.575 console ui_RenderCustomNames 0
+info: moho64ui: event     0.575 console ui_AlwaysRenderStrategicIcons 0
+info: moho64ui: event     0.575 console ui_StrategicIconScale 1
+info: moho64ui: event     0.575 console remaster_color_vision 0
+info: moho64ui: event     0.575 console ui_DrawPathPreview 0
+info: moho64ui: event     0.575 console remaster_menu_background flight
+info: moho64ui: event     0.576 console remaster_menu_sound off
+info: moho64ui: event     0.576 console ui_ScreenEdgeScrollView 1
+info: moho64ui: event     0.576 console cam_ZoomAmount 0.40000000596046
+info: moho64ui: event     0.576 console ui_KeyboardPanSpeed 90
+info: moho64ui: event     0.576 console ui_KeyboardPanAccelerateMultiplier 4
+info: moho64ui: event     0.576 console ui_KeyboardRotateSpeed 10
+info: moho64ui: event     0.576 console ui_KeyboardRotateAccelerateMultiplier 2
+info: moho64ui: event     0.576 console ui_ArrowKeysScrollView 1
+info: moho64ui: event     0.576 console cam_ShakeMult 1
+info: moho64ui: event     0.576 console SC_SecondaryAdapter false
+info: moho64ui: event     0.576 console SC_ToggleCursorClip 0
+info: moho64ui: event     0.576 console graphics_Fidelity 2
+info: moho64ui: event     0.576 console shadow_Fidelity 3
+info: moho64ui: event     0.576 console ren_MipSkipLevels 1
+info: moho64ui: event     0.576 console SC_CameraScaleLOD 2
+info: moho64ui: event     0.576 console ren_bloom 1
+info: moho64ui: event     0.576 console ren_BloomBlurKernelScale 1.5
+info: moho64ui: event     0.576 console SC_AntiAliasingSamples 4
+info: Hooked /lua/ui/uimain.lua with /moho64ui/hook/lua/ui/uimain.lua
+info: Hooked /lua/ui/campaign/campaignmanager.lua with /moho64ui/hook/lua/ui/campaign/campaignmanager.lua
+info: moho64ui: uimain.SetupUI ok
+info: Hooked /lua/keymap/keymapper.lua with /moho64ui/hook/lua/keymap/keymapper.lua
+info: Hooked /lua/keymap/keydescriptions.lua with /moho64ui/hook/lua/keymap/keydescriptions.lua
+info: Hooked /lua/keymap/keyactions.lua with /moho64ui/hook/lua/keymap/keyactions.lua
+debug: moho64ui: key map: 216 keys bound
+info: moho64ui: session /maps/SCMP_009/SCMP_009.scmap: 6 armies, 0 command sources, focus army 0, seed 12345, 0 mods
+info: moho64: the sim's worker pool: 12 thread(s)
+info: moho64ui: the session's simulation made (its worker pool with it) in 0.00 s
+info: moho64ui: window: its icon is C:\ProgramData\FAForever\bin\ForgedAlliance.exe's
+info: render: the picture's device: Direct3D 12 on NVIDIA GeForce RTX 3070, 1920x1061
+info: render: card: backend: Direct3D 12, the card's highest feature level 12_2 (the device made at 11_0), highest shader model 6.8; shaders by DXC (DXIL, shader model 6.0; 6.5 where they trace rays)
+info: render: card: adapter: NVIDIA GeForce RTX 3070, vendor 0x10de (NVIDIA), device 0x2484, subsystem 0x87c11043, revision 0xa1, adapter LUID 00000000:0000e08c
+info: render: card: memory: its own 8018 MB, the computer's it may use 8155 MB, its own set aside in the computer's 0 MB
+info: render: card: memory now: of the card's own, the system's budget for this program 7250 MB, used 62 MB (reserved 0 MB); of the computer's, budget 7491 MB, used 25 MB
+info: render: card: driver: user-mode driver version 32.0.16.1088 (NVIDIA's 610.88)
+info: render: card: ray tracing: yes (Direct3D raytracing tier 1.2, inline ray queries with shader model 6.5): the looks that trace rays can be drawn
+info: render: card: shader compiler: DXC from D:\my_games\fa-remaster\build-ui-lto-pgo\dxcompiler.dll, version 1.9.2609.5, loaded
+info: render: card: shader cache: D:\my_games\fa-remaster-notes\shaders_fill3, holding 285 shaders for Direct3D 12 and 0 for Vulkan (1 other files, the driver's own pipelines among them), 70.6 MB
+info: render: card: shaders this start: 0 compiled by DXC; 0 shaders taken from the shader cache (those just compiled into it among them) (so far: the world's shaders come after this report)
+info: render: card: output: 1920x1061, swap chain RGBA8 (DXGI format 28), 3 buffers, flip-discard, vsync on, tearing allowed by the system (used without vsync: how variable refresh takes the frames as they come; whether the screen has variable refresh, G-Sync or FreeSync, is not known to the program); the latency limiter off
+info: render: card: screen: \\.\DISPLAY1, desktop 1920x1080 at 165 Hz, 8 bits a colour, HDR off (the picture is drawn in plain 8-bit colours either way)
+info: render: card: system: Windows 10.0 build 26100, 12 processor threads, memory 16310 MB, 5092 MB free now
+info: moho64ui: the window's picture (no map yet) opened in 1.38 s
+info: moho64ui: window: on screen 1
+info: moho64ui: window: the screen shows 165 pictures a second
+info: moho64ui: frames longer than 33.0 ms are logged with what ran long in them (a live window's default; MOHO64UI_LONG_FRAMES=<ms> sets another, =0 or =off none), at most 30 lines a minute
+debug: moho64ui: the game's PreGameData: CurrentMapDir /maps/scmp_009
+info: moho64ui: uimain.SetupUI ok
+info: Hooked /lua/ui/game/gamemain.lua with /moho64ui/hook/lua/ui/game/gamemain.lua
+info: moho64ui: uimain.StartGameUI ok
+info: moho64ui: event     2.127 console UI_RenderUnitBars true
+info: moho64ui: event     2.127 console UI_NisRenderIcons true
+info: moho64ui: event     2.127 console ren_SelectBoxes true
+info: moho64ui: provider:StartLoadingDialog ok
+info: moho64ui: the load begun, 1.51 s after the launch call
+info: moho64ui: the window's picture opens /maps/SCMP_009/SCMP_009.scmap behind (the game's map)
+info: Active game mods for blueprint loading:
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: moho64ui: long frame 1 (0.1 s): 94.5 ms: before 0.0, wait 0.1, input 7.1, scripts 0.0, drawing 1.1 (recording 0.0), host 65.5, showing 20.7 (the world's picture 0.0); a Lua collection on the beats' thread 0.7 ms; in it: (host: the loading screen or the game's interface started) 65.5, CMauiMovie:InternalSet 28.1, CMauiText:SetText 6.2, render: what a map opening behind (or a world going) asked of the frames' thread 2.1
+info: moho64ui: the loading screen says: Loading (1 of 5): reading the units and weapons (0.0 s into the load)
+info: moho64ui: a picture over the whole window (1280x1024) is drawn by the graphics card, under the interface
+info: render: map /maps/SCMP_009/SCMP_009.scmap: 1024x1024, look TTerrain, 5182 props, 2236 decals
+info: render: 1003 of the map's 2236 decals laid
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: render: sky cube /textures/environment/skycube_evergreen01a.dds: its blurred levels gathered in 120 ms
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: render: opened in steps: shaders 0.14 s, map file 0.03 s, ground 0.06 s, water, decals, mist 0.14 s, props' files read 0.01 s, props' models made 0.22 s, props listed by squares 0.01 s, sky and the rest 0.20 s, shaders compiled 0.00 s
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 0 modded, and 69 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_009/scmp_009.scmap" finished.
+info: moho64ui: the loading screen says: Loading (2 of 5): setting up the battlefield (1.2 s into the load)
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5334 (1635 entity), 1877 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_009/SCMP_009_save.lua
+info: Loading script file: 	/maps/SCMP_009/SCMP_009_script.lua
+debug: moho64: SetupSession 0.01 s
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+info: * OnCreateAI: AIPersonality: (adaptive)
+debug: Detected an AI with skirmish systems: ARMY_1, enabling AI functionality
+info: * OnCreateAI: AIPersonality: (adaptive)
+debug: Detected an AI with skirmish systems: ARMY_2, enabling AI functionality
+info: * OnCreateAI: AIPersonality: (adaptive)
+debug: Detected an AI with skirmish systems: ARMY_3, enabling AI functionality
+info: * OnCreateAI: AIPersonality: (adaptive)
+debug: Detected an AI with skirmish systems: ARMY_4, enabling AI functionality
+debug: moho64: CreateArmies 0.02 s
+warning:  NUM PROPS = 5182
+debug: moho64: map props 0.27 s
+info: Initialize Armies brain nickname is AI UEF
+info: Initialize Skirmish for AI UEF
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Initialize Armies brain nickname is AI Aeon
+info: Initialize Skirmish for AI Aeon
+info: Initialize Armies brain nickname is AI Cybran
+info: Initialize Skirmish for AI Cybran
+info: Initialize Armies brain nickname is AI Seraphim
+info: Initialize Skirmish for AI Seraphim
+info: Initialize Armies brain nickname is civilian
+debug: generated compression trees: 0.000000
+debug: generated neighbors and labels: 0.000000
+debug: generated marker metadata: 0.000000
+debug: NavGenerator - culled 187 labels
+debug: cleaning up generated data: 0.000000
+debug: generated tree information: 0.000000
+debug: Generated in 0.00 seconds
+debug: Allocating 19.5mb memory
+debug: Allocated megabytes for labels: 0.173958
+debug: Number of labels: 239.000000
+debug: Number of cells: 47873.000000
+debug: { -- table: 000002ECE4FF8B40 (200 bytes)
+debug:   Air = { -- table: 000002ECE4FF8C80 (200 bytes)
+debug:     Labels = 1,
+debug:     Neighbors = 1860,
+debug:     PathableLeafs = 256,
+debug:     Subdivisions = 0,
+debug:     UnpathableLeafs = 0
+debug:   },
+debug:   Amphibious = { -- table: 000002ECE4FF8BC0 (200 bytes)
+debug:     Labels = 90,
+debug:     Neighbors = 107602,
+debug:     PathableLeafs = 7323,
+debug:     Subdivisions = 4990,
+debug:     UnpathableLeafs = 7903
+debug:   },
+debug:   Hover = { -- table: 000002ECE4FF8C00 (200 bytes)
+debug:     Labels = 62,
+debug:     Neighbors = 101948,
+debug:     PathableLeafs = 7184,
+debug:     Subdivisions = 4599,
+debug:     UnpathableLeafs = 6869
+debug:   },
+debug:   Land = { -- table: 000002ECE4FF8B80 (200 bytes)
+debug:     Labels = 76,
+debug:     Neighbors = 103548,
+debug:     PathableLeafs = 6438,
+debug:     Subdivisions = 4920,
+debug:     UnpathableLeafs = 8578
+debug:   },
+debug:   Water = { -- table: 000002ECE4FF8C40 (200 bytes)
+debug:     Labels = 10,
+debug:     Neighbors = 21638,
+debug:     PathableLeafs = 1176,
+debug:     Subdivisions = 1022,
+debug:     UnpathableLeafs = 2146
+debug:   }
+debug: }
+debug: Caching 8 markers of type Large Expansion Area!
+debug: Caching 2 markers of type Expansion Area!
+debug: Generated rally point markers in 0.00 miliseconds
+debug: Caching 49 markers of type Rally Point!
+debug: Generated rally point markers in 0.00 miliseconds
+debug: Caching 50 markers of type Naval Area!
+debug: Generated naval area markers in 0.00 miliseconds
+debug: Caching 100 markers of type Naval Area!
+debug: Generated naval area markers in 0.00 miliseconds
+debug: Caching 150 markers of type Naval Area!
+debug: Generated naval area markers in 0.00 miliseconds
+debug: Caching 200 markers of type Naval Area!
+debug: Generated naval area markers in 0.00 miliseconds
+debug: moho64: BeginSession 2.16 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+debug: moho64: 20 named footprints
+info: moho64ui: the loading screen says: Loading (3 of 5): preparing the interface (4.1 s into the load)
+debug: moho64: sim blueprints: 5334 (1635 entity), 1877 categories
+info: moho64ui: session: 5334 blueprints in the interface's state, copied from the session's rules in 0.30 s
+info: Hooked /lua/mods.lua with /moho64ui/hook/lua/mods.lua
+debug: Lua session environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Active mods in session:
+info: Hooked /lua/ui/game/reclaim.lua with /moho64ui/hook/lua/ui/game/reclaim.lua
+info: moho64ui: /lua/SessionInit.lua ok
+info: Hooked /lua/ui/game/tabs.lua with /moho64ui/hook/lua/ui/game/tabs.lua
+info: Hooked /lua/ui/help/tooltips.lua with /moho64ui/hook/lua/ui/help/tooltips.lua
+info: render: the session handed to the map opening behind: 42 unit kinds (18 units there), 23 props' kinds (read in 23.9 ms)
+info: moho64ui: the game's map opening behind makes the simulation's models ahead (4.61 s into the load)
+info: moho64ui: this game's replay is D:/my_games/fa-remaster-notes/bench/tour\replays\Player\LastGame.SCFAReplay
+info: moho64ui: the replay proof: this game's fingerprint is written to D:/my_games/fa-remaster-notes/bench/tour\replays\Player\LastGame.SCFAReplay.gfp
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64ui: long frame 743 (4.7 s): 36.7 ms: before 0.0, wait 5.1, input 0.0, scripts 4.3, drawing 1.4 (recording 1.3), host 24.6, showing 1.3 (the world's picture 0.0); in it: (host: the loading screen or the game's interface started) 24.5, (drawing a movie: /movies/UEF_load.sfd playing loop) 1.3
+info: render: 1400 blueprints' looks from the simulation (670 of them units)
+info: render: 765 of the effects' pictures and 245 of the pads' to be made ahead
+info: moho64: MOHO64_PAR_PATH=on (the default: a game with the fixes, more than one thread): the path searches are played ahead (beats of 4 searches or more)
+info: moho64: MOHO64_PAR_RECON=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64: MOHO64_PAR_BLIPS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 2048 items
+info: moho64: MOHO64_PAR_INTELCOORDS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64ui: the loading screen says: Loading (4 of 5): starting the game (4.6 s into the load)
+info: moho64ui: the loading screen says: Loading (5 of 5): drawing the map (4.7 s into the load)
+info: render: the session's models made behind in 1.63 s
+info: render: the session's first beat drawn unseen in 0.04 s
+info: moho64ui: made off the frames' thread while it loaded: (a: 5, 0.03 s; pipeline made ahead: 78, 0.18 s (the driver 0.09 s, 78 kept); texture: 38, 0.15 s; compute pipeline made ahead: 8, 0.03 s (the driver 0.03 s, 8 kept); files: 1, 0.01 s; model: 84, 1.84 s; read: 46, 0.00 s; meshes: 9, 0.04 s; the longest: 64 ms model urb0101, 62 ms model urb0103, 60 ms model urb0102, 54 ms model ueb0103, 49 ms model ueb0101, 45 ms model url0001, 43 ms model xsb0102, 41 ms model uab0101
+info: moho64ui: session started: rules 1.24 s, simulation start-up 2.87 s
+info: moho64ui: event     8.421 screen  a game begun
+info: moho64ui: the load's parts: the loading thread through at 4.57 s (rules 1.24, the simulation's start 2.87, the game's state 0.46); its beats in the load from 4.61 to 4.67 s; the session given to the map opening behind at 4.61 s, that map ready at 0.95 s (-3.63 s after the loading thread); finished at 6.29 s
+info: moho64ui: beats 1 to 29 ran in the load (no prebuilt units: nothing to see or do yet): the loading thread waited for the hand-over from 4.57 to 4.61 s, then 0.06 s of beats (the longest, beat 1, 39 ms), through at 4.67 s; 29 syncs, 16 sounds and 0 camera shakes kept for the game's screen; 0 hits, 0 impacts and 28 health changes in them
+info: moho64ui: session: the map's edge: no machinery, the map's own sculpted land beyond (where it has one)
+info: moho64ui: session: the world's picture is shown, 0.004 s (its map opened behind the loading screen: ready 1.0 s after it was begun, open 0.9 s; the frames' share 693 ms, at most 4.7 ms in one; 2 warm frames, the longest 8 ms)
+info: moho64ui: the world loaded in 6.30 s; the loading screen drew 1015 frames meanwhile
+info: moho64ui: the game's state was made on the loading thread: the state 2 ms, its rules 298 ms, /lua/SessionInit.lua 59 ms (then 134 of the game screen's scripts compiled, 51 ms; a collection, 20 ms; 4 covers decoded, 34 ms)
+info: Hooked /lua/ui/uimain.lua with /moho64ui/hook/lua/ui/uimain.lua
+info: Hooked /lua/ui/campaign/campaignmanager.lua with /moho64ui/hook/lua/ui/campaign/campaignmanager.lua
+info: moho64ui: uimain.SetupUI ok
+info: Hooked /lua/keymap/keymapper.lua with /moho64ui/hook/lua/keymap/keymapper.lua
+info: Hooked /lua/keymap/keydescriptions.lua with /moho64ui/hook/lua/keymap/keydescriptions.lua
+info: Hooked /lua/keymap/keyactions.lua with /moho64ui/hook/lua/keymap/keyactions.lua
+debug: moho64ui: key map: 216 keys bound
+info: Hooked /lua/ui/game/gamemain.lua with /moho64ui/hook/lua/ui/game/gamemain.lua
+info: moho64ui: uimain.StartGameUI ok
+debug: moho64ui: the setup's sync: 1 table(s), before the game's screen
+info: Hooked /lua/ui/game/ping.lua with /moho64ui/hook/lua/ui/game/ping.lua
+info: moho64ui: long frame 1016 (6.4 s): 50.7 ms: before 0.0, wait 0.0, input 0.0, scripts 3.0, drawing 1.5 (recording 1.5), host 42.7, showing 3.5 (the world's picture 0.0), the card 5.4; in it: (host: the loading screen or the game's interface started) 42.7, (start: SetupUI) 19.4, (start: StartGameUI) 14.8, (start: the session's load finished) 4.8, (start: the setup's sync, the first beat begun) 3.7, (start: the world's picture opened) 3.7, (drawing a movie: /movies/UEF_load.sfd playing loop) 1.2
+info: moho64ui: the in-game interface is up
+info: moho64ui: provider:StopLoadingDialog ok
+debug: Found template with name Point defense
+debug: Found template with name Anti-air defense
+debug: Found template with name Anti-air defense
+debug: Found template with name Torpedo defense
+debug: Found template with name Extractor
+debug: Found template with name Extractor and storages
+debug: Found template with name Extractor, storages and fabricators
+debug: Found template with name Hydrocarbon
+debug: Found template with name Storages
+debug: Found template with name Storages and fabricators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Storages
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Power generators
+debug: Found template with name Walls
+debug: Found template with name Air grid
+debug: Found 23 templates
+info: moho64ui: event     8.475 console d3d_WindowsCursor on
+info: moho64ui: event     8.475 console ren_ViewError 0.004
+info: moho64ui: event     8.475 console ren_ClipDecalLevel 4
+info: moho64ui: event     8.475 console ren_DecalFadeFraction 0.25
+info: moho64ui: event     8.475 console Cam_Free off
+info: moho64ui: event     8.475 console res_AfterPrefetchDelay 10
+info: moho64ui: event     8.475 console res_PrefetcherActivityDelay 1
+debug: Preloading 1418 batch textures
+debug: Preloading 0 d3d textures
+debug: Preloading 0 models
+debug: Preloading 0 animations
+info: moho64ui: event     8.483 console range_RenderHighlighted true
+info: moho64ui: event     8.483 console range_RenderSelected true
+info: moho64ui: event     8.483 console range_RenderBuild true
+info: moho64ui: event     8.544 console cam_DefaultMiniLOD 1.8
+info: moho64ui: event     8.545 console cam_DefaultMiniLOD 0
+info: moho64ui: event     8.545 console ui_RenderCustomNames 0
+info: moho64ui: event     8.545 console UI_ForceLifbarsOnEnemy 0
+info: moho64ui: event     8.548 console SC_FrameTimeClamp 16.666666030884
+info: moho64ui: provider:CreateGameInterface ok
+info: moho64ui: the game's screen comes 7.93 s after the launch call: the load 7.80 s, then 0.13 s more (at tick 29)
+info: render: looks: as the map's first frame is drawn (the looks that depend on the card, the classic look; the device: Direct3D 12 on NVIDIA GeForce RTX 3070, ray tracing yes)
+info: render: looks: drawn as asked: the still scenery picked on the card
+info: render: looks: not asked for: ray reflections, the small lights' shadows by rays, bounce light, the ray tracing check view, FSR 3 (the temporal upscaler), frame generation, the sun's shadow worked out once a pixel
+info: render: looks: 0 asked for and drawn otherwise
+info: render: card: shaders this start: 0 compiled by DXC; 330 shaders taken from the shader cache (those just compiled into it among them)
+info: render: card: memory at the map's first frame: this program uses 645 MB of the card's own; the budget it may use 6379 MB (the system's for this program, less what other programs hold now; with --card-memory scaled to it instead)
+info: render: a pass's draws recorded on 2 threads at once (Direct3D 12)
+info: moho64ui: long frame 1017 (6.5 s): 131.4 ms: before 0.0, wait 0.0, input 0.0, scripts 0.0, drawing 0.1 (recording 0.0), host 87.2, showing 43.9 (the world's picture 43.9), the card 5.4; in it: (host: the loading screen or the game's interface started) 87.2, (start: CreateGameInterface) 81.4, InternalCreateBitmap 20.8, (a Lua collection: the interface's state, 43 MB left) 20.7, render: model /env/evergreen/props/trees/pine06_big_prop.bp 11.2, (start: the first beat's sync) 5.8, CMauiText:SetText 4.3, CMauiText:SetText 4.0, CMauiText:SetText 3.6, render: texture /env/common/splats/hydrocarbon_marker.dds (0.2 MB, read in 0.3 ms) 2.3, CMauiText:SetText 1.3, CMauiText:SetText 1.1
+debug: Session time: 00:00:00	Game time: 00:00:03	Heap: 0 / 0
+debug: moho64ui: world meshes shown: 7
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Assist_albedo.dds) at 0.0, 0.0, 0.0 scale 0.30
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Attack_albedo.dds) at 0.0, 0.0, 0.0 scale 0.30
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Assist_albedo.dds) at 0.0, 0.0, 0.0 scale 0.15
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/map-border_squ_cybran_a_SpecTeam.dds) at 0.0, 0.0, 0.0 scale 0.15
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Assist_albedo.dds) at 0.0, 0.0, 0.0 scale 0.15
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Assist_albedo.dds) at 0.0, 0.0, 0.0 scale 0.15
+debug: moho64ui:   FakeRings /env/Common/Props/sphere_lod0.scm (/meshes/game/Assist_albedo.dds) at 0.0, 0.0, 0.0 scale 0.15
+info: moho64ui: a picture over the whole window (1278x1022) is drawn by the graphics card, under the interface
+warning: Sim::SetCommandSource(0): invalid source -- ignoring following commands.
+debug: Caching 0 markers of type Island!
+debug: Caching 0 markers of type Naval Exclude!
+info: moho64ui: long frame 1018 (6.6 s): 71.7 ms: before 0.1, wait 0.0, input 0.0, scripts 17.2, drawing 7.7 (recording 7.6), host 0.1, showing 46.6 (the world's picture 43.3), the card 5.4; in it: render: model mesh:/env/common/props/sphere_lod0.scm|/meshes/game/Assist_albedo.dds|FakeRings|0.300000 32.6, (drawing a bitmap: /textures/ui/common/UEF_load.dds) 3.4, CMauiText:SetText 3.0, render: model mesh:/env/common/props/sphere_lod0.scm|/meshes/game/Attack_albedo.dds|FakeRings|0.300000 0.9, render: model mesh:/env/common/props/sphere_lod0.scm|/meshes/game/map-border_squ_cybran_a_SpecTeam.dds|FakeRings|0.150000 0.8, CMauiText:SetText 0.5
+debug: moho64ui: world meshes shown: 0
+info: *AI DEBUG: ARMY 	1	: Initiating Archetype using SetonsCustom
+info: *AI DEBUG: ARMY 	2	: Initiating Archetype using SetonsCustom
+info: *AI DEBUG: ARMY 	3	: Initiating Archetype using SetonsCustom
+info: *AI DEBUG: ARMY 	4	: Initiating Archetype using SetonsCustom
+debug: Session time: 00:00:10	Game time: 00:00:13	Heap: 0 / 0
+debug: Session time: 00:00:30	Game time: 00:00:33	Heap: 0 / 0
+info: render: a mesh's stored inverse rest disagrees with its bones' composed rest on 1 of 14 bones (the first: b04): 36 of its 326 vertices taken through the file's inverse, as the original skins them (off by up to 0.003)
+warning: No buildLocation or whatToBuild during ACU initialization
+warning: No buildLocation or whatToBuild during ACU initialization
+warning: No buildLocation or whatToBuild during ACU initialization
+debug: Session time: 00:00:40	Game time: 00:00:43	Heap: 0 / 0
+debug: Session time: 00:00:50	Game time: 00:00:53	Heap: 0 / 0
+warning: Error running lua script: ...ta\faforever\gamedata\lua.nx2\lua\ai\aiutilities.lua(3526): attempt to perform arithmetic on field `?' (a nil value)
+warning: stack traceback:
+warning:         ...ta\faforever\gamedata\lua.nx2\lua\ai\aiutilities.lua(3526): in function `GetBuildLocation'
+warning:         ...ogramdata\faforever\gamedata\lua.nx2\lua\platoon.lua(4744): in function <...ogramdata\faforever\gamedata\lua.nx2\lua\platoon.lua:4415>
+debug: Session time: 00:01:00	Game time: 00:01:03	Heap: 0 / 0
+info: moho64ui: long frame 11783 (72.0 s): 39.7 ms: before 0.0, wait 4.1, input 0.0, scripts 0.5, drawing 0.7 (recording 0.6), host 0.1, showing 34.4 (the world's picture 34.4), the card 2.2
+debug: Session time: 00:01:10	Game time: 00:01:13	Heap: 0 / 0
+info: moho64ui: long frame 14947 (91.2 s): 40.4 ms: before 0.0, wait 4.3, input 0.0, scripts 0.5, drawing 0.6 (recording 0.6), host 0.1, showing 34.8 (the world's picture 34.8), the card 2.2
+info: moho64ui: window: the interface drawn only where changed: 251 of 15000 frames whole, 1.7% of its pixels painted
+info: moho64ui: window: frame to frame 6.03 ms (middle), 7.49 (95%), 8.30 (99%), 40.39 longest; 2 of 13683 over 20 ms
+info: moho64ui: window: 13683 frames in 83.0 s, drawing 2.59 ms per frame
+info: moho64ui: window: per frame 6.07 ms in all: 0.47 ms the interface's frame (its scripts), 0.61 ms drawing the interface, 0.04 ms the host's step (the game's beats, the sounds), 1.93 ms showing it; the world's pictures 1.93 ms (13683, inside these)
+info: moho64ui: window: 830 beats: 1.85 ms each the simulation's, 0.78 ms the picture's update, 0.01 ms the sounds
+info: moho64ui: window: 21 of 13683 frames showed the world standing still (the next beat not there yet)
+info: moho64ui: window: mouse pointers shown: selectable
+info: moho64ui: ran 15000 frames
+info: moho64ui: session: The simulation is running.
+info: moho64ui: session: Map /maps/SCMP_009/SCMP_009.scmap, 6 armies, seed 12345
+info: moho64ui: session: Game time 1:28 (tick 880), 48 units
+info: moho64ui: the interface's last 95 event(s) (the program ends; times in seconds since the program started):
+info: moho64ui:   event     0.574 console remaster_look original
+info: moho64ui:   event     0.574 console remaster_frame_rate vsync
+info: moho64ui:   event     0.574 console remaster_low_latency 1
+info: moho64ui:   event     0.574 console remaster_graphics_api d3d12
+info: moho64ui:   event     0.574 console remaster_upscale 1
+info: moho64ui:   event     0.574 console remaster_temporal_upscale 0
+info: moho64ui:   event     0.574 console remaster_frame_generation 0
+info: moho64ui:   event     0.574 console remaster_atmosphere 0
+info: moho64ui:   event     0.574 console remaster_cloud_layout 0
+info: moho64ui:   event     0.574 console remaster_storm_clouds 0
+info: moho64ui:   event     0.574 console remaster_night_sky 0
+info: moho64ui:   event     0.575 console remaster_haze_mist 1
+info: moho64ui:   event     0.575 console remaster_soft_shadows 0
+info: moho64ui:   event     0.575 console remaster_outside_shadows 1
+info: moho64ui:   event     0.575 console remaster_ray_tracing 0
+info: moho64ui:   event     0.575 console remaster_rich_ground 0
+info: moho64ui:   event     0.575 console remaster_ground_detail 0
+info: moho64ui:   event     0.575 console remaster_snow_tracks 0
+info: moho64ui:   event     0.575 console remaster_weather_effects 0
+info: moho64ui:   event     0.575 console remaster_season 0
+info: moho64ui:   event     0.575 console remaster_water_ripples 0
+info: moho64ui:   event     0.575 console remaster_ocean_glitter 0
+info: moho64ui:   event     0.575 console remaster_sea_sparkle 0
+info: moho64ui:   event     0.575 console remaster_shore_soak 0
+info: moho64ui:   event     0.575 console remaster_land_mirror 1
+info: moho64ui:   event     0.575 console remaster_water_mirror 0
+info: moho64ui:   event     0.575 console remaster_effects 0
+info: moho64ui:   event     0.575 console remaster_effects_quality 1
+info: moho64ui:   event     0.575 console remaster_tracers 0
+info: moho64ui:   event     0.575 console remaster_contrail_vapour 1
+info: moho64ui:   event     0.575 console remaster_battle_effects 0
+info: moho64ui:   event     0.575 console remaster_scorch 1
+info: moho64ui:   event     0.575 console remaster_energy_shields 0
+info: moho64ui:   event     0.575 console remaster_shield_bend 2
+info: moho64ui:   event     0.575 console remaster_gateway 0
+info: moho64ui:   event     0.575 console remaster_warpin_colours 0
+info: moho64ui:   event     0.575 console remaster_unit_detail 0
+info: moho64ui:   event     0.575 console remaster_unit_glow 1
+info: moho64ui:   event     0.575 console remaster_lamp_colour 1
+info: moho64ui:   event     0.575 console remaster_head_lamp_colour 2
+info: moho64ui:   event     0.575 console remaster_hidden_outlines 0
+info: moho64ui:   event     0.575 console remaster_ghost_look 1
+info: moho64ui:   event     0.575 console remaster_guide 0
+info: moho64ui:   event     0.575 console remaster_cloak_look 1
+info: moho64ui:   event     0.575 console remaster_stealth_veil 0
+info: moho64ui:   event     0.575 console remaster_wrecks_once_seen 0
+info: moho64ui:   event     0.575 console remaster_wreck_poses 1
+info: moho64ui:   event     0.575 console remaster_allies_pause_marks 1
+info: moho64ui:   event     0.575 console remaster_photo_look 0
+info: moho64ui:   event     0.575 console remaster_sharpen 0
+info: moho64ui:   event     0.575 console remaster_lens 1
+info: moho64ui:   event     0.575 console UI_ForceLifbarsOnEnemy 0
+info: moho64ui:   event     0.575 console ui_RenderCustomNames 0
+info: moho64ui:   event     0.575 console ui_AlwaysRenderStrategicIcons 0
+info: moho64ui:   event     0.575 console ui_StrategicIconScale 1
+info: moho64ui:   event     0.575 console remaster_color_vision 0
+info: moho64ui:   event     0.575 console ui_DrawPathPreview 0
+info: moho64ui:   event     0.575 console remaster_menu_background flight
+info: moho64ui:   event     0.576 console remaster_menu_sound off
+info: moho64ui:   event     0.576 console ui_ScreenEdgeScrollView 1
+info: moho64ui:   event     0.576 console cam_ZoomAmount 0.40000000596046
+info: moho64ui:   event     0.576 console ui_KeyboardPanSpeed 90
+info: moho64ui:   event     0.576 console ui_KeyboardPanAccelerateMultiplier 4
+info: moho64ui:   event     0.576 console ui_KeyboardRotateSpeed 10
+info: moho64ui:   event     0.576 console ui_KeyboardRotateAccelerateMultiplier 2
+info: moho64ui:   event     0.576 console ui_ArrowKeysScrollView 1
+info: moho64ui:   event     0.576 console cam_ShakeMult 1
+info: moho64ui:   event     0.576 console SC_SecondaryAdapter false
+info: moho64ui:   event     0.576 console SC_ToggleCursorClip 0
+info: moho64ui:   event     0.576 console graphics_Fidelity 2
+info: moho64ui:   event     0.576 console shadow_Fidelity 3
+info: moho64ui:   event     0.576 console ren_MipSkipLevels 1
+info: moho64ui:   event     0.576 console SC_CameraScaleLOD 2
+info: moho64ui:   event     0.576 console ren_bloom 1
+info: moho64ui:   event     0.576 console ren_BloomBlurKernelScale 1.5
+info: moho64ui:   event     0.576 console SC_AntiAliasingSamples 4
+info: moho64ui:   event     2.127 console UI_RenderUnitBars true
+info: moho64ui:   event     2.127 console UI_NisRenderIcons true
+info: moho64ui:   event     2.127 console ren_SelectBoxes true
+info: moho64ui:   event     8.421 screen  a game begun
+info: moho64ui:   event     8.475 console d3d_WindowsCursor on
+info: moho64ui:   event     8.475 console ren_ViewError 0.004
+info: moho64ui:   event     8.475 console ren_ClipDecalLevel 4
+info: moho64ui:   event     8.475 console ren_DecalFadeFraction 0.25
+info: moho64ui:   event     8.475 console Cam_Free off
+info: moho64ui:   event     8.475 console res_AfterPrefetchDelay 10
+info: moho64ui:   event     8.475 console res_PrefetcherActivityDelay 1
+info: moho64ui:   event     8.483 console range_RenderHighlighted true
+info: moho64ui:   event     8.483 console range_RenderSelected true
+info: moho64ui:   event     8.483 console range_RenderBuild true
+info: moho64ui:   event     8.544 console cam_DefaultMiniLOD 1.8
+info: moho64ui:   event     8.545 console cam_DefaultMiniLOD 0
+info: moho64ui:   event     8.545 console ui_RenderCustomNames 0
+info: moho64ui:   event     8.545 console UI_ForceLifbarsOnEnemy 0
+info: moho64ui:   event     8.548 console SC_FrameTimeClamp 16.666666030884
+info: moho64ui: engine function CUIWorldView:GetRightMouseButtonOrder       1055.8 ms in all,    13047 calls,   0.081 ms a call
+info: moho64ui: engine function (GetRightMouseButtonOrder: the unit under the mouse)     972.2 ms in all,    12953 calls,   0.075 ms a call
+info: moho64ui: engine function GetMouseWorldPos                             855.5 ms in all,    14863 calls,   0.058 ms a call
+info: moho64ui: engine function GetPreference                                602.2 ms in all,    26390 calls,   0.023 ms a call
+info: moho64ui: engine function GetRolloverInfo                              474.3 ms in all,    13378 calls,   0.035 ms a call
+info: moho64ui: engine function (the picture's scene: the order lines)       129.5 ms in all,    13865 calls,   0.009 ms a call
+info: moho64ui: engine function CMauiText:SetText                             88.0 ms in all,    14386 calls,   0.006 ms a call
+info: moho64ui: engine function (the picture's scene: range rings)            72.7 ms in all,    13865 calls,   0.005 ms a call
+info: moho64ui: engine function (the picture's scene: SetScene)               53.7 ms in all,    13865 calls,   0.004 ms a call
+info: moho64ui: engine function (the picture's scene: hover, buildings)       45.5 ms in all,    13865 calls,   0.003 ms a call
+info: moho64ui: engine function CUIWorldMesh:SetHidden                        45.1 ms in all,   181779 calls,   0.000 ms a call
+info: moho64ui: engine function IsKeyDown                                     38.9 ms in all,    41013 calls,   0.001 ms a call
+info: moho64ui: engine function (the picture's scene: meshes)                 30.3 ms in all,    13865 calls,   0.002 ms a call
+info: moho64ui: engine function InternalCreateBitmap                          28.1 ms in all,      423 calls,   0.066 ms a call
+info: moho64ui: engine function CMauiMovie:InternalSet                        28.1 ms in all,        1 calls,  28.123 ms a call
+info: moho64ui: engine function (the picture's scene: the selection)          23.6 ms in all,    13865 calls,   0.002 ms a call
+info: moho64ui: engine function (GetRightMouseButtonOrder: RightClickOrder)      13.8 ms in all,    12953 calls,   0.001 ms a call
+info: moho64ui: engine function GetEconomyTotals                              11.5 ms in all,     1760 calls,   0.007 ms a call
+info: moho64ui: engine function GetSelectedUnits                               9.7 ms in all,    41015 calls,   0.000 ms a call
+info: moho64ui: engine function GetCamera                                      8.4 ms in all,    13990 calls,   0.001 ms a call
+info: moho64ui: engine function (the picture's scene: Draw)                    8.3 ms in all,    13865 calls,   0.001 ms a call
+info: moho64ui: engine function CMauiControl:GetAlpha                          7.2 ms in all,    14280 calls,   0.001 ms a call
+info: moho64ui: engine function AudioSetLanguage                               6.3 ms in all,        2 calls,   3.152 ms a call
+info: moho64ui: engine function CUIWorldView:HasHighlightCommand               4.0 ms in all,    13047 calls,   0.000 ms a call
+info: moho64ui: engine function GetSessionClients                              3.7 ms in all,      487 calls,   0.008 ms a call
+info: moho64ui: engine function CMauiText:SetNewFont                           3.6 ms in all,      303 calls,   0.012 ms a call
+info: moho64ui: engine function InternalCreateText                             3.5 ms in all,      181 calls,   0.020 ms a call
+info: moho64ui: engine function CMauiBitmap:SetNewTexture                      3.2 ms in all,      590 calls,   0.005 ms a call
+info: moho64ui: engine function GetGameTime                                    2.0 ms in all,      851 calls,   0.002 ms a call
+info: moho64ui: engine function CMauiControl:SetAlpha                          1.7 ms in all,     1951 calls,   0.001 ms a call
+info: game fingerprint: 441 ticks, 0.02 s spent hashing (0.045 ms a tick: rng, sim and armies 0.008, units 0.018, projectiles 0.003, props 0.007, other entities 0.002; the longest call 0.17 ms at tick 0)
+info: moho64ui: the replay proof: wrote 441 ticks, 0.0452 ms a tick on average, the longest single call 0.1700 ms (D:/my_games/fa-remaster-notes/bench/tour\replays\Player\LastGame.SCFAReplay.gfp)
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation PATH (path searches): made 0, taken 0, changed 0, none 0, thrown 0, checked 0; beats ahead 0 (items 0), under the minimum 31; taken over the work units left 0; serial: after a stop 0 (0.00 s), no result 0 (0.00 s)
+info: moho64 speculation PATH (second plays, the searches the units cut): made 0, taken 0, made but not the units left 0, thrown 0, checked 0
+info: moho64ui: sound: 185 cues played, 93.9 s of sound mixed
+info: moho64ui: sound: 71 wave banks mapped (283 MB of files), 18 streamed, 0 read whole (0.0 MB); waves touched: 6.4 MB on the thread, 0.0 MB here
+info: moho64ui: closed in order

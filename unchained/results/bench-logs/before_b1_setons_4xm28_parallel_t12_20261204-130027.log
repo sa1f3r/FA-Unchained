@@ -1,0 +1,1470 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\РЎР°Р№С„РµСЂ\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: moho64: 26 search paths, 29127 files
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\m28-variant', mounted as '/mods/m28-variant/'
+info: moho64: the session's mod /mods/m28-variant mounted from d:\my_games\fa-remaster\mods\m28-variant
+info: moho64: session /maps/SCMP_009/SCMP_009.scmap: 6 armies, 0 command sources, focus army 0, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_009'
+info: moho64: the sim's worker pool: 12 thread(s)
+info: Active game mods for blueprint loading:
+info:         "M28AI (FA Remastered variant)" vnil (0d29f3a8-74a8-4458-ad1e-a1609bca6973) by nil
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Loading: modded files from "M28AI (FA Remastered variant)" mod
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 5 modded, and 74 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_009/scmp_009.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5359 (1645 entity), 1888 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/simInit.lua with /mods/m28-variant/hook/lua/simInit.lua
+info: Hooked /lua/system/class.lua with /mods/m28-variant/hook/lua/system/class.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/scenarioframework.lua with /mods/m28-variant/hook/lua/scenarioframework.lua
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/sim/scenarioutilities.lua with /mods/m28-variant/hook/lua/sim/scenarioutilities.lua
+info: Unable to hook CreateArmyGroupAsPlatoon
+info: Hooked /lua/sim/navutils.lua with /mods/m28-variant/hook/lua/sim/navutils.lua
+info: Hooked /lua/simping.lua with /mods/m28-variant/hook/lua/simping.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/scenariotriggers.lua with /mods/m28-variant/hook/lua/scenariotriggers.lua
+info: Hooked /lua/simobjectives.lua with /mods/m28-variant/hook/lua/simobjectives.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_009/SCMP_009_save.lua
+info: Loading script file: 	/maps/SCMP_009/SCMP_009_script.lua
+debug: moho64: SetupSession 0.00 s
+info: Hooked /lua/aibrain.lua with /mods/m28-variant/hook/lua/aibrain.lua
+info: Hooked /lua/simutils.lua with /mods/m28-variant/hook/lua/simutils.lua
+info: Hooked /lua/wreckage.lua with /mods/m28-variant/hook/lua/wreckage.lua
+info: Hooked /lua/sim/prop.lua with /mods/m28-variant/hook/lua/sim/prop.lua
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+info: Hooked /lua/aibrains/index.lua with /mods/m28-variant/hook/lua/aibrains/index.lua
+debug: moho64: CreateArmies 0.01 s
+warning:  NUM PROPS = 5182
+debug: moho64: map props 0.15 s
+info: Initialize Armies brain nickname is AI UEF
+info: Hooked /lua/shield.lua with /mods/m28-variant/hook/lua/shield.lua
+info: Hooked /lua/defaultunits.lua with /mods/m28-variant/hook/lua/defaultunits.lua
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Hooked /lua/sim/unit.lua with /mods/m28-variant/hook/lua/sim/unit.lua
+info: Hooked /lua/sim/weapon.lua with /mods/m28-variant/hook/lua/sim/weapon.lua
+debug: Sim mod detected - adding in missing fields to unit class to improve compatibility
+info: Hooked /lua/sim/units/commandunit.lua with /mods/m28-variant/hook/lua/sim/units/commandunit.lua
+info: Hooked /lua/sim/units/acuunit.lua with /mods/m28-variant/hook/lua/sim/units/acuunit.lua
+info: Hooked /lua/sim/defaultweapons.lua with /mods/m28-variant/hook/lua/sim/defaultweapons.lua
+info: Hooked /lua/sim/weapons/defaultprojectileweapon.lua with /mods/m28-variant/hook/lua/sim/weapons/defaultprojectileweapon.lua
+info: Initialize Armies brain nickname is AI Aeon
+info: Initialize Armies brain nickname is AI Cybran
+info: Initialize Armies brain nickname is AI Seraphim
+info: Initialize Armies brain nickname is civilian
+debug: generated compression trees: 0.000000
+debug: generated neighbors and labels: 0.000000
+debug: generated marker metadata: 0.000000
+debug: NavGenerator - culled 187 labels
+debug: cleaning up generated data: 0.000000
+debug: generated tree information: 0.000000
+debug: Generated in 0.00 seconds
+debug: Allocating 19.5mb memory
+debug: Allocated megabytes for labels: 0.173958
+debug: Number of labels: 239.000000
+debug: Number of cells: 47873.000000
+debug: { -- table: 000005AA59F8DC80 (200 bytes)
+debug:   Air = { -- table: 000005AA59F8DDC0 (200 bytes)
+debug:     Labels = 1,
+debug:     Neighbors = 1860,
+debug:     PathableLeafs = 256,
+debug:     Subdivisions = 0,
+debug:     UnpathableLeafs = 0
+debug:   },
+debug:   Amphibious = { -- table: 000005AA59F8DD00 (200 bytes)
+debug:     Labels = 90,
+debug:     Neighbors = 107602,
+debug:     PathableLeafs = 7323,
+debug:     Subdivisions = 4990,
+debug:     UnpathableLeafs = 7903
+debug:   },
+debug:   Hover = { -- table: 000005AA59F8DD40 (200 bytes)
+debug:     Labels = 62,
+debug:     Neighbors = 101948,
+debug:     PathableLeafs = 7184,
+debug:     Subdivisions = 4599,
+debug:     UnpathableLeafs = 6869
+debug:   },
+debug:   Land = { -- table: 000005AA59F8DCC0 (200 bytes)
+debug:     Labels = 76,
+debug:     Neighbors = 103548,
+debug:     PathableLeafs = 6438,
+debug:     Subdivisions = 4920,
+debug:     UnpathableLeafs = 8578
+debug:   },
+debug:   Water = { -- table: 000005AA59F8DD80 (200 bytes)
+debug:     Labels = 10,
+debug:     Neighbors = 21638,
+debug:     PathableLeafs = 1176,
+debug:     Subdivisions = 1022,
+debug:     UnpathableLeafs = 2146
+debug:   }
+debug: }
+info: M28 variant: navigational mesh made ahead at tick 0
+debug: moho64: BeginSession 1.12 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+info: moho64: sim start-up ok
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64: MOHO64_PAR_PATH=on (the default: a game with the fixes, more than one thread): the path searches are played ahead (beats of 4 searches or more)
+info:  -- Navigational mesh generator -- 
+info: Generated in 0.00 seconds
+info: Allocating 19.5mb memory
+info: M28 variant: navigational mesh made ahead taken at tick 1
+info: Dont already have nickname for .nickname=AI UEF
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Aeon
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Cybran
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Seraphim
+info: Calling overseer manager via a fork
+info: SendForkedMessageForSpecialUseOnly: M28 Sent chat message from brain AI UEF at time=0. Is oOptionalOnlyBrainToSendTo nil=true; bOnlySendToTeam=false; sMessageType=LoadingMap; sMessage=Analysing map (M28 v326), wait a minute
+warning: false	M28Warning: Count=1: GameTime 0: Non standard settings={ -- table: 000005AA5C544B00 (48 bytes)
+warning:   "Combined army setting=Nil; Inherit setting=Nil; Engi setting=nil" }
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28overseer.lua(489): in function <...\fa-remaster\mods\m28-variant\lua\ai\m28overseer.lua:215>
+info: moho64: MOHO64_PAR_RECON=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64: MOHO64_PAR_BLIPS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 2048 items
+info: moho64: MOHO64_PAR_INTELCOORDS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: CreateNewTeam: Recorded non-civilian brain AI UEF with chat personality 1 and index 1 for team 1; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Cybran with chat personality 12 and index 3 for team 1; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Aeon with chat personality 8 and index 2 for team 2; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Seraphim with chat personality 13 and index 4 for team 2; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: Hooked /lua/sim/projectile.lua with /mods/m28-variant/hook/lua/sim/projectile.lua
+info: Hooked /lua/seraphimunits.lua with /mods/m28-variant/hook/lua/seraphimunits.lua
+info: SendForkedMessageForSpecialUseOnly: M28 Sent chat message from brain AI UEF at time=41. Is oOptionalOnlyBrainToSendTo nil=true; bOnlySendToTeam=false; sMessageType=Start; sMessage=[Fletcher]: You freaks are going to pay for what you did to Earth.
+info: moho64 stats tick 600: units 29 (aircraft 0, flying 0, dying 0), created 74, projectiles 4; lua heap 295785 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 336 (effects 115, decals to expire 91)
+info: moho64 stats tick 600: collector at the beat's end: longest 12.10 ms (last 600 beats) / 12.10 ms (all), mean 0.179 ms, beats over 2/5/10/20/50 ms: 17/3/1/0/0
+info: moho64 stats tick 600: incremental collector: objects 1179864 (alive after the last cycle 600632), cycles 11, last step 0 units (largest 240000), last atomic 6404 units (largest 6404; of it re-graying 6403 units for 17400 written tables, largest 6403 / 17400), verify failures 0
+info: moho64 profile tick 1000 (ms/tick): economy 0.02 navigators+paths 0.24 steering 0.00 weapons 0.00 commands 0.04 threads 2.99 entitypass 0.09 anim 0.00 projectiles 0.00 recon 0.01 formations 0.00 killcleanup 0.00 advancecoords 0.01 destroy+sync 0.12
+info: moho64 profile tick 1000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.02 threads 2.97 entitypass 0.02 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.00
+info: moho64 stats tick 1200: units 67 (aircraft 5, flying 5, dying 0), created 114, projectiles 10; lua heap 414087 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 424 (effects 184, decals to expire 92)
+info: moho64 stats tick 1200: collector at the beat's end: longest 0.00 ms (last 600 beats) / 12.10 ms (all), mean 0.090 ms, beats over 2/5/10/20/50 ms: 17/3/1/0/0
+info: moho64 stats tick 1200: incremental collector: objects 1783238 (alive after the last cycle 600632), cycles 11, last step 0 units (largest 240000), last atomic 6404 units (largest 6404; of it re-graying 6403 units for 17400 written tables, largest 6403 / 17400), verify failures 0
+info: moho64 stats tick 1800: units 126 (aircraft 6, flying 6, dying 0), created 183, projectiles 37; lua heap 550130 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 597 (effects 303, decals to expire 92)
+info: moho64 stats tick 1800: collector at the beat's end: longest 2.15 ms (last 600 beats) / 12.10 ms (all), mean 0.260 ms, beats over 2/5/10/20/50 ms: 18/3/1/0/0
+info: moho64 stats tick 1800: incremental collector: objects 2463052 (alive after the last cycle 600632), cycles 11, last step 35644 units (largest 240000), last atomic 6404 units (largest 6404; of it re-graying 6403 units for 17400 written tables, largest 6403 / 17400), verify failures 0
+info: moho64 profile tick 2000 (ms/tick): economy 0.03 navigators+paths 0.24 steering 0.02 weapons 0.02 commands 0.11 threads 1.56 entitypass 0.22 anim 0.00 projectiles 0.00 recon 0.02 formations 0.01 killcleanup 0.00 advancecoords 0.01 destroy+sync 0.52
+info: moho64 profile tick 2000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.04 threads 1.54 entitypass 0.08 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.00
+warning: false	M28ERROR Count=1: GameTime 203: Dont have valid water or land zone but are looking to build a resource
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(1750): in function `GetBlueprintAndLocationToBuild'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10976): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=1: GameTime 203: Unable to find build location, iActionToAssign=1; P88Z37; sBlueprint=urb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28ERROR Count=2: GameTime 204: Dont have valid water or land zone but are looking to build a resource
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(1750): in function `GetBlueprintAndLocationToBuild'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10976): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=2: GameTime 204: Unable to find build location, iActionToAssign=1; P88Z37; sBlueprint=urb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=1: GameTime 210: Unable to find build location, iActionToAssign=1; P88Z40; sBlueprint=xsb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+info: moho64 stats tick 2400: units 185 (aircraft 8, flying 6, dying 0), created 253, projectiles 39; lua heap 704353 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 780 (effects 394, decals to expire 148)
+info: moho64 stats tick 2400: collector at the beat's end: longest 1.20 ms (last 600 beats) / 12.10 ms (all), mean 0.392 ms, beats over 2/5/10/20/50 ms: 18/3/1/0/0
+info: moho64 stats tick 2400: incremental collector: objects 3209150 (alive after the last cycle 600632), cycles 11, last step 37477 units (largest 240000), last atomic 6404 units (largest 6404; of it re-graying 6403 units for 17400 written tables, largest 6403 / 17400), verify failures 0
+info: moho64 profile tick 3000 (ms/tick): economy 0.04 navigators+paths 0.27 steering 0.03 weapons 0.03 commands 0.14 threads 2.03 entitypass 0.35 anim 0.00 projectiles 0.00 recon 0.03 formations 0.01 killcleanup 0.00 advancecoords 0.03 destroy+sync 0.72
+info: moho64 profile tick 3000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.05 threads 1.99 entitypass 0.14 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.01
+info: moho64 stats tick 3000: units 251 (aircraft 10, flying 10, dying 0), created 334, projectiles 35; lua heap 341567 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 992 (effects 534, decals to expire 182)
+info: moho64 stats tick 3000: collector at the beat's end: longest 5.58 ms (last 600 beats) / 12.10 ms (all), mean 0.428 ms, beats over 2/5/10/20/50 ms: 25/5/1/0/0
+info: moho64 stats tick 3000: incremental collector: objects 1904396 (alive after the last cycle 1402724), cycles 12, last step 0 units (largest 240000), last atomic 14964 units (largest 14964; of it re-graying 14963 units for 172198 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: false	M28Warning: Count=1: GameTime 347: Unable to find build location, iActionToAssign=1; P88Z23; sBlueprint=uab1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 3600: units 344 (aircraft 15, flying 13, dying 1), created 456, projectiles 67; lua heap 543392 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 1372 (effects 750, decals to expire 274)
+info: moho64 stats tick 3600: collector at the beat's end: longest 0.00 ms (last 600 beats) / 12.10 ms (all), mean 0.357 ms, beats over 2/5/10/20/50 ms: 25/5/1/0/0
+info: moho64 stats tick 3600: incremental collector: objects 3037707 (alive after the last cycle 1402724), cycles 12, last step 0 units (largest 240000), last atomic 14964 units (largest 14964; of it re-graying 14963 units for 172198 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 4000 (ms/tick): economy 0.04 navigators+paths 0.43 steering 0.04 weapons 0.04 commands 0.20 threads 2.43 entitypass 0.42 anim 0.00 projectiles 0.00 recon 0.05 formations 0.01 killcleanup 0.00 advancecoords 0.04 destroy+sync 0.05
+info: moho64 profile tick 4000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.07 threads 2.39 entitypass 0.16 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.01
+info: moho64 stats tick 4200: units 434 (aircraft 18, flying 17, dying 0), created 568, projectiles 60; lua heap 737830 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 1802 (effects 947, decals to expire 461)
+info: moho64 stats tick 4200: collector at the beat's end: longest 0.00 ms (last 600 beats) / 12.10 ms (all), mean 0.306 ms, beats over 2/5/10/20/50 ms: 25/5/1/0/0
+info: moho64 stats tick 4200: incremental collector: objects 4133697 (alive after the last cycle 1402724), cycles 12, last step 0 units (largest 240000), last atomic 14964 units (largest 14964; of it re-graying 14963 units for 172198 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 4800: units 533 (aircraft 25, flying 25, dying 0), created 690, projectiles 69; lua heap 933957 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 2306 (effects 1266, decals to expire 621)
+info: moho64 stats tick 4800: collector at the beat's end: longest 3.94 ms (last 600 beats) / 12.10 ms (all), mean 0.396 ms, beats over 2/5/10/20/50 ms: 31/5/1/0/0
+info: moho64 stats tick 4800: incremental collector: objects 5217222 (alive after the last cycle 1402724), cycles 12, last step 42339 units (largest 240000), last atomic 14964 units (largest 14964; of it re-graying 14963 units for 172198 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 5000 (ms/tick): economy 0.04 navigators+paths 0.77 steering 0.05 weapons 0.05 commands 0.18 threads 2.89 entitypass 0.58 anim 0.00 projectiles 0.00 recon 0.09 formations 0.03 killcleanup 0.00 advancecoords 0.09 destroy+sync 0.85
+info: moho64 profile tick 5000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.08 threads 2.81 entitypass 0.25 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.01
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 5400: units 656 (aircraft 35, flying 35, dying 0), created 860, projectiles 132; lua heap 467507 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 3028 (effects 1747, decals to expire 834)
+info: moho64 stats tick 5400: collector at the beat's end: longest 6.10 ms (last 600 beats) / 12.10 ms (all), mean 0.391 ms, beats over 2/5/10/20/50 ms: 33/7/1/0/0
+info: moho64 stats tick 5400: incremental collector: objects 2318742 (alive after the last cycle 1211680), cycles 13, last step 0 units (largest 251956), last atomic 13492 units (largest 14964; of it re-graying 13491 units for 119114 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 6000 (ms/tick): economy 0.05 navigators+paths 1.25 steering 0.06 weapons 0.07 commands 0.22 threads 3.59 entitypass 0.74 anim 0.00 projectiles 0.00 recon 0.12 formations 0.06 killcleanup 0.00 advancecoords 0.13 destroy+sync 0.22
+info: moho64 profile tick 6000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.09 threads 3.50 entitypass 0.34 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.02
+info: moho64 stats tick 6000: units 741 (aircraft 31, flying 28, dying 3), created 1014, projectiles 96; lua heap 719720 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 3474 (effects 1933, decals to expire 1081)
+info: moho64 stats tick 6000: collector at the beat's end: longest 2.42 ms (last 600 beats) / 12.10 ms (all), mean 0.355 ms, beats over 2/5/10/20/50 ms: 35/7/1/0/0
+info: moho64 stats tick 6000: incremental collector: objects 3667028 (alive after the last cycle 1211680), cycles 13, last step 33300 units (largest 251956), last atomic 13492 units (largest 14964; of it re-graying 13491 units for 119114 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 6600: units 814 (aircraft 46, flying 45, dying 3), created 1161, projectiles 105; lua heap 461939 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 4005 (effects 2276, decals to expire 1246)
+info: moho64 stats tick 6600: collector at the beat's end: longest 6.75 ms (last 600 beats) / 12.10 ms (all), mean 0.361 ms, beats over 2/5/10/20/50 ms: 52/8/1/0/0
+info: moho64 stats tick 6600: incremental collector: objects 2233565 (alive after the last cycle 903894), cycles 14, last step 0 units (largest 396183), last atomic 4380 units (largest 14964; of it re-graying 4379 units for 23729 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 7000 (ms/tick): economy 0.06 navigators+paths 1.46 steering 0.07 weapons 0.08 commands 0.21 threads 4.38 entitypass 0.78 anim 0.00 projectiles 0.00 recon 0.16 formations 0.07 killcleanup 0.00 advancecoords 0.17 destroy+sync 0.61
+info: moho64 profile tick 7000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.08 threads 4.27 entitypass 0.32 anim 0.00 projectiles 0.00 recon 0.01 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.02
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: false	M28Warning: Count=1: GameTime 709: Couldnt find anything to reclaim but we have refreshed the zone in the last second, mass value post refresh was less than pre refresh, see log for more info
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(6888): in function `GetEngineerToReclaimNearbyArea'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(11219): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(19793): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(20278): in function `ConsiderWaterZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21143): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua(2333): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua:1818>
+info: GetEngineerToReclaimNearbyArea: Post warning message: iPlateauOrPond=80; iLandOrWaterZone=19; iMinIndividualValueOverride=nil; subrefHighestIndividualReclaim=169.49250793457
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 7200: units 867 (aircraft 57, flying 55, dying 5), created 1292, projectiles 129; lua heap 383323 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 4148 (effects 2329, decals to expire 1293)
+info: moho64 stats tick 7200: collector at the beat's end: longest 7.23 ms (last 600 beats) / 12.10 ms (all), mean 0.358 ms, beats over 2/5/10/20/50 ms: 64/9/1/0/0
+info: moho64 stats tick 7200: incremental collector: objects 1709169 (alive after the last cycle 898379), cycles 15, last step 0 units (largest 399029), last atomic 4114 units (largest 14964; of it re-graying 4113 units for 9310 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(779): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 7800: units 901 (aircraft 53, flying 50, dying 1), created 1388, projectiles 110; lua heap 296236 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 4302 (effects 2406, decals to expire 1314)
+info: moho64 stats tick 7800: collector at the beat's end: longest 6.87 ms (last 600 beats) / 12.10 ms (all), mean 0.358 ms, beats over 2/5/10/20/50 ms: 77/10/1/0/0
+info: moho64 stats tick 7800: incremental collector: objects 1174990 (alive after the last cycle 898379), cycles 15, last step 33590 units (largest 399404), last atomic 4121 units (largest 14964; of it re-graying 4120 units for 18488 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 8000 (ms/tick): economy 0.06 navigators+paths 1.68 steering 0.10 weapons 0.09 commands 0.21 threads 4.54 entitypass 0.81 anim 0.00 projectiles 0.01 recon 0.18 formations 0.08 killcleanup 0.00 advancecoords 0.19 destroy+sync 0.41
+info: moho64 profile tick 8000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.08 threads 4.41 entitypass 0.32 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.02
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: false	M28Warning: Count=1: GameTime 814: Are trying to send reclaim order with min threshold below the amount in the zone so the engineer will likely end up wasting time on lower value reclaim
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(6683): in function `TryToGetReclaimForSegmentOrAroundEngineer'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(6851): in function `GetEngineerToReclaimNearbyArea'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(11219): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(19793): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(19942): in function `ConsiderWaterZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21143): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua(2333): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua:1818>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 stats tick 8400: units 949 (aircraft 57, flying 44, dying 1), created 1510, projectiles 138; lua heap 511279 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 4883 (effects 2745, decals to expire 1486)
+info: moho64 stats tick 8400: collector at the beat's end: longest 1.38 ms (last 600 beats) / 12.10 ms (all), mean 0.334 ms, beats over 2/5/10/20/50 ms: 77/10/1/0/0
+info: moho64 stats tick 8400: incremental collector: objects 2557915 (alive after the last cycle 938787), cycles 16, last step 0 units (largest 399404), last atomic 4121 units (largest 14964; of it re-graying 4120 units for 18488 written tables, largest 14963 / 172198), verify failures 0
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: false	M28Warning: Count=2: GameTime 846: Are trying to send reclaim order with min threshold below the amount in the zone so the engineer will likely end up wasting time on lower value reclaim
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(6683): in function `TryToGetReclaimForSegmentOrAroundEngineer'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(6851): in function `GetEngineerToReclaimNearbyArea'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(11219): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(19793): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(19942): in function `ConsiderWaterZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21143): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua(2333): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28navy.lua:1818>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: false	M28Warning: Count=1: GameTime 870: Unable to find build location, iActionToAssign=14; P88Z22; sBlueprint=urb1106
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(18853): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(1037): in function `AltDodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(781): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+warning: Error running lua script: ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): attempt to call a table value
+warning: stack traceback:
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(813): in function `DodgeShot'
+warning:         ...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua(783): in function <...mes\fa-remaster\mods\m28-variant\lua\ai\m28micro.lua:514>
+info: moho64 profile tick 9000 (ms/tick): economy 0.06 navigators+paths 1.39 steering 0.11 weapons 0.10 commands 0.24 threads 4.65 entitypass 0.84 anim 0.00 projectiles 0.00 recon 0.18 formations 0.08 killcleanup 0.00 advancecoords 0.20 destroy+sync 0.44
+info: moho64 profile tick 9000 lua (ms/tick): economy 0.00 navigators+paths 0.00 steering 0.00 weapons 0.00 commands 0.09 threads 4.51 entitypass 0.33 anim 0.00 projectiles 0.00 recon 0.00 formations 0.00 killcleanup 0.00 advancecoords 0.00 destroy+sync 0.02
+info: moho64 stats tick 9000: units 1011 (aircraft 60, flying 60, dying 0), created 1668, projectiles 119; lua heap 407847 KB (collector threshold 4194303 KB), effect/decal/manipulator objects 5507 (effects 3071, decals to expire 1673)
+info: moho64 stats tick 9000: collector at the beat's end: longest 7.77 ms (last 600 beats) / 12.10 ms (all), mean 0.342 ms, beats over 2/5/10/20/50 ms: 94/12/1/0/0
+info: moho64 stats tick 9000: incremental collector: objects 1900716 (alive after the last cycle 972466), cycles 17, last step 0 units (largest 399404), last atomic 4738 units (largest 14964; of it re-graying 4737 units for 27921 written tables, largest 14963 / 172198), verify failures 0
+info: moho64: ran 9000 ticks
+info: moho64: timing: rules 0.68 s, sim start-up 1.62 s, 9000 ticks 50.59 s (5.62 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 2293, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation PATH (path searches): made 34904, taken 34366, changed 0, none 0, thrown 0, checked 0; beats ahead 3512 (items 34904), under the minimum 2484; taken over the work units left 122; serial: after a stop 4114 (1.25 s), no result 270 (0.02 s)
+info: moho64 speculation PATH (second plays, the searches the units cut): made 217, taken 217, made but not the units left 0, thrown 0, checked 0
+moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 2293, thrown 0, checked 0
+moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+landnav profile: execute 0.77 s, path work 3.60 s, deliver 0.05 s, background 0.08 s (9000 ticks)
+landnav profile: pre-pass 3.31 s; clusters made ahead 291938 (taken by searches 122280, dropped 144184), made by searches themselves 33291 (25881 of them in the queues' work)
+path ahead stops taken: dirty 4114 stale 0 map 0 unitgrid 0 cache 0
+moho64 speculation PATH (path searches): made 34904, taken 34366, changed 0, none 0, thrown 0, checked 0; beats ahead 3512 (items 34904), under the minimum 2484; taken over the work units left 122; serial: after a stop 4114 (1.25 s), no result 270 (0.02 s)
+moho64 speculation PATH (second plays, the searches the units cut): made 217, taken 217, made but not the units left 0, thrown 0, checked 0
+profile: 9000 ticks, tick time 50.6 s: mean 5.619 ms, p50 4.937, p95 11.422, p99 17.012, max 671.052; 178.0 ticks/s (17.8 x game speed); Lua 31.1 s = 61.5% of the tick time (and 0.00 s between ticks); peak working set 1319 MB
+profile: phase economy              0.39 s (  0.8%), Lua     0.00 s (  0.0% of the phase)
+profile: phase navigators+paths     7.73 s ( 15.3%), Lua     0.00 s (  0.0% of the phase)
+profile: phase steering             0.47 s (  0.9%), Lua     0.00 s (  0.0% of the phase)
+profile: phase weapons              0.49 s (  1.0%), Lua     0.02 s (  3.9% of the phase)
+profile: phase commands             1.56 s (  3.1%), Lua     0.60 s ( 38.6% of the phase)
+profile: phase threads             29.05 s ( 57.4%), Lua    28.41 s ( 97.8% of the phase)
+profile: phase entitypass           4.83 s (  9.5%), Lua     1.95 s ( 40.4% of the phase)
+profile: phase anim                 0.02 s (  0.0%), Lua     0.00 s (  0.0% of the phase)
+profile: phase projectiles          0.03 s (  0.1%), Lua     0.00 s (  0.1% of the phase)
+profile: phase recon                0.84 s (  1.7%), Lua     0.03 s (  3.1% of the phase)
+profile: phase formations           0.35 s (  0.7%), Lua     0.00 s (  0.0% of the phase)
+profile: phase killcleanup          0.01 s (  0.0%), Lua     0.00 s (  6.7% of the phase)
+profile: phase advancecoords        0.88 s (  1.7%), Lua     0.00 s (  0.0% of the phase)
+profile: phase destroy+sync         3.93 s (  7.8%), Lua     0.11 s (  2.9% of the phase)
+profile: Lua source threads-ai          26.71 s
+profile: Lua source threads-unit         0.95 s
+profile: Lua source threads-other        0.75 s
+profile: Lua source calls-unit           1.52 s
+profile: Lua source calls-projectile     0.10 s
+profile: Lua source calls-weapon         0.04 s
+profile: Lua source calls-brain          0.01 s
+profile: Lua source calls-entity         0.93 s
+profile: Lua source calls-other          0.00 s
+profile: Lua source sim-callbacks        0.00 s
+profile: Lua source engine               0.11 s
+profile: parallel advancecoords: grid spans     4328 calls, wall     0.11 s, busy     0.20 s (1.86 x on 12 threads), longest task 0.113 ms, waiting 1.07 s
+profile: parallel beat-start snapshot      9000 calls, wall     0.15 s, busy     0.19 s (1.25 x on 12 threads), longest task 0.070 ms, waiting 1.53 s
+profile: parallel entity pass A            9000 calls, wall     0.60 s, busy     3.57 s (5.99 x on 12 threads), longest task 0.279 ms, waiting 3.56 s
+profile: parallel entity pass C            9000 calls, wall     0.52 s, busy     3.44 s (6.62 x on 12 threads), longest task 0.355 ms, waiting 2.76 s
+profile: parallel entity pass C1           9000 calls, wall     0.27 s, busy     0.35 s (1.31 x on 12 threads), longest task 0.209 ms, waiting 2.87 s
+profile: parallel entity pass D            9000 calls, wall     0.25 s, busy     0.55 s (2.23 x on 12 threads), longest task 0.191 ms, waiting 2.40 s
+profile: parallel formations: committed places     8620 calls, wall     0.07 s, busy     0.06 s (0.78 x on 12 threads), longest task 0.045 ms, waiting 0.66 s
+profile: parallel formations: pending places     8620 calls, wall     0.03 s, busy     0.02 s (0.46 x on 12 threads), longest task 0.023 ms, waiting 0.38 s
+profile: parallel lua: weak tables cleared        8 calls, wall     0.02 s, busy     0.04 s (2.28 x on 12 threads), longest task 4.657 ms, waiting 0.18 s
+profile: parallel lua: weak tables' modes        8 calls, wall     0.00 s, busy     0.01 s (9.52 x on 12 threads), longest task 0.041 ms, waiting 0.00 s
+profile: parallel navigators               9000 calls, wall     0.40 s, busy     1.50 s (3.76 x on 12 threads), longest task 0.248 ms, waiting 3.29 s
+profile: parallel navigators snapshot      9000 calls, wall     0.15 s, busy     0.24 s (1.59 x on 12 threads), longest task 0.065 ms, waiting 1.47 s
+profile: parallel path clusters ahead (32)     5238 calls, wall     0.41 s, busy     1.92 s (4.73 x on 12 threads), longest task 0.393 ms, waiting 2.70 s
+profile: parallel path clusters ahead (8)     5383 calls, wall     2.61 s, busy    16.61 s (6.37 x on 12 threads), longest task 2.401 ms, waiting 13.17 s
+profile: parallel path grid build            34 calls, wall     0.11 s, busy     1.00 s (8.77 x on 12 threads), longest task 4.502 ms, waiting 0.37 s
+profile: parallel path searches ahead      3512 calls, wall     1.81 s, busy     3.25 s (1.79 x on 12 threads), longest task 15.740 ms, waiting 18.53 s
+profile: parallel steering                 9000 calls, wall     0.32 s, busy     1.34 s (4.23 x on 12 threads), longest task 0.212 ms, waiting 2.47 s
+profile: parallel steering snapshot        9000 calls, wall     0.08 s, busy     0.06 s (0.80 x on 12 threads), longest task 0.017 ms, waiting 0.82 s
+profile: parallel weapons acquire          9000 calls, wall     0.26 s, busy     0.59 s (2.28 x on 12 threads), longest task 0.351 ms, waiting 2.50 s
+profile: serial share of the beats 83.9% (parallel stages 8.15 s of the tick time 50.57 s)

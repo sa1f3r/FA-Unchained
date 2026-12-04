@@ -1,0 +1,284 @@
+﻿info: DISK: AddSearchPath: a file in memory, mounted as '/preferences/game.prefs'
+info: Client version: 2026.11.2
+info: Game version: 3841
+info: Game type: faf
+info: Process - Failed to find process priority and affinity related functions, this may impact your framerate
+info: Loading custom vault path: D:/Documents/My Games/Gas Powered Games/Supreme Commander Forged Alliance
+info: mounting content: effects.nx2
+info: mounting content: env.nx2
+info: mounting content: etc.nx2
+info: mounting content: loc.nx2
+info: mounting content: lua.nx2
+info: mounting content: meshes.nx2
+info: mounting content: projectiles.nx2
+info: mounting content: textures.nx2
+info: mounting content: units.nx2
+info: mounting content: effects.scd
+info: mounting content: env.scd
+info: mounting content: loc_RU.scd
+info: mounting content: meshes.scd
+info: mounting content: mods.scd
+info: mounting content: objects.scd
+info: mounting content: projectiles.scd
+info: mounting content: props.scd
+info: mounting content: skins.scd
+info: mounting content: textures.scd
+info: mounting content: units.scd
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\effects.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\env.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\etc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\loc.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\lua.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\meshes.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\projectiles.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\textures.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'c:\programdata\faforever\gamedata\units.nx2', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\effects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\env.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\loc_ru.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\meshes.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\mods.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\objects.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\projectiles.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\props.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\skins.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\textures.scd', mounted as '/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\gamedata\units.scd', mounted as '/'
+info: DISK: AddSearchPath: 'c:\users\РЎР°Р№С„РµСЂ\appdata\local\gas powered games\supreme commander forged alliance', mounted as '/preferences/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\movies', mounted as '/movies/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\sounds', mounted as '/sounds/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\maps', mounted as '/maps/'
+info: DISK: AddSearchPath: 'd:\steamlibrary\steamapps\common\supreme commander forged alliance\fonts', mounted as '/fonts/'
+info: moho64: 26 search paths, 29127 files
+info: DISK: AddSearchPath: 'd:\my_games\fa-remaster\mods\m28-variant', mounted as '/mods/m28-variant/'
+info: moho64: the session's mod /mods/m28-variant mounted from d:\my_games\fa-remaster\mods\m28-variant
+info: moho64: session /maps/SCMP_009/SCMP_009.scmap: 6 armies, 0 command sources, focus army 0, seed 12345, cheats off
+info: moho64: PreGameData.CurrentMapDir '/maps/scmp_009'
+info: moho64: the sim's worker pool: 12 thread(s)
+info: Active game mods for blueprint loading:
+info:         "M28AI (FA Remastered variant)" vnil (0d29f3a8-74a8-4458-ad1e-a1609bca6973) by nil
+info: Blueprints Loading... '*.bp' files
+info: Blueprints Loading: original files from /effects directory
+info: Blueprints Loading: original files from /env directory
+info: Blueprints Loading: original files from /meshes directory
+info: Blueprints Loading: original files from /projectiles directory
+info: Blueprints Loading: original files from /props directory
+info: Blueprints Loading: original files from /units directory
+info: Blueprints Loading: modded files from "M28AI (FA Remastered variant)" mod
+info: Blueprints Extracting mesh...
+info: Blueprints Modding...
+info: Blueprints Loading... completed: 606 original, 5 modded, and 74 preset units
+info: Blueprints Loading... completed: 395 original and 0 modded projectiles
+info: Blueprints Registering...
+info: moho64: the beat's order: parallel (docs/parallel-mode.md)
+info: moho64: dead shells and ended tasks, props, motors and every other entity that is no unit are deleted during the game (level 3; MOHO64_KEEP_DEAD=1 keeps every object to the game's end)
+info: moho64: the game version's rules: 3840
+info: moho64: MOHO64_PAR_MOTION=on (the default: a game with the fixes, more than one thread): the entity pass's contact searches are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_AIM=on (the default: a game with the fixes, more than one thread): the aim controllers' muzzles are made ahead (beats of 1024 units or more)
+info: moho64: MOHO64_PAR_NAV=on (the default: a game with the fixes, more than one thread): the navigators' unit tests are played ahead (an army's stage of 48 navigators or more)
+info: Background task "Map loader /maps/scmp_009/scmp_009.scmap" finished.
+info: moho64: the engine's script fixes are on: 11 hook files from d:\my_games\fa-remaster\data\fixes\hook
+debug: moho64: 20 named footprints
+debug: moho64: sim blueprints: 5359 (1645 entity), 1888 categories
+info: moho64: 10 remaster aliases of emitter files registered
+info: Hooked /lua/simInit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\siminit.lua
+info: Hooked /lua/simInit.lua with /mods/m28-variant/hook/lua/simInit.lua
+info: Hooked /lua/system/class.lua with /mods/m28-variant/hook/lua/system/class.lua
+info: Hooked /lua/system/trashbag.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\system\trashbag.lua
+debug: moho64: stub HasLocalizedVO
+debug: moho64: stub AudioSetLanguage
+debug: Lua sim environment initialized with game version 3841, game type FAF and at commit hash f643861f1a37c4f7d72d66582d7cd495c442a515
+info: Hooked /lua/scenarioframework.lua with /mods/m28-variant/hook/lua/scenarioframework.lua
+info: Hooked /lua/sim/scenarioutilities.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\scenarioutilities.lua
+info: Hooked /lua/sim/scenarioutilities.lua with /mods/m28-variant/hook/lua/sim/scenarioutilities.lua
+info: Unable to hook CreateArmyGroupAsPlatoon
+info: Hooked /lua/sim/navutils.lua with /mods/m28-variant/hook/lua/sim/navutils.lua
+info: Hooked /lua/simping.lua with /mods/m28-variant/hook/lua/simping.lua
+info: Hooked /lua/scenariotriggers.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\scenariotriggers.lua
+info: Hooked /lua/scenariotriggers.lua with /mods/m28-variant/hook/lua/scenariotriggers.lua
+info: Hooked /lua/simobjectives.lua with /mods/m28-variant/hook/lua/simobjectives.lua
+info: Hooked /lua/ai/gridreclaim.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\ai\gridreclaim.lua
+info: Loading save file: 	/maps/SCMP_009/SCMP_009_save.lua
+info: Loading script file: 	/maps/SCMP_009/SCMP_009_script.lua
+debug: moho64: SetupSession 0.00 s
+info: Hooked /lua/aibrain.lua with /mods/m28-variant/hook/lua/aibrain.lua
+info: Hooked /lua/simutils.lua with /mods/m28-variant/hook/lua/simutils.lua
+info: Hooked /lua/wreckage.lua with /mods/m28-variant/hook/lua/wreckage.lua
+info: Hooked /lua/sim/prop.lua with /mods/m28-variant/hook/lua/sim/prop.lua
+info: Hooked /lua/effecttemplates.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effecttemplates.lua
+info: Hooked /lua/effectutilitiesuef.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\effectutilitiesuef.lua
+info: Hooked /lua/aibrains/components/jammermanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\jammermanagerbraincomponent.lua
+info: Hooked /lua/aibrains/components/energymanagerbraincomponent.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\aibrains\components\energymanagerbraincomponent.lua
+info: Hooked /lua/aibrains/index.lua with /mods/m28-variant/hook/lua/aibrains/index.lua
+debug: moho64: CreateArmies 0.01 s
+warning:  NUM PROPS = 5182
+debug: moho64: map props 0.16 s
+info: Initialize Armies brain nickname is AI UEF
+info: Hooked /lua/shield.lua with /mods/m28-variant/hook/lua/shield.lua
+info: Hooked /lua/defaultunits.lua with /mods/m28-variant/hook/lua/defaultunits.lua
+info: Hooked /lua/sim/units/structureunit.lua with d:\my_games\fa-remaster\data\fixes\hook\lua\sim\units\structureunit.lua
+info: Hooked /lua/sim/unit.lua with /mods/m28-variant/hook/lua/sim/unit.lua
+info: Hooked /lua/sim/weapon.lua with /mods/m28-variant/hook/lua/sim/weapon.lua
+debug: Sim mod detected - adding in missing fields to unit class to improve compatibility
+info: Hooked /lua/sim/units/commandunit.lua with /mods/m28-variant/hook/lua/sim/units/commandunit.lua
+info: Hooked /lua/sim/units/acuunit.lua with /mods/m28-variant/hook/lua/sim/units/acuunit.lua
+info: Hooked /lua/sim/defaultweapons.lua with /mods/m28-variant/hook/lua/sim/defaultweapons.lua
+info: Hooked /lua/sim/weapons/defaultprojectileweapon.lua with /mods/m28-variant/hook/lua/sim/weapons/defaultprojectileweapon.lua
+info: Initialize Armies brain nickname is AI Aeon
+info: Initialize Armies brain nickname is AI Cybran
+info: Initialize Armies brain nickname is AI Seraphim
+info: Initialize Armies brain nickname is civilian
+debug: generated compression trees: 0.000000
+debug: generated neighbors and labels: 0.000000
+debug: generated marker metadata: 0.000000
+debug: NavGenerator - culled 187 labels
+debug: cleaning up generated data: 0.000000
+debug: generated tree information: 0.000000
+debug: Generated in 0.00 seconds
+debug: Allocating 19.5mb memory
+debug: Allocated megabytes for labels: 0.173958
+debug: Number of labels: 239.000000
+debug: Number of cells: 47873.000000
+debug: { -- table: 000003E6A1F6D980 (200 bytes)
+debug:   Air = { -- table: 000003E6A1F6DAC0 (200 bytes)
+debug:     Labels = 1,
+debug:     Neighbors = 1860,
+debug:     PathableLeafs = 256,
+debug:     Subdivisions = 0,
+debug:     UnpathableLeafs = 0
+debug:   },
+debug:   Amphibious = { -- table: 000003E6A1F6DA00 (200 bytes)
+debug:     Labels = 90,
+debug:     Neighbors = 107602,
+debug:     PathableLeafs = 7323,
+debug:     Subdivisions = 4990,
+debug:     UnpathableLeafs = 7903
+debug:   },
+debug:   Hover = { -- table: 000003E6A1F6DA40 (200 bytes)
+debug:     Labels = 62,
+debug:     Neighbors = 101948,
+debug:     PathableLeafs = 7184,
+debug:     Subdivisions = 4599,
+debug:     UnpathableLeafs = 6869
+debug:   },
+debug:   Land = { -- table: 000003E6A1F6D9C0 (200 bytes)
+debug:     Labels = 76,
+debug:     Neighbors = 103548,
+debug:     PathableLeafs = 6438,
+debug:     Subdivisions = 4920,
+debug:     UnpathableLeafs = 8578
+debug:   },
+debug:   Water = { -- table: 000003E6A1F6DA80 (200 bytes)
+debug:     Labels = 10,
+debug:     Neighbors = 21638,
+debug:     PathableLeafs = 1176,
+debug:     Subdivisions = 1022,
+debug:     UnpathableLeafs = 2146
+debug:   }
+debug: }
+info: M28 variant: navigational mesh made ahead at tick 0
+debug: moho64: BeginSession 1.03 s
+info: moho64: EffectTemplates.lua names 10 remaster aliases, all registered
+info: moho64: sim start-up ok
+info: moho64: fingerprint to D:\my_games\fa-remaster-notes\logs\fingerprints\b1_setons_4xm28_parallel_t12.opt.fp
+info: moho64: MOHO64_PLACE=sim: 1 L3 cache(s) of one size (32768 KB): the threads stay where the system puts them (the sim's thread not pinned)
+info: moho64: MOHO64_PAR_PATH=on (the default: a game with the fixes, more than one thread): the path searches are played ahead (beats of 4 searches or more)
+info:  -- Navigational mesh generator -- 
+info: Generated in 0.00 seconds
+info: Allocating 19.5mb memory
+info: M28 variant: navigational mesh made ahead taken at tick 1
+info: Dont already have nickname for .nickname=AI UEF
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Aeon
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Cybran
+info: Calling overseer manager via a fork
+info: Dont already have nickname for .nickname=AI Seraphim
+info: Calling overseer manager via a fork
+info: SendForkedMessageForSpecialUseOnly: M28 Sent chat message from brain AI UEF at time=0. Is oOptionalOnlyBrainToSendTo nil=true; bOnlySendToTeam=false; sMessageType=LoadingMap; sMessage=Analysing map (M28 v326), wait a minute
+warning: false	M28Warning: Count=1: GameTime 0: Non standard settings={ -- table: 000003E6A45B4640 (48 bytes)
+warning:   "Combined army setting=Nil; Inherit setting=Nil; Engi setting=nil" }
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28overseer.lua(489): in function <...\fa-remaster\mods\m28-variant\lua\ai\m28overseer.lua:215>
+info: moho64: MOHO64_PAR_RECON=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: moho64: MOHO64_PAR_BLIPS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 2048 items
+info: moho64: MOHO64_PAR_INTELCOORDS=on (the default: a game with the fixes, more than one thread): on the worker pool in beats with at least 1024 items
+info: CreateNewTeam: Recorded non-civilian brain AI UEF with chat personality 1 and index 1 for team 1; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Cybran with chat personality 12 and index 3 for team 1; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Aeon with chat personality 8 and index 2 for team 2; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: CreateNewTeam: Recorded non-civilian brain AI Seraphim with chat personality 13 and index 4 for team 2; Land team=nil; Air subteam=nil; M28Easy=false; M28AI=true; Unit prioritisation=nil; rating (FAF only)=675; oBrain.Rating=675
+info: Hooked /lua/sim/projectile.lua with /mods/m28-variant/hook/lua/sim/projectile.lua
+info: Hooked /lua/seraphimunits.lua with /mods/m28-variant/hook/lua/seraphimunits.lua
+info: SendForkedMessageForSpecialUseOnly: M28 Sent chat message from brain AI UEF at time=41. Is oOptionalOnlyBrainToSendTo nil=true; bOnlySendToTeam=false; sMessageType=Start; sMessage=[Fletcher]: You freaks are going to pay for what you did to Earth.
+warning: false	M28ERROR Count=1: GameTime 203: Dont have valid water or land zone but are looking to build a resource
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(1750): in function `GetBlueprintAndLocationToBuild'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10976): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=1: GameTime 203: Unable to find build location, iActionToAssign=1; P88Z37; sBlueprint=urb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28ERROR Count=2: GameTime 204: Dont have valid water or land zone but are looking to build a resource
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(1750): in function `GetBlueprintAndLocationToBuild'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10976): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=2: GameTime 204: Unable to find build location, iActionToAssign=1; P88Z37; sBlueprint=urb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+warning: false	M28Warning: Count=1: GameTime 210: Unable to find build location, iActionToAssign=1; P88Z40; sBlueprint=xsb1103
+warning: stack traceback:
+warning:         [C]: in function `assert'
+warning:         [C]: in function `pcall'
+warning:         ...fa-remaster\mods\m28-variant\lua\ai\m28utilities.lua(285): in function `ErrorHandler'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(10994): in function `ConsiderActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17313): in function `HaveActionToAssign'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(17919): in function `ConsiderMinorLandZoneEngineerAssignment'
+warning:         ...\fa-remaster\mods\m28-variant\lua\ai\m28engineer.lua(21148): in function `?'
+warning:         ...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua(12718): in function <...ames\fa-remaster\mods\m28-variant\lua\ai\m28land.lua:11871>
+info: fingerprint: 3001 beats, 2.81 s spent hashing (0.935 ms a beat: rng, sim and armies 0.016, units 0.027, projectiles 0.003, props 0.675 + their order 0.183, other entities 0.025, the line 0.006)
+info: moho64: ran 3000 ticks
+info: moho64: timing: rules 0.71 s, sim start-up 1.53 s, 3000 ticks 13.00 s (4.33 ms/tick)
+debug: moho64: stub calls      1 AudioSetLanguage
+warning: moho64 tripwire: the engine function AudioSetLanguage is a stub: a script called it and nothing was done
+debug: moho64: stub calls      1 HasLocalizedVO
+warning: moho64 tripwire: the engine function HasLocalizedVO is a stub: a script called it and nothing was done
+info: moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+info: moho64 speculation PATH (path searches): made 64, taken 64, changed 0, none 0, thrown 0, checked 0; beats ahead 12 (items 64), under the minimum 533; taken over the work units left 0; serial: after a stop 0 (0.00 s), no result 0 (0.00 s)
+info: moho64 speculation PATH (second plays, the searches the units cut): made 0, taken 0, made but not the units left 0, thrown 0, checked 0
+moho64 speculation MOTION (surface contacts): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation AIM (muzzles): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation NAV (navigators' unit tests): made 0, taken 0, changed 0, none 0, thrown 0, checked 0
+moho64 speculation PATH (path searches): made 64, taken 64, changed 0, none 0, thrown 0, checked 0; beats ahead 12 (items 64), under the minimum 533; taken over the work units left 0; serial: after a stop 0 (0.00 s), no result 0 (0.00 s)
+moho64 speculation PATH (second plays, the searches the units cut): made 0, taken 0, made but not the units left 0, thrown 0, checked 0
