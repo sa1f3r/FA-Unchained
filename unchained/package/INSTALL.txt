@@ -60,7 +60,7 @@ IMPORTANT: FAF HAS TWO DIFFERENT FOLDERS. Do not mix them up:
 
 4. INSTALL
 ----------
-1) Unzip FA-Unchained-v1.0.0-win64.zip anywhere, for example to D:\Games\FA-Unchained.
+1) Unzip FA-Unchained-v1.0.1-win64.zip anywhere, for example to D:\Games\FA-Unchained.
    The path may have spaces and non-Latin letters. Leave the Steam game and FAF folders alone.
 2) install.cfg usually needs no change. Only if C:\ProgramData\FAForever has no bin\init_faf.lua (the FAF client's
    data folder was moved), open install.cfg in Notepad and write the folder that holds bin\init_faf.lua, with
@@ -98,6 +98,14 @@ build has none: the path is set in install.cfg.)
     Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\mods
   Install mods through the FAF client (Vault -> Mods -> Install) or unzip them into that folder by hand.
   Tick them in the lobby as usual.
+- Campaign: Main menu -> Campaign, here in FA Unchained. NOT the FAF client's Coop tab and not Steam: both start
+  the old exe, and you get the plain FAF game, without this engine. Here the six Forged Alliance operations play.
+  What to expect:
+  * An operation cannot be saved yet (section 7): play it in one sitting.
+  * Your mods are off in the campaign. FAF's own scripts start an operation with only GPG's Campaign Branch mod;
+    FAF itself does the same.
+  * No time of day or weather: those are lobby options, and the campaign has no lobby. Each map has its own light.
+  * The first operations are small, and the old exe ran them smoothly too. The multicore gain shows in big battles.
 - Graphics. The game starts at the top settings: the Ultra preset, with ray tracing where the card can do it.
   * On the first start a "Recommended settings for this PC" box may come up in the main menu. It means the top
     settings are heavy for your card. Click "Use recommended": preset, textures and shadows are chosen for your
@@ -127,13 +135,16 @@ Works:
   + Mods from FAF's mods folder, UI and gameplay. A mod that calls an engine function not written yet may work
     only in part.
   + Replays of your own games.
+  + The campaign's six operations, from this program's own menu (section 5). Checked: each on Hard loads in
+    4-6 s and plays its first 100 s of game without a script error; operation 1 ran 80 minutes of game.
   + The current FAF (3841): every engine change on top of it was checked.
 Does not work, or not checked:
   - Saving in the middle of a game: the engine's save function is not written yet. Replays work.
   - The lobby option Prebuilt units (a starting base) does nothing.
   - Some effects (teleport and the like) look different: three emitter functions are not written.
-  - Online play through FAF: the FAF client starts its own old exe; this engine is separate.
-  - The campaign: not checked.
+  - Online play through FAF, and the FAF client's Coop tab: the FAF client starts its own old exe; this engine is
+    separate.
+  - The campaign played to an operation's end: not checked yet. Saving it: see Saving above.
   - Compiled-in-advance shaders are for Direct3D 12 only (the default). If you switch Options -> Graphics API to
     Vulkan, the first start spends a few minutes compiling shaders.
   - FAF's standard AI sometimes logs an error at aiutilities.lua(3526). One of its engineers then drops the

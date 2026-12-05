@@ -55,7 +55,7 @@ without those limits, in a build tuned for speed.
 
 ## Download
 
-**[⬇ FA-Unchained v1.0.0 for Windows x64 (41 MB)](https://github.com/sa1f3r/FA-Unchained/releases/latest)**
+**[⬇ FA-Unchained v1.0.1 for Windows x64 (41 MB)](https://github.com/sa1f3r/FA-Unchained/releases/latest)**
 
 You need Forged Alliance (Steam or another licence) and the FAF client, started once. Quick start [below](#install);
 the full guide is in the zip ([INSTALL.txt](unchained/package/INSTALL.txt), [УСТАНОВКА.txt](unchained/package/УСТАНОВКА.txt)).
@@ -215,9 +215,10 @@ window says FA Remastered too). To uninstall, delete the game folder and that on
 |---|---|
 | Skirmish vs AI, all four factions, maps from FAF and Steam | **Saving** mid-game: the engine's save function isn't written yet. Replays work |
 | Multicore simulation, 64-bit memory | **Online play.** The FAF client launches its own exe; this engine is separate |
-| FAF's AIs and M28 | **Campaign**: not checked (the engine's author lists it as not playable yet) |
+| FAF's AIs and M28 | **Campaign**: an operation can't be saved yet, and none has been played to its end in a check |
 | Mods from the FAF vault, UI and gameplay* | Lobby option *Prebuilt units* does nothing |
 | Replays of your own games | A few effects (teleport and the like) look different: three emitter functions are missing |
+| The campaign's six operations, from FA-Unchained's own menu ([not the FAF client](#faq)) | |
 | FAF 3841, the current version (checked) | Precompiled shaders cover Direct3D 12 only; switching to Vulkan compiles them once, for a few minutes |
 | | FAF's standard AI sometimes logs an error at `aiutilities.lua(3526)` and one engineer drops a building. The cause is not proven yet |
 
@@ -231,6 +232,18 @@ scripts call that are still stubs are listed in [`unchained/results/engine-stubs
 
 No. The FAF client starts its own game executable and talks to FAF's servers; this engine is separate and has no
 multiplayer. For online games use FAF as usual. The two live side by side happily.
+</details>
+
+<details>
+<summary><b>I started the campaign and got plain FAF. Why?</b></summary>
+
+Because the FAF client started it. The client's Coop tab (and Steam) always runs the old 32-bit exe, so you get
+the plain game. Start `FA Unchained.exe` and choose **Campaign** in its main menu: the six Forged Alliance
+operations play there: each loads on Hard in 4–6 s and plays without a script error (checked over the first
+100 s of every operation and 80 minutes of operation 1; none yet to its end). Expect three differences from a
+skirmish. Your mods are off: FAF's own scripts start an
+operation with GPG's Campaign Branch mod only, as in FAF. There is no time of day or weather, which are lobby
+options. And an operation can't be saved yet.
 </details>
 
 <details>
