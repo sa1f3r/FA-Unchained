@@ -105,6 +105,10 @@ class Air {
   // without them.
   bool sunlight = false;
   gfx::Texture heights, woods;
+  // [hangs] The map's sky cube (TextureCache::SkyCube), set by the world before Build: the sky's light in the air where
+  // there is no computed sky (SkyInAir reads it, kEnvironmentSlot). Bound by Build itself: the gather runs before the
+  // scene's passes bind it, and in a device's first frames (a map opened behind, a device made anew) nothing else has.
+  gfx::Texture sky;
   // (airfix) The ground, set by the world before Build (with `heights`): no air is gathered under it, and nothing is
   // summed past where each column of cells meets it (view.h, AirAt). Its heights' unit (Terrain::HeightUnit; 0: no
   // ground known, the cells go on under it as before), the map's width and height, the water's level (-1e9: none).

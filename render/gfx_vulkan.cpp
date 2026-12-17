@@ -549,6 +549,7 @@ struct TextureRec {
   bool storage = false;                   // a storage target (written by compute shaders)
   int slices = 1;                         // its slices, when a volume
   std::vector<VkImageView> storageViews;  // storage targets: each level as compute shaders write it
+  uint32_t kind = SpirvImage::Plain;      // [hangs] its view's kind; a storage target's levels: Storage or StorageVolume
 };
 
 struct BackgroundPipeline;
@@ -970,6 +971,18 @@ class VulkanDevice final : public Device {
   std::vector<std::unique_ptr<Layout>> layouts_;
   const Layout* LayoutFor(const std::vector<SpirvImage>& images);
   const Layout* layout_ = nullptr;  // the bound pipeline's
+  // [hangs] a slot's view of another kind than the shader reads there (left bound by what was drawn before): an empty
+  // one of its kind instead, as Vulkan asks (VUID-vkCmdDraw-viewType-07752), said once (recorders too: under the lock)
+  std::mutex kindsMutex_;
+  std::vector<uint64_t> kindsSaid_;
+  void SayOtherKind(uint32_t binding, uint32_t want, uint32_t have, uint32_t id) {  // (binding: of set 0, kTexBinding + t or kStorageBinding + u)
+    std::lock_guard<std::mutex> lock(kindsMutex_);
+    const uint64_t said = uint64_t{binding} | uint64_t{want} << 16 | uint64_t{have} << 24;
+    if (std::find(kindsSaid_.begin(), kindsSaid_.end(), said) != kindsSaid_.end()) return;
+    kindsSaid_.push_back(said);
+    printf("render: Vulkan: %c%u is read as image kind %u, but kind %u was left bound there (texture %u, %dx%d): it is given an empty one\n", binding >= kStorageBinding ? 'u' : 't', binding >= kStorageBinding ? binding - kStorageBinding : binding - kTexBinding,
+           want, have, id, textures_[id].width, textures_[id].height);
+  }
   TextureRec dummy_[5];  // what an empty texture slot shows when the card has no null descriptors (by SpirvImage::Kind, to Volume)
   VkBuffer dummyBuffer_ = VK_NULL_HANDLE;  // and an empty shader buffer slot
 
@@ -1031,6 +1044,7 @@ class VulkanDevice final : public Device {
   }
   void NoteLost(const char* where, bool made);
   std::atomic<bool> lost_{false}, loseNext_{false};
+  bool saidUntraceable_ = false;  // [hangs] (instances no ray can be traced through: said once, MakeScene)
   mutable std::mutex lostMutex_;
   std::string lostReason_;
   // the pass begun: its attachments, and whether it has begun drawing (begun again after a copy in its
@@ -3198,6 +3212,7 @@ Texture VulkanDevice::CreateTexture(const TextureDesc& desc) {
   VkImageViewCreateInfo vi{VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO};
   vi.image = rec.image;
   vi.viewType = desc.cube && desc.layers == 6 ? VK_IMAGE_VIEW_TYPE_CUBE : desc.layers > 1 ? VK_IMAGE_VIEW_TYPE_2D_ARRAY : VK_IMAGE_VIEW_TYPE_2D;
+  rec.kind = desc.cube && desc.layers == 6 ? SpirvImage::Cube : desc.layers > 1 ? SpirvImage::Array : SpirvImage::Plain;  // [hangs]
   vi.format = format;
   if (desc.format == Format::A8)  // (reads as (0, 0, 0, a))
     vi.components = {VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_R};
@@ -3348,6 +3363,7 @@ std::unique_ptr<Device::Prepared> VulkanDevice::PrepareTexture(const TextureDesc
   VkImageViewCreateInfo vi{VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO};
   vi.image = rec.image;
   vi.viewType = desc.cube && desc.layers == 6 ? VK_IMAGE_VIEW_TYPE_CUBE : desc.layers > 1 ? VK_IMAGE_VIEW_TYPE_2D_ARRAY : VK_IMAGE_VIEW_TYPE_2D;
+  rec.kind = desc.cube && desc.layers == 6 ? SpirvImage::Cube : desc.layers > 1 ? SpirvImage::Array : SpirvImage::Plain;  // [hangs]
   vi.format = format;
   if (desc.format == Format::A8) vi.components = {VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_R};
   if (desc.format == Format::BC5) vi.components = {VK_COMPONENT_SWIZZLE_R, VK_COMPONENT_SWIZZLE_G, VK_COMPONENT_SWIZZLE_ZERO, VK_COMPONENT_SWIZZLE_R};
@@ -3560,6 +3576,7 @@ bool VulkanDevice::MakeTarget(const TargetDesc& desc, TextureRec* out) {
     VkImageViewCreateInfo vi{VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO};
     vi.image = rec.image;
     vi.viewType = volume ? VK_IMAGE_VIEW_TYPE_3D : VK_IMAGE_VIEW_TYPE_2D;
+    rec.kind = volume ? SpirvImage::Volume : SpirvImage::Plain;  // [hangs] (its levels written: StorageVolume or Storage, KindOf)
     vi.format = format;
     vi.subresourceRange = {VK_IMAGE_ASPECT_COLOR_BIT, 0, static_cast<uint32_t>(desc.mips), 0, 1};
     if (vkCreateImageView(device_, &vi, nullptr, &rec.view) != VK_SUCCESS) return false;
@@ -3608,6 +3625,7 @@ bool VulkanDevice::MakeTarget(const TargetDesc& desc, TextureRec* out) {
   VkImageViewCreateInfo vi{VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO};
   vi.image = rec.image;
   vi.viewType = desc.layers > 1 ? VK_IMAGE_VIEW_TYPE_2D_ARRAY : VK_IMAGE_VIEW_TYPE_2D;
+  rec.kind = samples > 1 ? SpirvImage::MultiSample : desc.layers > 1 ? SpirvImage::Array : SpirvImage::Plain;  // [hangs]
   vi.format = format;
   vi.subresourceRange = {aspect, 0, 1, 0, static_cast<uint32_t>(desc.layers)};
   if (vkCreateImageView(device_, &vi, nullptr, &rec.view) != VK_SUCCESS) return false;
@@ -4802,10 +4820,15 @@ void VulkanDevice::Dispatch(uint32_t x, uint32_t y, uint32_t z) {
       VkImageView view = VK_NULL_HANDLE;
       if (storage) {
         const auto& b = boundStorage_[image.binding - kStorageBinding + k];
-        if (b.first && textures_[b.first].used) view = textures_[b.first].storageViews[static_cast<size_t>(b.second)];
+        if (b.first && textures_[b.first].used) {
+          view = textures_[b.first].storageViews[static_cast<size_t>(b.second)];
+          const uint32_t have = textures_[b.first].kind == SpirvImage::Volume ? SpirvImage::StorageVolume : SpirvImage::Storage;
+          if (have != image.kind) SayOtherKind(image.binding + k, image.kind, have, b.first), view = VK_NULL_HANDLE;  // [hangs]
+        }
       } else {
         const uint32_t id = boundTextures_[image.binding - kTexBinding + k];
         view = id ? textures_[id].view : VK_NULL_HANDLE;
+        if (view && textures_[id].kind != image.kind) SayOtherKind(image.binding + k, image.kind, textures_[id].kind, id), view = VK_NULL_HANDLE;  // [hangs]
         if (!view && !nullDescriptors_ && image.kind <= SpirvImage::Volume) view = dummy_[image.kind].view;
       }
       empty = empty || (!view && !nullDescriptors_);
@@ -5069,16 +5092,27 @@ bool VulkanDevice::MakeScene(Structure* scene, const SceneInstance* instances, u
   // the instances, in this frame's memory
   const Span s = Allocate(sizeof(VkAccelerationStructureInstanceKHR) * std::max<uint32_t>(count, 1), 16);
   if (!s.cpu) return false;
-  uint32_t n = 0;
+  uint32_t n = 0, untraceable = 0;
   for (uint32_t i = 0; i < count; ++i) {
     const StructureRec* g = instances ? Find(instances[i].geometry) : nullptr;
     if (!g || g->scene || !g->parts.empty()) continue;  // (and a geometry whose build could not be made)
     VkAccelerationStructureInstanceKHR d{};
-    std::memcpy(d.transform.matrix, instances[i].transform, sizeof d.transform.matrix);
     d.instanceCustomIndex = instances[i].id & 0xffffffu;
-    d.mask = instances[i].mask;
+    if (TraceableTransform(instances[i].transform)) {
+      std::memcpy(d.transform.matrix, instances[i].transform, sizeof d.transform.matrix);
+      d.mask = instances[i].mask;
+    } else {  // [hangs] (gfx.h: in its place, at the identity, seen by no ray)
+      d.transform.matrix[0][0] = d.transform.matrix[1][1] = d.transform.matrix[2][2] = 1;
+      d.mask = 0;
+      ++untraceable;
+    }
     d.accelerationStructureReference = g->address;
     std::memcpy(s.cpu + sizeof d * n++, &d, sizeof d);
+  }
+  if (untraceable && !saidUntraceable_) {
+    saidUntraceable_ = true;
+    fprintf(stderr, "render: the ray tracing scene: %u of its %u instances have a matrix no ray can be traced through (not finite, or flat): kept out of the rays' sight (said once)\n",
+            untraceable, n);
   }
   VkAccelerationStructureGeometryKHR geometry{VK_STRUCTURE_TYPE_ACCELERATION_STRUCTURE_GEOMETRY_KHR};
   geometry.geometryType = VK_GEOMETRY_TYPE_INSTANCES_KHR;
@@ -5186,6 +5220,12 @@ VkDescriptorSet VulkanDevice::MakeDrawSet(const Layout* layout, const uint32_t* 
   // used again)
   VkImageView views[kTexSlots];
   for (int i = 0; i < kTexSlots; ++i) views[i] = textures[i] ? textures_[textures[i]].view : VK_NULL_HANDLE;
+  for (const auto& image : layout->images)  // [hangs] (SayOtherKind)
+    if (image.kind <= SpirvImage::Volume)
+      for (uint32_t k = 0; k < image.count; ++k) {
+        const uint32_t i = image.binding - kTexBinding + k, id = textures[i];
+        if (views[i] && textures_[id].kind != image.kind) SayOtherKind(image.binding + k, image.kind, textures_[id].kind, id), views[i] = VK_NULL_HANDLE;
+      }
   if (!nullDescriptors_)
     for (const auto& image : layout->images)
       for (uint32_t k = 0; k < image.count; ++k)

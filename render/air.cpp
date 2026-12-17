@@ -560,6 +560,7 @@ void Air::Build(View* view, const Camera& camera, gfx::Texture sunShadows, gfx::
   device_->SetTexture(kShadowMapSlot, sunShadows);
   device_->SetTexture(kLampShadowSlot, lampShadows);
   device_->SetTexture(7, ground ? heights : gfx::Texture{});  // (airfix)
+  device_->SetTexture(kEnvironmentSlot, sky);  // [hangs] (SkyInAir's, where there is no computed sky)
   if (lights) lights->Bind();
   device_->SetStorage(0, gathered);
   device_->Dispatch(static_cast<uint32_t>((width_ + 7) / 8), static_cast<uint32_t>((height_ + 7) / 8), static_cast<uint32_t>(depth_));

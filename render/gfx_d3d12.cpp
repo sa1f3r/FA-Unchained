@@ -231,6 +231,39 @@ struct BufferRec {
 constexpr D3D12_RESOURCE_STATES kCardReadable =
     D3D12_RESOURCE_STATE_NON_PIXEL_SHADER_RESOURCE | D3D12_RESOURCE_STATE_PIXEL_SHADER_RESOURCE | D3D12_RESOURCE_STATE_INDIRECT_ARGUMENT;
 
+// [hangs] The kind of resource a pipeline's shaders read in each slot of the textures' table (t0.., space 0) and of the
+// storage table (u0..): DXIL's resource kinds (DxilConstants.h, DXIL::ResourceKind), read from the shader's container
+// (its PSV0 part: the bindings Direct3D itself checks a pipeline by, AddSlotKinds); 0 where it reads nothing there, or
+// where its shader says nothing of it (FXC's DXBC). Direct3D asks that a slot's view be of the kind the shader declares
+// there, a null view too: an empty slot takes the null view of that kind (ReadAs), not the one plain 2D null view for
+// all - which a shader that declares a cube, an array, a volume or the ray-traced scene read as that, wrong by the rules:
+// zeros on one card's driver, another's (AMD's: a view is the hardware's own words) reading past what the view holds,
+// the scene's as a tree at no address, the card hung (Windows' reset, DEVICE_HUNG).
+enum : uint8_t {
+  kKindNone = 0, kKind2D = 2, kKind2DMS = 3, kKind3D = 4, kKindCube = 5, kKind2DArray = 7, kKind2DMSArray = 8, kKindCubeArray = 9,
+  kKindScene = 16, kKinds = 19
+};
+struct SlotKinds {
+  std::array<uint8_t, kTexSlots> srv{};
+  std::array<uint8_t, kStorageSlots> uav{};
+  bool operator==(const SlotKinds& o) const { return srv == o.srv && uav == o.uav; }
+};
+inline const char* KindName(uint8_t kind) {
+  switch (kind) {
+    case 1: return "a 1D texture";
+    case kKind2D: return "a 2D texture";
+    case kKind2DMS: return "a multi-sample texture";
+    case kKind3D: return "a volume";
+    case kKindCube: return "a cube";
+    case 6: return "a 1D array";
+    case kKind2DArray: return "a 2D array";
+    case kKind2DMSArray: return "a multi-sample array";
+    case kKindCubeArray: return "a cube array";
+    case kKindScene: return "the ray-traced scene";
+    default: return "another kind of resource";
+  }
+}
+
 struct TextureRec {
   bool used = false;
   Com<ID3D12Resource> resource;
@@ -247,6 +280,11 @@ struct TextureRec {
   bool unordered = false;  // currently in the unordered-access state (written by a dispatch)
   int slices = 1, mips = 1;  // (slices: a volume's)
   uint32_t uav = 0;        // its first storage view, one per level (index into that heap)
+  // [hangs] (MOHO64_D3D12_CHECK=reads) a target or storage target nothing has written yet: cleared, drawn into, written by a
+  // dispatch or resolved into. One read before that reads what the memory held: zeros on one card's driver, anything on another's.
+  bool unwritten = false, saidUnwritten = false;
+  uint8_t kind = kKind2D;         // [hangs] its view's kind (SlotKinds); a scene's slot: kKindScene
+  uint8_t storageKind = kKind2D;  // [hangs] its storage views' kind (a volume's: kKind3D)
 };
 
 struct BackgroundPipeline;
@@ -257,6 +295,8 @@ struct PipelineRec {
   D3D_PRIMITIVE_TOPOLOGY topology = D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST;
   std::shared_ptr<PendingPipeline> pending;  // (asked for in a batch, not made yet)
   std::shared_ptr<BackgroundPipeline> background;  // [snowhitch] (being made on the device's own thread, not taken yet)
+  SlotKinds kinds;  // [hangs] (what its shaders read in each slot: AddSlotKinds)
+  std::string name;  // [hangs] (its description's)
 };
 
 // [snowhitch] A pipeline asked for between BeginBackgroundPipelines and EndBackgroundPipelines: what it is made from, how far
@@ -464,6 +504,8 @@ class D3D12Device final : public Device {
     D3D_PRIMITIVE_TOPOLOGY topology = D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST;
     D3D12_GPU_VIRTUAL_ADDRESS constants[kCbSlots] = {}, buffers[2] = {};
     TableKey textures;
+    SlotKinds kinds;         // [hangs] (the pipeline's: ReadAs)
+    uint32_t pipelineId = 0;  // [hangs] (its id: named where a slot is read as another kind)
     bool vertices = false, indices = false;
     D3D12_VERTEX_BUFFER_VIEW vertexView{};
     D3D12_INDEX_BUFFER_VIEW indexView{};
@@ -570,6 +612,21 @@ class D3D12Device final : public Device {
   mutable std::mutex lostMutex_;
   std::string lostReason_;
   bool dred_ = false;  // (the breadcrumbs asked for before the device was made: Init, with `debug`)
+  bool saidUntraceable_ = false;  // [hangs] (instances no ray can be traced through: said once, MakeScene)
+  // [hangs] MOHO64_D3D12_CHECK=reads: each target read (bound to a draw or a dispatch) before anything wrote it, said once a
+  // target, with the mark the frame was at (CheckReads); what a draw or a dispatch writes, noted (NoteWrites)
+  bool checkReads_ = false;
+  const char* lastMark_ = "";
+  // [hangs] (SlotKinds) the null views of the other kinds (their places in the staging heap past the textures', and
+  // among the storage views; 0: the plain 2D one); a slot read as another kind than the texture bound there: said once
+  // (each slot, kind wanted and kind bound)
+  std::array<uint32_t, kKinds> nullSrv_{}, nullUav_{};
+  std::vector<uint64_t> kindsSaid_;  // (under parallelMutex_)
+  bool checkKinds_ = false;  // (MOHO64_D3D12_CHECK=kinds: an empty slot read as a cube, an array, a volume or the scene, said too)
+  TableKey ReadAs(const TableKey& bound, const DrawSet& set);
+  void SayKindMismatch(const DrawSet& set, int slot, uint8_t want, uint8_t have, uint32_t id, bool storage);
+  void CheckReads(const char* what);
+  void NoteWrites(bool dispatch);
   bool listed_ = false;  // (in gDevices)
   // Uploads (a new texture's or buffer's contents) go into one open batch, sent to the card ahead of
   // the next frame's own work (FlushUploads, from EndFrame), without the processor waiting for them:
@@ -885,6 +942,8 @@ class D3D12Device::ParallelRecorder final : public Recorder {
       if (!rec || !rec->state || rec->compute) return;
       state = rec->state.Get();
       topology = rec->topology;
+      if (!(set_.kinds == rec->kinds)) set_.kinds = rec->kinds, dirty_ = true;  // [hangs]
+      set_.pipelineId = pipeline.id;
     }
     list_->SetPipelineState(state);
     list_->IASetPrimitiveTopology(topology);
@@ -958,7 +1017,7 @@ class D3D12Device::ParallelRecorder final : public Recorder {
   void Bind() {
     if (!dirty_) return;
     dirty_ = false;
-    list_->SetGraphicsRootDescriptorTable(kCbSlots, d_->RecorderTable(index_, set_.textures));
+    list_->SetGraphicsRootDescriptorTable(kCbSlots, d_->RecorderTable(index_, d_->ReadAs(set_.textures, set_)));  // [hangs]
   }
   D3D12Device* d_;
   int index_;
@@ -1029,24 +1088,49 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   vsync_ = desc.vsync;
 
   UINT factoryFlags = 0;
-  if (desc.debug) {
+  // [hangs] (MOHO64_D3D12_DEBUG: the validation layer for any program of these, as --debug gives it the render tool; =gbv
+  // with the GPU-based validation too, which checks on the card what the commands read and write: resources' states,
+  // views, bounds - what one card's driver forgives and another's hangs or faults on. Checks' runs only: it is slow.)
+  if (const char* check = getenv("MOHO64_D3D12_CHECK"); check && std::strstr(check, "kinds")) {
+    checkKinds_ = true;
+    fprintf(stderr, "render: Direct3D 12: empty slots read as a cube, an array, a volume or the scene are said (MOHO64_D3D12_CHECK=kinds)\n");
+  }
+  if (const char* check = getenv("MOHO64_D3D12_CHECK"); check && std::strstr(check, "reads")) {
+    checkReads_ = true;
+    fprintf(stderr, "render: Direct3D 12: targets read before anything wrote them are said (MOHO64_D3D12_CHECK=reads)\n");
+  }
+  const char* debugEnv = getenv("MOHO64_D3D12_DEBUG");
+  const bool gpuValidation = debugEnv && std::strcmp(debugEnv, "gbv") == 0;
+  const bool debugLayer = desc.debug || gpuValidation || (debugEnv && *debugEnv == '1');
+  if (debugLayer) {
     Com<ID3D12Debug> debug;
     if (SUCCEEDED(D3D12GetDebugInterface(IID_PPV_ARGS(debug.Put())))) {
       debug->EnableDebugLayer();
       factoryFlags |= DXGI_CREATE_FACTORY_DEBUG;
+      Com<ID3D12Debug1> debug1;
+      if (gpuValidation && SUCCEEDED(debug->QueryInterface(IID_PPV_ARGS(debug1.Put())))) {
+        debug1->SetEnableGPUBasedValidation(TRUE);
+        fprintf(stderr, "render: Direct3D 12: the debug layer with the GPU-based validation (MOHO64_D3D12_DEBUG=gbv)\n");
+      }
     } else {
       fprintf(stderr, "render: the Direct3D 12 debug layer is not installed; running without it\n");
     }
   }
-  // [devicelost] (checks' runs only: with `debug`, or with MOHO64_DRED=1 for a run without the validation layer. DRED
-  // keeps what each command list last did and what memory a fault touched, read when the device is lost, SayBreadcrumbs.
-  // It costs a few percent of the card's time, so not in a player's run.)
-  if (const char* env = getenv("MOHO64_DRED"); desc.debug || (env && *env == '1')) {
+  // [devicelost] (checks' runs: with `debug`, or with MOHO64_DRED=1 for a run without the validation layer. DRED keeps
+  // what each command list last did and what memory a fault touched, read when the device is lost, SayBreadcrumbs, with
+  // the names of this program's marks (Mark) before it: the pass the card was in. It costs a few percent of the card's
+  // time, so not in a player's run, until a device of this program has been lost: [hangs] every device made after that
+  // keeps them, so that a second loss, as when the card hangs again on the same frames, says where it was.)
+  if (const char* env = getenv("MOHO64_DRED"); debugLayer || (env && *env == '1') || gDeviceLostHere.load(std::memory_order_acquire)) {
     Com<ID3D12DeviceRemovedExtendedDataSettings> dred;
     if (SUCCEEDED(D3D12GetDebugInterface(IID_PPV_ARGS(dred.Put())))) {
       dred->SetAutoBreadcrumbsEnablement(D3D12_DRED_ENABLEMENT_FORCED_ON);
       dred->SetPageFaultEnablement(D3D12_DRED_ENABLEMENT_FORCED_ON);
+      Com<ID3D12DeviceRemovedExtendedDataSettings1> dred1;  // (DRED 1.2: the marks' names, Windows 10 2004 on)
+      if (SUCCEEDED(dred->QueryInterface(IID_PPV_ARGS(dred1.Put())))) dred1->SetBreadcrumbContextEnablement(D3D12_DRED_ENABLEMENT_FORCED_ON);
       dred_ = true;
+      if (!debugLayer && !(env && *env == '1'))
+        fprintf(stderr, "render: Direct3D 12: a device of this program was lost before: this one keeps DRED's breadcrumbs, to say where the card was should it be lost too\n");
     }
   }
   HRESULT hr = CreateDXGIFactory2(factoryFlags, IID_PPV_ARGS(factory_.Put()));
@@ -1119,6 +1203,7 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   qd.Type = D3D12_COMMAND_LIST_TYPE_DIRECT;
   hr = device_->CreateCommandQueue(&qd, IID_PPV_ARGS(queue_.Put()));
   if (FAILED(hr)) return fail("CreateCommandQueue", hr);
+  queue_->SetName(L"frames");  // [hangs] (DRED's report names the queue and the lists)
 
   if (!MakeSwapChain(queue_.Get(), error)) return false;
 
@@ -1131,7 +1216,7 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   };
   if (FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_RTV, kFrames + kMaxColorTargets, false, rtvHeap_)) ||
       FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_DSV, 1 + kMaxDepthViews, false, dsvHeap_)) ||
-      FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV, kMaxTextures, false, stagingHeap_)) ||
+      FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV, kMaxTextures + kKinds, false, stagingHeap_)) ||
       FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV, kRingDescriptors, true, ringHeap_)) ||
       FAILED(hr = makeHeap(D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV, kMaxStorageViews, false, uavHeap_)))
     return fail("CreateDescriptorHeap", hr);
@@ -1159,6 +1244,43 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
     nullStorage.ViewDimension = D3D12_UAV_DIMENSION_TEXTURE2D;
     device_->CreateUnorderedAccessView(nullptr, nullptr, &nullStorage, UavHandle(0));
   }
+  {  // [hangs] (SlotKinds) a null view of each other kind a shader declares: in the staging heap past the textures' places
+    auto nullView = [&](uint8_t kind, D3D12_SRV_DIMENSION dimension) {
+      D3D12_SHADER_RESOURCE_VIEW_DESC v = {};
+      v.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
+      v.ViewDimension = dimension;
+      v.Shader4ComponentMapping = D3D12_DEFAULT_SHADER_4_COMPONENT_MAPPING;
+      switch (dimension) {
+        case D3D12_SRV_DIMENSION_TEXTURE3D: v.Texture3D.MipLevels = 1; break;
+        case D3D12_SRV_DIMENSION_TEXTURECUBE: v.TextureCube.MipLevels = 1; break;
+        case D3D12_SRV_DIMENSION_TEXTURE2DARRAY: v.Texture2DArray.MipLevels = 1, v.Texture2DArray.ArraySize = 1; break;
+        case D3D12_SRV_DIMENSION_TEXTURE2DMSARRAY: v.Texture2DMSArray.ArraySize = 1; break;
+        case D3D12_SRV_DIMENSION_TEXTURECUBEARRAY: v.TextureCubeArray.MipLevels = 1, v.TextureCubeArray.NumCubes = 1; break;
+        case D3D12_SRV_DIMENSION_RAYTRACING_ACCELERATION_STRUCTURE: v.Format = DXGI_FORMAT_UNKNOWN, v.RaytracingAccelerationStructure.Location = 0; break;
+        default: break;
+      }
+      nullSrv_[kind] = kMaxTextures + kind;
+      device_->CreateShaderResourceView(nullptr, &v, StagingHandle(nullSrv_[kind]));
+    };
+    nullView(kKind2DMS, D3D12_SRV_DIMENSION_TEXTURE2DMS);
+    nullView(kKind3D, D3D12_SRV_DIMENSION_TEXTURE3D);
+    nullView(kKindCube, D3D12_SRV_DIMENSION_TEXTURECUBE);
+    nullView(kKind2DArray, D3D12_SRV_DIMENSION_TEXTURE2DARRAY);
+    nullView(kKind2DMSArray, D3D12_SRV_DIMENSION_TEXTURE2DMSARRAY);
+    nullView(kKindCubeArray, D3D12_SRV_DIMENSION_TEXTURECUBEARRAY);
+    // (the scene's: a null structure, which every ray misses; made below, once the device says it traces rays)
+    // and the storage views': a volume's and a 2D array's, after the plain one (storage view 0)
+    for (const auto& [kind, dimension] : {std::pair<uint8_t, D3D12_UAV_DIMENSION>{kKind3D, D3D12_UAV_DIMENSION_TEXTURE3D},
+                                          std::pair<uint8_t, D3D12_UAV_DIMENSION>{kKind2DArray, D3D12_UAV_DIMENSION_TEXTURE2DARRAY}}) {
+      D3D12_UNORDERED_ACCESS_VIEW_DESC u = {};
+      u.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
+      u.ViewDimension = dimension;
+      if (dimension == D3D12_UAV_DIMENSION_TEXTURE3D) u.Texture3D.WSize = 1;
+      else u.Texture2DArray.ArraySize = 1;
+      nullUav_[kind] = nextUav_++;
+      device_->CreateUnorderedAccessView(nullptr, nullptr, &u, UavHandle(nullUav_[kind]));
+    }
+  }
 
   for (FrameSlot& f : frames_) {
     hr = device_->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_DIRECT, IID_PPV_ARGS(f.allocator.Put()));
@@ -1170,6 +1292,7 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   }
   hr = device_->CreateCommandList(0, D3D12_COMMAND_LIST_TYPE_DIRECT, frames_[0].allocator.Get(), nullptr, IID_PPV_ARGS(list_.Put()));
   if (FAILED(hr)) return fail("CreateCommandList", hr);
+  list_->SetName(L"a frame");
   {  // ray tracing: DXR 1.1 (inline ray queries), with DXC's shader model 6.5
     D3D12_FEATURE_DATA_D3D12_OPTIONS5 o5 = {};
     D3D12_FEATURE_DATA_SHADER_MODEL m65 = {D3D_SHADER_MODEL_6_5};
@@ -1187,8 +1310,14 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
              : t == 11 ? std::string("1.1") : std::to_string(t / 10) + "." + std::to_string(t % 10);
     };
     const bool cardCan = tierRead && o5.RaytracingTier >= D3D12_RAYTRACING_TIER_1_1 && modelRead && m65.HighestShaderModel >= D3D_SHADER_MODEL_6_5;
-    if (rayTracing_) rayWhyNot_.clear();
-    else if (desc.noRayTracing)
+    if (rayTracing_) {
+      rayWhyNot_.clear();
+      D3D12_SHADER_RESOURCE_VIEW_DESC v = {};  // [hangs] (SlotKinds) the scene's null view: a structure at no address, which every ray misses
+      v.ViewDimension = D3D12_SRV_DIMENSION_RAYTRACING_ACCELERATION_STRUCTURE;
+      v.Shader4ComponentMapping = D3D12_DEFAULT_SHADER_4_COMPONENT_MAPPING;
+      nullSrv_[kKindScene] = kMaxTextures + kKindScene;
+      device_->CreateShaderResourceView(nullptr, &v, StagingHandle(nullSrv_[kKindScene]));
+    } else if (desc.noRayTracing)
       rayWhyNot_ = std::string("switched off by --no-ray-tracing (DeviceDesc::noRayTracing; this card itself ") +
                    (cardCan ? "has it: Direct3D raytracing tier " + tierName(rayTier_) + ")" : "has none either: Direct3D raytracing tier " + tierName(rayTier_) + ")");
     else if (!dxil_)
@@ -1221,6 +1350,7 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   firstList4_ = list4_;
   hr = device_->CreateCommandList(0, D3D12_COMMAND_LIST_TYPE_DIRECT, uploadAllocators_[0].Get(), nullptr, IID_PPV_ARGS(uploadList_.Put()));
   if (FAILED(hr)) return fail("CreateCommandList", hr);
+  uploadList_->SetName(L"uploads");
   uploadList_->Close();
   hr = device_->CreateFence(0, D3D12_FENCE_FLAG_NONE, IID_PPV_ARGS(fence_.Put()));
   if (FAILED(hr)) return fail("CreateFence", hr);
@@ -1317,7 +1447,7 @@ bool D3D12Device::Init(const DeviceDesc& desc, std::string* error) {
   if (FAILED(hr)) return fail("CreateRootSignature", hr);
   // [hitches] (beside the shaders; not under the validation layer, --debug, where a pipeline not kept yet would be
   // reported as an error by the library's "not found" answer)
-  pipelineStore_.Open(device_.Get(), desc.debug ? std::string() : shaderCache_, blob->GetBufferPointer(), blob->GetBufferSize(),
+  pipelineStore_.Open(device_.Get(), debugLayer ? std::string() : shaderCache_, blob->GetBufferPointer(), blob->GetBufferSize(),
                       gDeviceLostHere.load(std::memory_order_acquire));  // ([devicelost])
   {  // [gpuscenery] indirect draws: one indexed draw's five arguments (none where the driver will not: IndirectDraws false)
     D3D12_INDIRECT_ARGUMENT_DESC arg = {};
@@ -1475,7 +1605,7 @@ bool D3D12Device::SwitchFrameGeneration() {
     for (auto& a : showAllocators_)
       made = made && SUCCEEDED(device_->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_DIRECT, IID_PPV_ARGS(a.Put())));
     made = made && SUCCEEDED(device_->CreateCommandList(0, D3D12_COMMAND_LIST_TYPE_DIRECT, showAllocators_[0].Get(), nullptr, IID_PPV_ARGS(showList_.Put())));
-    if (made) showList_->Close();
+    if (made) showList_->Close(), showList_->SetName(L"showing"), presentQueue_->SetName(L"showing");
     if (made) presentEvent_ = CreateEventW(nullptr, FALSE, FALSE, nullptr);
     if (!made || !presentEvent_) {
       fprintf(stderr, "render: Direct3D 12: frame generation's queue could not be made\n");
@@ -1865,11 +1995,102 @@ bool D3D12Device::Gone(const char* where, HRESULT hr) {
   return true;
 }
 
+// [hangs] DRED's operations by name (D3D12_AUTO_BREADCRUMB_OP), and a wide name as a narrow one (the names here are ASCII)
+static const char* BreadcrumbOp(int op) {
+  static const char* const names[] = {
+      "SetMarker", "BeginEvent", "EndEvent", "DrawInstanced", "DrawIndexedInstanced", "ExecuteIndirect", "Dispatch", "CopyBufferRegion",
+      "CopyTextureRegion", "CopyResource", "CopyTiles", "ResolveSubresource", "ClearRenderTargetView", "ClearUnorderedAccessView",
+      "ClearDepthStencilView", "ResourceBarrier", "ExecuteBundle", "Present", "ResolveQueryData", "BeginSubmission", "EndSubmission",
+      "DecodeFrame", "ProcessFrames", "AtomicCopyBufferUINT", "AtomicCopyBufferUINT64", "ResolveSubresourceRegion", "WriteBufferImmediate",
+      "DecodeFrame1", "SetProtectedResourceSession", "DecodeFrame2", "ProcessFrames1", "BuildRaytracingAccelerationStructure",
+      "EmitRaytracingAccelerationStructurePostbuildInfo", "CopyRaytracingAccelerationStructure", "DispatchRays", "InitializeMetaCommand",
+      "ExecuteMetaCommand", "EstimateMotion", "ResolveMotionVectorHeap", "SetPipelineState1", "InitializeExtensionCommand",
+      "ExecuteExtensionCommand", "DispatchMesh", "EncodeFrame", "ResolveEncoderOutputMetadata"};
+  return op >= 0 && op < static_cast<int>(sizeof names / sizeof names[0]) ? names[op] : "an operation of another kind";
+}
+// [hangs] (SlotKinds) What a DXIL shader reads in the slots of the textures' and storage tables (space 0), from its
+// container's PSV0 part (DxilContainer.h, DxilPipelineStateValidation.h): the container's header (its part count at
+// byte 28, the parts' offsets after), each part's four letters and size; in PSV0 the runtime info's size and the info,
+// the bindings' count and each binding's size, then the bindings: {type, space, first slot, last slot, kind, flags} -
+// the kind only in bindings of 24 bytes and more (validator 1.6 on). FXC's DXBC has no PSV0: nothing is added.
+static void AddSlotKinds(const void* code, size_t size, SlotKinds* kinds) {
+  const auto* b = static_cast<const uint8_t*>(code);
+  const auto u32 = [b](size_t at) {
+    uint32_t v;
+    std::memcpy(&v, b + at, 4);
+    return v;
+  };
+  if (!b || size < 32 || std::memcmp(b, "DXBC", 4) != 0) return;
+  const uint32_t parts = u32(28);
+  if (parts > (size - 32) / 4) return;
+  for (uint32_t p = 0; p < parts; ++p) {
+    const size_t at = u32(32 + size_t{p} * 4);
+    if (at > size - 8 || std::memcmp(b + at, "PSV0", 4) != 0) continue;
+    const size_t end = at + 8 + u32(at + 4);
+    if (end > size) return;
+    size_t i = at + 8;
+    const auto take = [&](size_t n) { return i + n <= end; };
+    if (!take(4)) return;
+    const size_t infoSize = u32(i);
+    i += 4;
+    if (!take(infoSize + 4)) return;
+    i += infoSize;
+    const uint32_t count = u32(i);
+    i += 4;
+    if (!count || !take(4)) return;
+    const size_t bindSize = u32(i);
+    i += 4;
+    if (bindSize < 24) return;
+    for (uint32_t r = 0; r < count && take(bindSize); ++r, i += bindSize) {
+      const uint32_t type = u32(i), space = u32(i + 4), first = u32(i + 8), last = u32(i + 12), kind = u32(i + 16);
+      const bool srv = type >= 3 && type <= 5, uav = type >= 6 && type <= 9;  // (PSVResourceType: SRVTyped..SRVStructured, UAVTyped..UAVStructuredWithCounter)
+      const bool known = kind == kKind2D || kind == kKind2DMS || kind == kKind3D || kind == kKindCube || kind == kKind2DArray ||
+                         kind == kKind2DMSArray || kind == kKindCubeArray || kind == kKindScene;
+      if (space != 0 || !known || (!srv && !uav)) continue;
+      const uint32_t slots = srv ? kTexSlots : kStorageSlots;
+      for (uint32_t slot = first; slot <= last && slot < slots; ++slot) (srv ? kinds->srv[slot] : kinds->uav[slot]) = static_cast<uint8_t>(kind);
+    }
+    return;
+  }
+}
+
+static std::string NarrowName(const char* a, const wchar_t* w) {
+  if (a && *a) return a;
+  std::string s;
+  for (; w && *w; ++w) s += *w < 128 ? static_cast<char>(*w) : '?';
+  return s;
+}
+
 void D3D12Device::SayBreadcrumbs() {
   Com<ID3D12DeviceRemovedExtendedData> data;
   if (!device_ || FAILED(device_->QueryInterface(IID_PPV_ARGS(data.Put())))) return;
+  // [hangs] DRED 1.2 where there: each stopped list with the operation it stopped at by name, and the last of this
+  // program's marks before it (Mark: the pass the card was in)
+  Com<ID3D12DeviceRemovedExtendedData1> data1;
+  D3D12_DRED_AUTO_BREADCRUMBS_OUTPUT1 crumbs1 = {};
   D3D12_DRED_AUTO_BREADCRUMBS_OUTPUT crumbs = {};
-  if (SUCCEEDED(data->GetAutoBreadcrumbsOutput(&crumbs))) {
+  if (SUCCEEDED(device_->QueryInterface(IID_PPV_ARGS(data1.Put()))) && SUCCEEDED(data1->GetAutoBreadcrumbsOutput1(&crumbs1))) {
+    int said = 0;
+    for (const D3D12_AUTO_BREADCRUMB_NODE1* n = crumbs1.pHeadAutoBreadcrumbNode; n && said < 8; n = n->pNext) {
+      const UINT done = n->pLastBreadcrumbValue ? *n->pLastBreadcrumbValue : 0;
+      if (!n->BreadcrumbCount || done >= n->BreadcrumbCount) continue;  // (a list the card finished: not where it stopped)
+      const int op = n->pCommandHistory ? static_cast<int>(n->pCommandHistory[done]) : -1;
+      std::string mark;
+      UINT markAt = 0;
+      for (UINT c = 0; n->pBreadcrumbContexts && c < n->BreadcrumbContextsCount; ++c) {
+        const D3D12_DRED_BREADCRUMB_CONTEXT& x = n->pBreadcrumbContexts[c];
+        if (x.BreadcrumbIndex <= done && x.pContextString && (mark.empty() || x.BreadcrumbIndex >= markAt))
+          mark = NarrowName(nullptr, x.pContextString), markAt = x.BreadcrumbIndex;
+      }
+      fprintf(stderr,
+              "render: Direct3D 12: (DRED) the command list \"%s\" on the queue \"%s\" stopped after %u of its %u operations; the next was %s (kind %d)%s%s%s\n",
+              NarrowName(n->pCommandListDebugNameA, n->pCommandListDebugNameW).c_str(),
+              NarrowName(n->pCommandQueueDebugNameA, n->pCommandQueueDebugNameW).c_str(), done, n->BreadcrumbCount, BreadcrumbOp(op), op,
+              mark.empty() ? "" : ", after the mark \"", mark.c_str(), mark.empty() ? "" : "\"");
+      ++said;
+    }
+    if (!said) fprintf(stderr, "render: Direct3D 12: (DRED) no command list was stopped half way (the card was not working on one of this program's)\n");
+  } else if (SUCCEEDED(data->GetAutoBreadcrumbsOutput(&crumbs))) {
     int said = 0;
     for (const D3D12_AUTO_BREADCRUMB_NODE* n = crumbs.pHeadAutoBreadcrumbNode; n && said < 8; n = n->pNext) {
       const UINT done = n->pLastBreadcrumbValue ? *n->pLastBreadcrumbValue : 0;
@@ -2252,6 +2473,7 @@ void D3D12Device::DrawIndexedIndirect(Buffer arguments, uint32_t offset) {
   const BufferRec* rec = Find(arguments);
   if (!rec || !rec->card || !drawIndexedSignature_ || (offset & 3u) || static_cast<uint64_t>(offset) + 20 > rec->size) return;
   ++draws_;
+  if (checkReads_) NoteWrites(false);  // [hangs] (its reads not checked: its textures are bound below)
   BindTextures();
   list_->ExecuteIndirect(drawIndexedSignature_.Get(), 1, rec->card.Get(), offset, nullptr, 0);
 }
@@ -2380,10 +2602,12 @@ Texture D3D12Device::CreateTexture(const TextureDesc& desc) {
   if (desc.cube && desc.layers == 6) {
     view.ViewDimension = D3D12_SRV_DIMENSION_TEXTURECUBE;
     view.TextureCube.MipLevels = static_cast<UINT>(desc.mips);
+    rec.kind = kKindCube;  // [hangs]
   } else if (desc.layers > 1) {
     view.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2DARRAY;
     view.Texture2DArray.MipLevels = static_cast<UINT>(desc.mips);
     view.Texture2DArray.ArraySize = static_cast<UINT>(desc.layers);
+    rec.kind = kKind2DArray;
   } else {
     view.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2D;
     view.Texture2D.MipLevels = static_cast<UINT>(desc.mips);
@@ -2523,6 +2747,7 @@ Texture D3D12Device::FinishTexture(std::unique_ptr<Prepared> prepared) {
   device_->CreateShaderResourceView(p->resource.Get(), &view, StagingHandle(index));
   TextureRec rec;
   rec.used = true;
+  rec.kind = view.ViewDimension == D3D12_SRV_DIMENSION_TEXTURECUBE ? kKindCube : view.ViewDimension == D3D12_SRV_DIMENSION_TEXTURE2DARRAY ? kKind2DArray : kKind2D;  // [hangs]
   rec.pixelBytes = IsBlockCompressed(p->kind) ? 0 : BytesPerPixelOrBlock(p->kind);
   rec.blockBytes = IsBlockCompressed(p->kind) ? BytesPerPixelOrBlock(p->kind) : 0;  // [terraform]
   rec.resource = std::move(p->resource);
@@ -2721,6 +2946,7 @@ Texture D3D12Device::MakeTarget(const TargetDesc& desc, Com<ID3D12Resource> made
     if (volume) {
       srv.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE3D;
       srv.Texture3D.MipLevels = count;
+      rec.kind = rec.storageKind = kKind3D;  // [hangs]
     } else {
       srv.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2D;
       srv.Texture2D.MipLevels = count;
@@ -2744,6 +2970,7 @@ Texture D3D12Device::MakeTarget(const TargetDesc& desc, Com<ID3D12Resource> made
       return {};
     }
     device_->CreateShaderResourceView(rec.resource.Get(), &srv, StagingHandle(index));
+    rec.unwritten = true;  // [hangs]
     textures_[index] = std::move(rec);
     return {index};
   }
@@ -2806,8 +3033,10 @@ Texture D3D12Device::MakeTarget(const TargetDesc& desc, Com<ID3D12Resource> made
   srv.Shader4ComponentMapping = D3D12_DEFAULT_SHADER_4_COMPONENT_MAPPING;
   if (samples > 1) {
     srv.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2DMS;  // (a view has to exist; shaders do not read it)
+    rec.kind = kKind2DMS;  // [hangs]
   } else if (desc.layers > 1) {
     srv.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2DARRAY;
+    rec.kind = kKind2DArray;
     srv.Texture2DArray.MipLevels = 1;
     srv.Texture2DArray.ArraySize = static_cast<UINT>(desc.layers);
   } else {
@@ -2835,6 +3064,7 @@ Texture D3D12Device::MakeTarget(const TargetDesc& desc, Com<ID3D12Resource> made
   const uint32_t index = NewTextureIndex();
   if (!index) return giveBack(), Texture{};
   device_->CreateShaderResourceView(rec.resource.Get(), &srv, StagingHandle(index));
+  rec.unwritten = true;  // [hangs]
   textures_[index] = std::move(rec);
   return {index};
 }
@@ -3023,6 +3253,9 @@ bool D3D12Device::MakePipelineWith(const PipelineDesc& desc, PipelineRec* out, s
   PipelineRec rec;
   rec.used = true;
   rec.topology = desc.topology == Topology::Lines ? D3D_PRIMITIVE_TOPOLOGY_LINELIST : D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST;
+  AddSlotKinds(vs->GetBufferPointer(), vs->GetBufferSize(), &rec.kinds);  // [hangs]
+  if (hasPixelShader) AddSlotKinds(ps->GetBufferPointer(), ps->GetBufferSize(), &rec.kinds);
+  rec.name = desc.name;
   const auto driverStart = std::chrono::steady_clock::now();  // [hitches]
   bool keptNow = false;  // [hitches] (made by the driver in an earlier run: gfx_d3d12_pipelines.h)
   HRESULT hr = pipelineStore_.Graphics(device_.Get(), pd, rec.state.Put(), &keptNow);
@@ -3078,6 +3311,8 @@ bool D3D12Device::MakeComputeWith(const ComputeDesc& desc, PipelineRec* out, std
   cd.CS = {cs->GetBufferPointer(), cs->GetBufferSize()};
   PipelineRec rec;
   rec.used = rec.compute = true;
+  AddSlotKinds(cs->GetBufferPointer(), cs->GetBufferSize(), &rec.kinds);  // [hangs]
+  rec.name = desc.name;
   bool keptNow = false;  // [hitches] (as MakePipeline's)
   const auto driverStart = std::chrono::steady_clock::now();
   HRESULT hr = pipelineStore_.Compute(device_.Get(), cd, rec.state.Put(), &keptNow);
@@ -3517,8 +3752,8 @@ void D3D12Device::BindPhotoWindow(bool clearColor, const float clearValue[4], bo
   passDepth_ = photoDepth_.id;
   const D3D12_CPU_DESCRIPTOR_HANDLE rtv = RtvHandle(color->view), dsv = DsvHandle(depth->view);
   SetTargets(1, &rtv, &dsv);
-  if (clearColor) list_->ClearRenderTargetView(rtv, clearValue, 0, nullptr);
-  if (clearDepth) list_->ClearDepthStencilView(dsv, D3D12_CLEAR_FLAG_DEPTH, 0.0f, 0, 0, nullptr);
+  if (clearColor) list_->ClearRenderTargetView(rtv, clearValue, 0, nullptr), color->unwritten = false;
+  if (clearDepth) list_->ClearDepthStencilView(dsv, D3D12_CLEAR_FLAG_DEPTH, 0.0f, 0, 0, nullptr), depth->unwritten = false;
   SetViewport(photoWidth_, photoHeight_);
 }
 
@@ -3565,6 +3800,7 @@ void D3D12Device::Resolve(Texture from, Texture to) {
                                   Transition(dst->resource.Get(), readable, D3D12_RESOURCE_STATE_RESOLVE_DEST)};
   list_->ResourceBarrier(2, in);
   list_->ResolveSubresource(dst->resource.Get(), 0, src->resource.Get(), 0, src->format);
+  dst->unwritten = false;  // [hangs]
   D3D12_RESOURCE_BARRIER out[2] = {Transition(src->resource.Get(), D3D12_RESOURCE_STATE_RESOLVE_SOURCE, readable),
                                    Transition(dst->resource.Get(), D3D12_RESOURCE_STATE_RESOLVE_DEST, readable)};
   list_->ResourceBarrier(2, out);
@@ -3636,8 +3872,8 @@ void D3D12Device::BeginPass(const PassDesc& pass) {
   D3D12_CPU_DESCRIPTOR_HANDLE dsv = depth ? DsvHandle(depth->view + static_cast<uint32_t>(pass.depthLayer)) : D3D12_CPU_DESCRIPTOR_HANDLE{};
   D3D12_CPU_DESCRIPTOR_HANDLE rtv = color ? RtvHandle(color->view) : D3D12_CPU_DESCRIPTOR_HANDLE{};
   SetTargets(color ? 1 : 0, color ? &rtv : nullptr, depth ? &dsv : nullptr);
-  if (color && pass.clearColor) list_->ClearRenderTargetView(rtv, pass.clearValue, 0, nullptr);
-  if (depth && pass.clearDepth) list_->ClearDepthStencilView(dsv, D3D12_CLEAR_FLAG_DEPTH, 0.0f, 0, 0, nullptr);
+  if (color && pass.clearColor) list_->ClearRenderTargetView(rtv, pass.clearValue, 0, nullptr), color->unwritten = false;
+  if (depth && pass.clearDepth) list_->ClearDepthStencilView(dsv, D3D12_CLEAR_FLAG_DEPTH, 0.0f, 0, 0, nullptr), depth->unwritten = false;
   const TextureRec* sized = depth ? depth : color;
   SetViewport(sized->width, sized->height);
 }
@@ -3657,6 +3893,8 @@ void D3D12Device::SetPipeline(Pipeline pipeline) {
   list_->SetPipelineState(rec->state.Get());
   computePipeline_ = rec->compute;
   if (!rec->compute) list_->IASetPrimitiveTopology(rec->topology);
+  if (!(set_.kinds == rec->kinds)) set_.kinds = rec->kinds, texturesDirty_ = true;  // [hangs] (the slots read as other kinds)
+  set_.pipelineId = pipeline.id;
   set_.pipeline = rec->state.Get();  // [mcrec]
   set_.compute = rec->compute;
   if (!rec->compute) set_.topology = rec->topology;
@@ -3686,12 +3924,45 @@ void D3D12Device::BindTextures() {
   list_->SetGraphicsRootDescriptorTable(kCbSlots, TextureTable());
 }
 
+// [hangs] (SlotKinds) The table a pipeline reads: each slot its shaders read as another kind than the texture bound
+// there (none bound: the null texture, a 2D one) takes the null view of the kind they read; one bound so is said.
+TableKey D3D12Device::ReadAs(const TableKey& bound, const DrawSet& set) {
+  TableKey key = bound;
+  for (int i = 0; i < kTexSlots; ++i) {
+    const uint8_t want = set.kinds.srv[static_cast<size_t>(i)];
+    if (!want) continue;
+    uint32_t& id = key.t[static_cast<size_t>(i)];
+    const uint8_t have = id ? textures_[id].kind : kKind2D;
+    if (have == want) continue;
+    if (id || (checkKinds_ && want != kKind2D)) SayKindMismatch(set, i, want, have, id, false);
+    id = nullSrv_[want];
+  }
+  return key;
+}
+
+void D3D12Device::SayKindMismatch(const DrawSet& set, int slot, uint8_t want, uint8_t have, uint32_t id, bool storage) {
+  std::lock_guard<std::mutex> lock(parallelMutex_);  // (recorders say it too; the pipelines' records under it)
+  const uint64_t said = static_cast<uint64_t>(slot) | uint64_t{want} << 8 | uint64_t{have} << 16 | (storage ? uint64_t{1} << 24 : 0) |
+                       (id ? 0 : uint64_t{set.pipelineId} << 32);  // (an empty slot: said for each pipeline)
+  if (std::find(kindsSaid_.begin(), kindsSaid_.end(), said) != kindsSaid_.end()) return;
+  kindsSaid_.push_back(said);
+  const PipelineRec* pipeline = set.pipelineId && set.pipelineId <= pipelines_.size() ? &pipelines_[set.pipelineId - 1] : nullptr;
+  const TextureRec& t = textures_[id];
+  if (!id)  // (MOHO64_D3D12_CHECK=kinds)
+    printf("render: Direct3D 12: CHECK kinds: the pipeline \"%s\" reads %c%d as %s, nothing bound there, after the mark \"%s\" (frame %llu)\n",
+           pipeline ? pipeline->name.c_str() : "?", storage ? 'u' : 't', slot, KindName(want), lastMark_, static_cast<unsigned long long>(frameNumber_));
+  else  // (left there by what was drawn before, which a shader reading it so would read wrongly: an empty one of the kind it reads, as Direct3D asks)
+    printf("render: Direct3D 12: the pipeline \"%s\" reads %c%d as %s, but %s was left bound there (texture %u, %dx%d): it is given an empty one\n",
+           pipeline ? pipeline->name.c_str() : "?", storage ? 'u' : 't', slot, KindName(want), KindName(have), id, t.width, t.height);
+}
+
 D3D12_GPU_DESCRIPTOR_HANDLE D3D12Device::TextureTable() {
   FrameSlot& f = frames_[cur_];
   const uint32_t share = kRingDescriptors / kFrames;
   const uint32_t base = share * static_cast<uint32_t>(cur_);
+  const TableKey key = ReadAs(boundTextures_, set_);  // [hangs]
   uint32_t at;
-  auto it = f.tables.find(boundTextures_);
+  auto it = f.tables.find(key);
   if (it != f.tables.end()) {
     at = it->second;
   } else {
@@ -3707,9 +3978,9 @@ D3D12_GPU_DESCRIPTOR_HANDLE D3D12Device::TextureTable() {
     for (int i = 0; i < kTexSlots; ++i) {
       D3D12_CPU_DESCRIPTOR_HANDLE to = ringCpuStart_;
       to.ptr += static_cast<SIZE_T>(at + static_cast<uint32_t>(i)) * srvStep_;
-      device_->CopyDescriptorsSimple(1, to, StagingHandle(boundTextures_.t[static_cast<size_t>(i)]), D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV);
+      device_->CopyDescriptorsSimple(1, to, StagingHandle(key.t[static_cast<size_t>(i)]), D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV);
     }
-    f.tables.emplace(boundTextures_, at);
+    f.tables.emplace(key, at);
   }
   D3D12_GPU_DESCRIPTOR_HANDLE table = ringGpuStart_;
   table.ptr += static_cast<UINT64>(at) * srvStep_;
@@ -3787,7 +4058,14 @@ void D3D12Device::Dispatch(uint32_t x, uint32_t y, uint32_t z) {
     f.descriptorsUsed += kStorageSlots;
     for (int i = 0; i < kStorageSlots; ++i) {
       const auto& s = boundStorage_[static_cast<size_t>(i)];
-      const uint32_t view = s.first && textures_[s.first].used ? textures_[s.first].uav + static_cast<uint32_t>(s.second) : 0;
+      uint32_t view = s.first && textures_[s.first].used ? textures_[s.first].uav + static_cast<uint32_t>(s.second) : 0;
+      if (const uint8_t want = set_.kinds.uav[static_cast<size_t>(i)]) {  // [hangs] (SlotKinds: a view of the kind it is written as)
+        const uint8_t have = view ? textures_[s.first].storageKind : kKind2D;
+        if (have != want) {
+          if (view || (checkKinds_ && want != kKind2D)) SayKindMismatch(set_, i, want, have, view ? s.first : 0, true);
+          view = nullUav_[want];
+        }
+      }
       D3D12_CPU_DESCRIPTOR_HANDLE to = ringCpuStart_;
       to.ptr += static_cast<SIZE_T>(at + static_cast<uint32_t>(i)) * srvStep_;
       device_->CopyDescriptorsSimple(1, to, UavHandle(view), D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV);
@@ -3796,8 +4074,10 @@ void D3D12Device::Dispatch(uint32_t x, uint32_t y, uint32_t z) {
     table.ptr += static_cast<UINT64>(at) * srvStep_;
     list_->SetComputeRootDescriptorTable(kCbSlots + 3, table);
   }
+  if (checkReads_) CheckReads("dispatch");
   list_->Dispatch(x, y, z);
   dispatched_ = true;
+  if (checkReads_) NoteWrites(true);
 }
 
 Com<ID3D12Resource> D3D12Device::RayBuffer(uint64_t size, D3D12_RESOURCE_STATES state) {
@@ -3962,16 +4242,27 @@ bool D3D12Device::MakeScene(Structure* scene, const SceneInstance* instances, ui
   const Span s = Allocate(sizeof(D3D12_RAYTRACING_INSTANCE_DESC) * std::max<uint32_t>(count, 1), D3D12_RAYTRACING_INSTANCE_DESCS_BYTE_ALIGNMENT);
   if (!s.cpu) return false;
   auto* out = reinterpret_cast<D3D12_RAYTRACING_INSTANCE_DESC*>(s.cpu);
-  uint32_t n = 0;
+  uint32_t n = 0, untraceable = 0;
   for (uint32_t i = 0; i < count; ++i) {
     const StructureRec* g = instances ? Find(instances[i].geometry) : nullptr;
     if (!g || g->scene) continue;
     D3D12_RAYTRACING_INSTANCE_DESC d = {};
-    std::memcpy(d.Transform, instances[i].transform, sizeof d.Transform);
     d.InstanceID = instances[i].id & 0xffffffu;
-    d.InstanceMask = instances[i].mask;
+    if (TraceableTransform(instances[i].transform)) {
+      std::memcpy(d.Transform, instances[i].transform, sizeof d.Transform);
+      d.InstanceMask = instances[i].mask;
+    } else {  // [hangs] (gfx.h: in its place, at the identity, seen by no ray)
+      d.Transform[0][0] = d.Transform[1][1] = d.Transform[2][2] = 1;
+      d.InstanceMask = 0;
+      ++untraceable;
+    }
     d.AccelerationStructure = g->buffer->GetGPUVirtualAddress();
     out[n++] = d;
+  }
+  if (untraceable && !saidUntraceable_) {
+    saidUntraceable_ = true;
+    fprintf(stderr, "render: the ray tracing scene: %u of its %u instances have a matrix no ray can be traced through (not finite, or flat): kept out of the rays' sight (said once)\n",
+            untraceable, n);
   }
   D3D12_BUILD_RAYTRACING_ACCELERATION_STRUCTURE_INPUTS in = {};
   in.Type = D3D12_RAYTRACING_ACCELERATION_STRUCTURE_TYPE_TOP_LEVEL;
@@ -4004,6 +4295,7 @@ bool D3D12Device::MakeScene(Structure* scene, const SceneInstance* instances, ui
     if (!texture) return false;
     textures_[texture] = TextureRec{};
     textures_[texture].used = true;
+    textures_[texture].kind = kKindScene;  // [hangs]
     StructureRec r;
     r.used = r.scene = true;
     r.texture = texture;
@@ -4110,13 +4402,42 @@ void D3D12Device::SetShaderBuffer(Buffer buffer, int slot) {
 void D3D12Device::Draw(uint32_t vertexCount, uint32_t firstVertex, uint32_t instances) {
   ++draws_;
   BindTextures();
+  if (checkReads_) CheckReads("draw");
   list_->DrawInstanced(vertexCount, instances, firstVertex, 0);
+  if (checkReads_) NoteWrites(false);
 }
 
 void D3D12Device::DrawIndexed(uint32_t indexCount, uint32_t firstIndex, int32_t baseVertex, uint32_t instances) {
   ++draws_;
   BindTextures();
+  if (checkReads_) CheckReads("draw");
   list_->DrawIndexedInstanced(indexCount, instances, firstIndex, baseVertex, 0);
+  if (checkReads_) NoteWrites(false);
+}
+
+// [hangs] (MOHO64_D3D12_CHECK=reads) The textures bound now that are targets nothing has written yet: said, once each.
+void D3D12Device::CheckReads(const char* what) {
+  for (size_t slot = 0; slot < boundTextures_.t.size(); ++slot) {
+    const uint32_t id = boundTextures_.t[slot];
+    if (!id || id >= textures_.size()) continue;
+    TextureRec& t = textures_[id];
+    if (!t.used || !t.unwritten || t.saidUnwritten) continue;
+    t.saidUnwritten = true;
+    fprintf(stderr, "render: CHECK reads: %s target %u (%dx%d%s, DXGI format %d) read in slot t%zu by a %s after the mark \"%s\", frame %llu, before anything wrote it\n",
+            t.storage ? "the storage" : t.depth ? "the depth" : "the colour", id, t.width, t.height, t.storage && t.slices > 1 ? " volume" : "",
+            static_cast<int>(t.format), slot, what, lastMark_, static_cast<unsigned long long>(frameNumber_));
+  }
+}
+
+// [hangs] What a draw wrote (the pass's targets) or a dispatch (its storage targets): written now.
+void D3D12Device::NoteWrites(bool dispatch) {
+  if (dispatch) {
+    for (const auto& s : boundStorage_)
+      if (s.first && s.first < textures_.size()) textures_[s.first].unwritten = false;
+    return;
+  }
+  for (uint32_t id : {passColor_, passDepth_})
+    if (id && id < textures_.size()) textures_[id].unwritten = false;
 }
 
 void D3D12Device::UpdateTexture(Texture texture, int x, int y, int width, int height, const void* data, uint32_t pitch) {
@@ -4335,6 +4656,14 @@ int D3D12Device::TakeCapture(std::vector<uint8_t>* capture) {  // [weather]
 }
 
 void D3D12Device::Mark(const char* name) {
+  if (name) lastMark_ = name;  // [hangs] (CheckReads)
+  if (dred_ && inFrame_ && name) {  // [hangs] (with DRED: the mark in the list too, which DRED's report names)
+    wchar_t wide[96];
+    size_t k = 0;
+    for (; name[k] && k + 1 < sizeof wide / sizeof wide[0]; ++k) wide[k] = static_cast<wchar_t>(static_cast<unsigned char>(name[k]));
+    wide[k] = 0;
+    list_->SetMarker(0, wide, static_cast<UINT>((k + 1) * sizeof(wchar_t)));  // (0: a wide string, as PIX's markers)
+  }
   FrameSlot& f = frames_[cur_];
   if (!timeQueries_ || !inFrame_ || f.marks.size() >= kMarks - 1) return;
   list_->EndQuery(timeQueries_.Get(), D3D12_QUERY_TYPE_TIMESTAMP, static_cast<UINT>(cur_) * kMarks + static_cast<UINT>(f.marks.size()));
@@ -4389,6 +4718,7 @@ bool D3D12Device::NextList(ID3D12GraphicsCommandList** list, ID3D12GraphicsComma
   if (moreListsUsed_ == moreLists_.size()) {
     Com<ID3D12GraphicsCommandList> l;
     if (FAILED(device_->CreateCommandList(0, D3D12_COMMAND_LIST_TYPE_DIRECT, allocator, nullptr, IID_PPV_ARGS(l.Put())))) return false;
+    l->SetName(L"a frame's further part");
     Com<ID3D12GraphicsCommandList4> l4;
     if (rayTracing_ && FAILED(l->QueryInterface(IID_PPV_ARGS(l4.Put())))) return false;
     moreLists_.push_back(std::move(l));  // (made recording)

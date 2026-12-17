@@ -28,6 +28,7 @@
 #pragma once
 #include <cstddef>
 #include <cstdint>
+#include <cstring>
 #include <functional>
 #include <memory>
 #include <string>
@@ -159,6 +160,25 @@ struct SceneInstance {
   uint32_t id = 0;      // 24 bits, what a shader reads back of what a ray met (CommittedInstanceID)
   uint8_t mask = 0xff;  // a ray query sees it when this and its own mask have a bit in common
 };
+
+// [hangs] Whether a ray can be traced through an instance placed by this matrix (SceneInstance::transform): every number
+// finite, and its 3 x 3 part not flat (a determinant this small is a scale of 1/10000 on all three axes: a model squashed
+// to nothing). A ray is taken into each instance's own space by the matrix's inverse, which for a matrix not finite or flat
+// is not finite either; what the card's walk through the structures then does, the specifications leave open (on some
+// cards it need not end, and the device hangs). The backends keep such an instance in its place in the scene, so that a
+// scene refitted has the same instances in the same places, but seen by no ray: its mask 0, at the identity.
+// (Finiteness by the bits: a build with fast floating-point maths may take every float for finite.)
+inline bool TraceableTransform(const float t[12]) {
+  for (int i = 0; i < 12; ++i) {
+    uint32_t bits;
+    std::memcpy(&bits, &t[i], sizeof bits);
+    if ((bits & 0x7f800000u) == 0x7f800000u) return false;  // (NaN, or an infinity)
+  }
+  const double det = static_cast<double>(t[0]) * (static_cast<double>(t[5]) * t[10] - static_cast<double>(t[6]) * t[9]) -
+                     static_cast<double>(t[1]) * (static_cast<double>(t[4]) * t[10] - static_cast<double>(t[6]) * t[8]) +
+                     static_cast<double>(t[2]) * (static_cast<double>(t[4]) * t[9] - static_cast<double>(t[5]) * t[8]);
+  return det > 1e-12 || det < -1e-12;
+}
 
 // What a pass draws into: a colour target, a depth target, or both.
 struct PassDesc {

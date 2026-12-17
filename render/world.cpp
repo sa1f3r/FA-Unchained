@@ -5224,6 +5224,7 @@ void World::Render() {
   air.sunlight = view.constants.shaftBand[0] > 0;  // [sunlight] (the light shafts' band and hazes: sunlight.h)
   air.heights = terrain.HeightTexture();
   air.woods = sunlight.Woods();
+  air.sky = sky_;  // [hangs]
   air.heightUnit = haveMap_ ? terrain.HeightUnit() : 0.0f;  // (airfix: no air under the ground, air.h)
   air.mapWidth = static_cast<float>(map.width);
   air.mapHeight = static_cast<float>(map.height);
