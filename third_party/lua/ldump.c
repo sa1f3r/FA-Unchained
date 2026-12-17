@@ -44,7 +44,9 @@ static void DumpInt(int x, DumpState* D)
 
 static void DumpSize(size_t x, DumpState* D)
 {
- DumpBlock(&x,sizeof(x),D);
+ unsigned int y=(unsigned int)x;	/* GPG_SIZE_T bytes, as the original writes */
+ lua_assert((size_t)y==x);
+ DumpBlock(&y,sizeof(y),D);
 }
 
 static void DumpNumber(lua_Number x, DumpState* D)
@@ -142,10 +144,11 @@ static void DumpFunction(const Proto* f, const TString* p, DumpState* D)
 static void DumpHeader(DumpState* D)
 {
  DumpLiteral(LUA_SIGNATURE,D);
- DumpByte(VERSION,D);
+ DumpByte(GPG_VERSION>>8,D);
+ DumpByte(GPG_VERSION&0xff,D);
  DumpByte(luaU_endianness(),D);
  DumpByte(sizeof(int),D);
- DumpByte(sizeof(size_t),D);
+ DumpByte(GPG_SIZE_T,D);
  DumpByte(sizeof(Instruction),D);
  DumpByte(SIZE_OP,D);
  DumpByte(SIZE_A,D);

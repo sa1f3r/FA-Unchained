@@ -83,9 +83,9 @@ static int LoadInt (LoadState* S)
 
 static size_t LoadSize (LoadState* S)
 {
- size_t x;
+ unsigned int x;			/* GPG_SIZE_T bytes on file, any size_t here */
  LoadBlock(S,&x,sizeof(x));
- return x;
+ return (size_t)x;
 }
 
 static lua_Number LoadNumber (LoadState* S)
@@ -228,18 +228,19 @@ static void LoadHeader (LoadState* S)
  int version;
  lua_Number x,tx=TEST_NUMBER;
  LoadSignature(S);
- version=LoadByte(S);
- if (version>VERSION)
+ version=LoadByte(S)<<8;			/* GPG: two bytes, major then minor */
+ version|=LoadByte(S);
+ if (version>GPG_VERSION)
   luaG_runerror(S->L,"%s too new: "
 	"read version %d.%d; expected at most %d.%d",
-	S->name,V(version),V(VERSION));
- if (version<VERSION0)				/* check last major change */
+	S->name,version>>8,version&0xff,GPG_VERSION>>8,GPG_VERSION&0xff);
+ if (version<GPG_VERSION)
   luaG_runerror(S->L,"%s too old: "
 	"read version %d.%d; expected at least %d.%d",
-	S->name,V(version),V(VERSION0));
+	S->name,version>>8,version&0xff,GPG_VERSION>>8,GPG_VERSION&0xff);
  S->swap=(luaU_endianness()!=LoadByte(S));	/* need to swap bytes? */
  TESTSIZE(sizeof(int),"int");
- TESTSIZE(sizeof(size_t), "size_t");
+ TESTSIZE(GPG_SIZE_T, "size_t");
  TESTSIZE(sizeof(Instruction), "Instruction");
  TESTSIZE(SIZE_OP, "OP");
  TESTSIZE(SIZE_A, "A");

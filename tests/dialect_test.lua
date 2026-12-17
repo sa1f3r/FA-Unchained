@@ -148,6 +148,18 @@ ok = count(wk) == 66 and count(wv) == 66
 for i, k in keep do ok = ok and wk[k] == i and wv[i] == k end
 check(ok, "weak tables keep only the live object keys and values: " .. count(wk) .. " " .. count(wv))
 
+-- Precompiled chunks are in the original's format (string.dump writes it, loadstring reads it): "\27Lua", version 5 1
+-- as two bytes, little-endian, int 4, size_t 4 (32-bit string lengths, as in the 32-bit original), Instruction 4,
+-- opcode fields 6 8 9 9, float numbers. FAF UI mods ship scripts precompiled this way.
+local function sq(a, b) return a * a + b, "s" .. a end
+local bc = string.dump(sq)
+check(string.sub(bc, 1, 15) == "\27Lua\5\1\1\4\4\4\6\8\9\9\4", "string.dump writes the original's header")
+local sq2 = loadstring(bc)
+local r1, r2 = sq2(3, 1)
+check(r1 == 10 and r2 == "s3", "a dumped function loads back and runs")
+local bad = "\27Lua\80" .. string.sub(bc, 7)
+check(loadstring(bad) == nil, "a chunk of the stock 5.0 header (one version byte 0x50) is refused")
+
 -- The order next() walks object keys in. dialect_test.cpp runs this file in two states at once (their objects at
 -- different addresses) and compares the two PAIRS_ORDER strings: they must be the same.
 local po = {}

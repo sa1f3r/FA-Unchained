@@ -27,6 +27,12 @@ void luaU_print (const Proto* Main);
 #define	VERSION		0x50		/* last format change was in 5.0 */
 #define	VERSION0	0x50		/* last major  change was in 5.0 */
 
+/* GPG's format, the one the original game writes and reads: the version is two
+** bytes (5, 1: Lua 5.0.1) and sizes (string lengths) are 32-bit, as in the
+** 32-bit original. Precompiled mod scripts (FAF UI mods ship some) are in it. */
+#define	GPG_VERSION	0x0501
+#define	GPG_SIZE_T	4
+
 /* a multiple of PI for testing native format */
 /* multiplying by 1E7 gives non-trivial integer values */
 #define	TEST_NUMBER	((lua_Number)3.14159265358979323846E7)

@@ -49,6 +49,14 @@ binaries and is covered by `tests/dialect_test.lua`.
   indexing nil, a method call through a nil field fails at the call:
   ``attempt to call method `GetLocationCoords' (a nil value)``.
 
+## Precompiled chunks
+- Bytecode is in the original's format, which `string.dump` writes and `loadstring`, `loadfile`,
+  `doscript` and `import` read: `"\27Lua"`, the version as two bytes (5, 1), then little-endian,
+  `int` 4, `size_t` 4, `Instruction` 4, opcode fields 6 8 9 9, `float` numbers. String lengths are
+  32-bit on file in this 64-bit engine too. Stock Lua 5.0 chunks (one version byte, `0x50`) are
+  refused, as the original refuses them. Some FAF UI mods ship scripts precompiled this way
+  (4z0t's, built for the original 32-bit game).
+
 ## Engine behaviour around scripts (not the VM)
 - `doscript(name)` loads the file, then appends every hook file into **one chunk**, so hooks can
   see the file's locals. The hooks come from the init file's `hook` dirs (`/schook`), then from each
