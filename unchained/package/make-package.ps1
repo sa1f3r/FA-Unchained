@@ -11,7 +11,7 @@ param(
   [Parameter(Mandatory)][string]$Exe,
   [string]$Shaders = 'D:\my_games\fa-remaster-notes\shaders_shipped',
   [string]$Out = 'D:\my_games\FA-Unchained',
-  [string]$Zip = 'D:\my_games\FA-Unchained-v1.0.1-win64.zip',
+  [string]$Zip = 'D:\my_games\FA-Unchained-v1.0.2-win64.zip',
   [string]$Faf = 'C:/ProgramData/FAForever',
   [string]$ExeName = 'FA Unchained.exe',
   [string[]]$Docs = @((Join-Path $PSScriptRoot 'INSTALL.txt'), (Join-Path $PSScriptRoot 'УСТАНОВКА.txt'))

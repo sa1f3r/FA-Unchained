@@ -59,7 +59,7 @@ FA-Unchained — это Supreme Commander: Forged Alliance на 64-битном 
 
 4. УСТАНОВКА
 ------------
-1) Распаковать архив FA-Unchained-v1.0.1-win64.zip куда угодно, например в D:\Games\FA-Unchained.
+1) Распаковать архив FA-Unchained-v1.0.2-win64.zip куда угодно, например в D:\Games\FA-Unchained.
    Путь может содержать русские буквы и пробелы. Папки Steam-игры и FAF трогать не нужно.
 2) install.cfg обычно править не нужно. Только если в C:\ProgramData\FAForever нет файла bin\init_faf.lua
    (в клиенте FAF сменили папку данных), открыть install.cfg Блокнотом и вписать папку, где лежит

@@ -55,7 +55,7 @@ without those limits, in a build tuned for speed.
 
 ## Download
 
-**[⬇ FA-Unchained v1.0.1 for Windows x64 (41 MB)](https://github.com/sa1f3r/FA-Unchained/releases/latest)**
+**[⬇ FA-Unchained v1.0.2 for Windows x64 (41 MB)](https://github.com/sa1f3r/FA-Unchained/releases/latest)**
 
 You need Forged Alliance (Steam or another licence) and the FAF client, started once. Quick start [below](#install);
 the full guide is in the zip ([INSTALL.txt](unchained/package/INSTALL.txt), [УСТАНОВКА.txt](unchained/package/УСТАНОВКА.txt)).
@@ -216,7 +216,7 @@ window says FA Remastered too). To uninstall, delete the game folder and that on
 | Skirmish vs AI, all four factions, maps from FAF and Steam | **Saving** mid-game: the engine's save function isn't written yet. Replays work |
 | Multicore simulation, 64-bit memory | **Online play.** The FAF client launches its own exe; this engine is separate |
 | FAF's AIs and M28 | **Campaign**: an operation can't be saved yet, and none has been played to its end in a check |
-| Mods from the FAF vault, UI and gameplay* | Lobby option *Prebuilt units* does nothing |
+| Mods from the FAF vault, UI and gameplay, also precompiled ones (v1.0.2)* | Lobby option *Prebuilt units* does nothing |
 | Replays of your own games | A few effects (teleport and the like) look different: three emitter functions are missing |
 | The campaign's six operations, from FA-Unchained's own menu ([not the FAF client](#faq)) | |
 | FAF 3841, the current version (checked) | Precompiled shaders cover Direct3D 12 only; switching to Vulkan compiles them once, for a few minutes |
@@ -351,6 +351,7 @@ The engine's whole history is kept; FA-Unchained's own commits sit on top of it.
 ## Roadmap
 
 1. **Mods.** Install popular mods, find the engine functions they call that aren't written yet, write them.
+   Done for ten popular UI mods (v1.0.2: precompiled mod scripts load; none of the ten calls a stub).
 2. **Lua.** Against M28, Lua takes ~60 % of a tick on one core: speed up the Lua VM and the engine calls M28 makes most.
 3. **The serial half of big battles.** At 16,000 units, 51 % of a tick still runs on one core (unit script callbacks,
    orders, weapons): spread it over the cores in a fixed order, checked bit for bit.

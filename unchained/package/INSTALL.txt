@@ -60,7 +60,7 @@ IMPORTANT: FAF HAS TWO DIFFERENT FOLDERS. Do not mix them up:
 
 4. INSTALL
 ----------
-1) Unzip FA-Unchained-v1.0.1-win64.zip anywhere, for example to D:\Games\FA-Unchained.
+1) Unzip FA-Unchained-v1.0.2-win64.zip anywhere, for example to D:\Games\FA-Unchained.
    The path may have spaces and non-Latin letters. Leave the Steam game and FAF folders alone.
 2) install.cfg usually needs no change. Only if C:\ProgramData\FAForever has no bin\init_faf.lua (the FAF client's
    data folder was moved), open install.cfg in Notepad and write the folder that holds bin\init_faf.lua, with
