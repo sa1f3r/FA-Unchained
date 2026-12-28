@@ -234,6 +234,12 @@ bool SessionFromGameConfig(lua_State* L, int config, const LaunchParams& params,
   }
   lua_pop(L, 1);
 
+  // FA-Unchained: a campaign operation for several players (Options.RemasterCoop, the lobbyComm.lua hook): the players
+  // after the first have armies after the scenario's own, under the names their options give them.
+  Field(L, options, "RemasterCoop");
+  const bool coop = IsString(L, -1) && std::strcmp(lua_tostring(L, -1), "on") == 0;
+  lua_pop(L, 1);
+
   // the players: PlayerOptions[slot] is army `slot` of that list; in slot order
   struct Entry {
     int slot;
@@ -261,7 +267,7 @@ bool SessionFromGameConfig(lua_State* L, int config, const LaunchParams& params,
       armies.push_back({slot - 1, lua_gettop(L)});
     }
   }
-  if (armies.size() > armyNames.size()) return fail("StartSpots");
+  if (!coop && armies.size() > armyNames.size()) return fail("StartSpots");
   if (armies.empty()) {  // nobody: one army named 'default'
     lua_newtable(L);
     lua_pushstring(L, "PlayerName");

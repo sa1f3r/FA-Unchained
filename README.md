@@ -218,7 +218,8 @@ window says FA Remastered too). To uninstall, delete the game folder and that on
 | FAF's AIs and M28 | **Campaign**: an operation can't be saved yet, and none has been played to its end in a check |
 | Mods from the FAF vault, UI and gameplay, also precompiled ones (v1.0.2)* | Lobby option *Prebuilt units* does nothing |
 | Replays of your own games | A few effects (teleport and the like) look different: three emitter functions are missing |
-| The campaign's six operations, from FA-Unchained's own menu ([not the FAF client](#faq)) | |
+| The campaign's six operations, from FA-Unchained's own menu ([not the FAF client](#faq)) | **LAN and co-op** (v1.1.0, a test build): checked with two programs on one PC, not yet on two PCs or with 3-4 players |
+| Local network games, and the campaign in co-op for up to 4 (v1.1.0, [pre-release](https://github.com/sa1f3r/FA-Unchained/releases)) | |
 | FAF 3841, the current version (checked) | Precompiled shaders cover Direct3D 12 only; switching to Vulkan compiles them once, for a few minutes |
 | | FAF's standard AI sometimes logs an error at `aiutilities.lua(3526)` and one engineer drops a building. The cause is not proven yet |
 
@@ -230,8 +231,11 @@ scripts call that are still stubs are listed in [`unchained/results/engine-stubs
 <details>
 <summary><b>Can I play online on FAF with it?</b></summary>
 
-No. The FAF client starts its own game executable and talks to FAF's servers; this engine is separate and has no
-multiplayer. For online games use FAF as usual. The two live side by side happily.
+No. The FAF client starts its own game executable and talks to FAF's servers; this engine is separate and
+cannot join them. For online games use FAF as usual. The two live side by side happily.
+
+From v1.1.0 it has games of its own on a local network: **Multiplayer LAN** in its main menu, with everybody on the
+same FA-Unchained version. One against one, together against AIs, or the campaign's operations in co-op.
 </details>
 
 <details>

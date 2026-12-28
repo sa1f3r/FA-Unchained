@@ -38,7 +38,10 @@ constexpr uint32_t kProtocolVersion = 2;
 constexpr int64_t kHandshakeRepeat = 1000000, kTimeout = 10000000, kKeepAliveEvery = 2000000;
 constexpr int64_t kAckDelay = 25000, kSendDelay = 25000;
 constexpr double kMinResendMs = 100, kMaxResendMs = 1000, kResendPingMultiplier = 1.0, kResendBiasMs = 25;
-constexpr double kMaxSendRate = 2048, kMaxBacklog = 2048;  // bytes per second, bytes
+// (The original's are 2048 and 2048, a modem's: one order to 200 units is nearly 1 KB, so a big army's orders queued up
+// behind it and every player's beats waited. Ours, FA-Unchained: a local network's or a home line's. The rate is the
+// sender's own business, nothing on the wire tells it.)
+constexpr double kMaxSendRate = 262144, kMaxBacklog = 32768;  // bytes per second, bytes
 constexpr int kWindow = 32, kHistory = 128, kPingSamples = 24;
 // net_CompressionMethod: the original's default is 1 (deflate our sends). Ours sends 0 (none, a setting the original
 // has too) until the repository's zlib has its deflate half (third_party/zlib holds only inflate's files); what a

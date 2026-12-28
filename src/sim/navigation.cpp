@@ -227,6 +227,7 @@ void PathGrid::TerrainChanged(int vx0, int vz0, int vx1, int vz1) {
   // an origin (x, z) covers the vertices [x, x + sizeX] x [z, z + sizeZ]
   Rect r{std::max(0, vx0 - sizeX), std::max(0, vz0 - sizeZ), std::min(w_ - 1, vx1), std::min(h_ - 1, vz1)};
   if (r.x0 > r.x1 || r.z0 > r.z1) return;
+  ++version;
   // merged with a pending rect it overlaps or touches when their bounding box holds no more origins than the two
   // together (so a run of calls never takes more than the calls one by one; the box's extra origins, if any, take
   // caps that are already theirs, as caps depend on the map alone)
@@ -356,6 +357,7 @@ uint8_t Navigation::CellCaps(const NamedFootprint& fp, int x, int z, bool caller
 }
 
 void PathGrid::Block(int x0, int z0, int x1, int z1, int delta, uint8_t occ) {
+  ++version;
   // origins o with [o, o+size) overlapping [x0, x1)
   int ox0 = std::max(0, x0 - sizeX + 1), oz0 = std::max(0, z0 - sizeZ + 1);
   int ox1 = std::min(w_ - 1, x1 - 1), oz1 = std::min(h_ - 1, z1 - 1);
@@ -506,6 +508,83 @@ bool LineOfSightP(const P& pass, int x0, int z0, int x1, int z1) {
 
 }  // namespace
 
+// The structures a unit with its footprint's origin at (ox, oz) stands in (FindPath, Reaches).
+std::vector<OccupiedRect> Navigation::Escapes(const PathGrid& g, float x, float z) const {
+  std::vector<OccupiedRect> escape;
+  const int ox = static_cast<int>(std::nearbyint(x)), oz = static_cast<int>(std::nearbyint(z));
+  if (g.Blocked(ox, oz))
+    for (const auto& r : structures_)
+      if (r.x0 < ox + g.sizeX && ox < r.x1 && r.z0 < oz + g.sizeZ && oz < r.z1) escape.push_back(r);
+  return escape;
+}
+
+bool Navigation::PassEscaping(const PathGrid& g, const std::vector<OccupiedRect>& escape, int x, int z) const {
+  if (g.Passable(x, z)) return true;
+  if (escape.empty() || !g.Caps(x, z)) return false;
+  // every held cell under the footprint must belong to one of the structures the unit stands in
+  for (int cz = std::max(0, z); cz < std::min(map_->height(), z + g.sizeZ); ++cz)
+    for (int cx = std::max(0, x); cx < std::min(map_->width(), x + g.sizeX); ++cx) {
+      const size_t i = static_cast<size_t>(cz) * map_->width() + cx;
+      if (!occ_[i] && !occWater_[i]) continue;
+      bool mine = false;
+      for (const auto& r : escape) mine = mine || (r.x0 <= cx && cx < r.x1 && r.z0 <= cz && cz < r.z1);
+      if (!mine) return false;
+    }
+  return true;
+}
+
+int Navigation::Reaches(const NamedFootprint& fp, const Vec3& from, const Vec3& to, bool mark) {
+  const PathGrid* g = Grid(fp);
+  if (!g) return -1;
+  const float hx = fp.sizeX * 0.5f, hz = fp.sizeZ * 0.5f;
+  auto cell = [](float v, float half) { return static_cast<int>(std::nearbyint(v - half)); };
+  const int W = g->width(), H = g->height();
+  const int sx = std::clamp(cell(from.x, hx), 0, W - 1), sz = std::clamp(cell(from.z, hz), 0, H - 1);
+  const int tx = cell(to.x, hx), tz = cell(to.z, hz);  // (the goal's own cell, CanPath's test at the end)
+  const int gx = std::clamp(tx, 0, W - 1), gz = std::clamp(tz, 0, H - 1);
+  if (sx == gx && sz == gz) return 1;
+  // Outside the map, or a cell that cannot be stood on: FindPath goes to another cell, never this one.
+  if (gx != tx || gz != tz) return 0;
+  const std::vector<OccupiedRect> escape = Escapes(*g, from.x - hx, from.z - hz);
+  if (!PassEscaping(*g, escape, gx, gz)) return 0;
+  std::vector<uint32_t> inside;
+  for (const auto& e : escape) inside.push_back(e.entity);
+  PathGrid::Reach& r = g->reach;
+  const int start = sz * W + sx;
+  const bool holds = r.at == g->version &&
+                     ((r.start == start && r.inside == inside) || (escape.empty() && r.startStands && r.cells[static_cast<size_t>(start)] && g->Passable(sx, sz)));
+  if (!holds) {
+    if (!mark) return -1;
+    r.cells.assign(static_cast<size_t>(W) * H, 0);
+    r.at = g->version, r.start = start, r.startStands = escape.empty() && g->Passable(sx, sz), r.inside = inside;
+    r.cells[static_cast<size_t>(start)] = 1;
+    std::vector<int> todo{start};
+    static const int DX[8] = {1, -1, 0, 0, 1, 1, -1, -1};
+    static const int DZ[8] = {0, 0, 1, -1, 1, -1, 1, -1};
+    while (!todo.empty()) {
+      const int i = todo.back();
+      todo.pop_back();
+      const int x = i % W, z = i / W;
+      bool open[4];
+      for (int k = 0; k < 8; ++k) {
+        const int nx = x + DX[k], nz = z + DZ[k];
+        // (no corner cutting: both cells beside a diagonal step must be free)
+        if (k >= 4 && !(open[DX[k] > 0 ? 0 : 1] && open[DZ[k] > 0 ? 2 : 3])) continue;
+        const bool free = PassEscaping(*g, escape, nx, nz);
+        if (k < 4) open[k] = free;
+        if (!free) continue;
+        uint8_t& seen = r.cells[static_cast<size_t>(nz) * W + nx];
+        if (seen) continue;
+        seen = 1;
+        todo.push_back(nz * W + nx);
+      }
+    }
+  }
+  // (Where more than kMaxExpand cells can be walked to, FindPath may give up on a goal that can be reached and say no;
+  // the marks say yes. The cap is our search's own guard, not the original's.)
+  return r.cells[static_cast<size_t>(gz) * W + gx] ? 1 : 0;
+}
+
 bool Navigation::FindPath(const NamedFootprint& fp, const Vec3& from, const Vec3& to, std::vector<Vec3>* out) {
   MOHO_ZONE("FindPath (grid)");
   out->clear();
@@ -521,27 +600,8 @@ bool Navigation::FindPath(const NamedFootprint& fp, const Vec3& from, const Vec3
   }
   // A unit standing inside a structure (a factory's product, a unit a structure was built over)
   // may move through that structure's cells to get out.
-  std::vector<OccupiedRect> escape;
-  {
-    int ox = static_cast<int>(std::nearbyint(from.x - hx)), oz = static_cast<int>(std::nearbyint(from.z - hz));
-    if (g->Blocked(ox, oz))
-      for (const auto& r : structures_)
-        if (r.x0 < ox + g->sizeX && ox < r.x1 && r.z0 < oz + g->sizeZ && oz < r.z1) escape.push_back(r);
-  }
-  auto pass = [&](int x, int z) -> bool {
-    if (g->Passable(x, z)) return true;
-    if (escape.empty() || !g->Caps(x, z)) return false;
-    // every held cell under the footprint must belong to one of the structures the unit stands in
-    for (int cz = std::max(0, z); cz < std::min(map_->height(), z + g->sizeZ); ++cz)
-      for (int cx = std::max(0, x); cx < std::min(map_->width(), x + g->sizeX); ++cx) {
-        const size_t i = static_cast<size_t>(cz) * map_->width() + cx;
-        if (!occ_[i] && !occWater_[i]) continue;
-        bool mine = false;
-        for (const auto& r : escape) mine = mine || (r.x0 <= cx && cx < r.x1 && r.z0 <= cz && cz < r.z1);
-        if (!mine) return false;
-      }
-    return true;
-  };
+  const std::vector<OccupiedRect> escape = Escapes(*g, from.x - hx, from.z - hz);
+  auto pass = [&](int x, int z) -> bool { return PassEscaping(*g, escape, x, z); };
   ++searches;
   lastWork = 1;
   int sx, sz, gx, gz;

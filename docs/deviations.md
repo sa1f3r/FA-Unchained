@@ -466,3 +466,23 @@ blueprint numbers of the unit (read as its size; the fields were not looked up),
 steers and climbs more slowly. The FAF exe has the function's first three bytes replaced by `fld1; ret`, so
 the factor is 1 whatever the cargo. Our recordings come from the FAF exe, so ours is 1 too. If the stock
 behaviour is ever wanted it is one function (the cached value sits at unit+0x564).
+
+## FA-Unchained: a campaign operation for several players
+
+The lobby's map list has the six operations of Forged Alliance (`ui/data/hook/lua/ui/maputil.lua`). Launched from there,
+an operation's configuration is made by `ui/data/hook/lua/ui/lobby/lobbyComm.lua`: the map's own armies keep their
+numbers, and each player after the first has an army of his own after them ("Player2" .. "Player4"), with
+`Options.RemasterCoop = 'on'`. The scripts' part is in `data/fixes/hook/lua` (`simInit.lua`, `sim/ScenarioUtilities.lua`,
+`scenariotriggers.lua`, `ScenarioFramework.lua`) and does nothing without that option: the partners have army 1's
+alliances and build restrictions, a commander beside the player's, and what an operation counts for its player is
+counted over all of them. A commander lost, anyone's, is the operation lost. Test: `ui/tests/coop_campaign.lua`.
+
+## FA-Unchained: Unit:CanPathTo answered from marked cells
+
+`Navigation::Reaches` marks the cells that can be walked to once and answers later questions from them until the grid
+changes; `MOHO64_CHECK_REACH=1` asks the search as well and logs a difference. One answer can differ: where more than
+400,000 cells can be walked to, the search could give up on a goal that can be reached.
+
+## FA-Unchained: the UDP connector's send rate
+
+256 KB a second with a backlog of 32 KB, for the original's 2 KB and 2 KB (`ui/net/connector_udp.cpp`).

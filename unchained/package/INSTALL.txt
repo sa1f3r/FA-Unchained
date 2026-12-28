@@ -60,7 +60,7 @@ IMPORTANT: FAF HAS TWO DIFFERENT FOLDERS. Do not mix them up:
 
 4. INSTALL
 ----------
-1) Unzip FA-Unchained-v1.0.3-win64.zip anywhere, for example to D:\Games\FA-Unchained.
+1) Unzip FA-Unchained-v1.1.0-win64.zip anywhere, for example to D:\Games\FA-Unchained.
    The path may have spaces and non-Latin letters. Leave the Steam game and FAF folders alone.
 2) install.cfg usually needs no change. Only if C:\ProgramData\FAForever has no bin\init_faf.lua (the FAF client's
    data folder was moved), open install.cfg in Notepad and write the folder that holds bin\init_faf.lua, with
@@ -98,6 +98,14 @@ build has none: the path is set in install.cfg.)
     Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\mods
   Install mods through the FAF client (Vault -> Mods -> Install) or unzip them into that folder by hand.
   Tick them in the lobby as usual.
+- Co-op and battles on a local network: main menu -> Multiplayer LAN, here in FA Unchained (not in the FAF client).
+  * Every player needs the same FA Unchained version and the same mods.
+  * One player makes the game, the others join. Everyone ticks Ready, the host too.
+  * The campaign together (up to 4 players): pick Campaign 1 .. Campaign 6 in the map list, with its Campaign
+    Difficulty. Each player has a commander, a base and an economy of his own, all allied. If any player's commander
+    dies, the operation is lost. Mods are off in the campaign.
+  * One against one, or together against AIs: any map; teams and AIs are chosen in the lobby.
+  * If the other player does not see the game, allow FA Unchained in the Windows firewall for private networks.
 - Campaign: Main menu -> Campaign, here in FA Unchained. NOT the FAF client's Coop tab and not Steam: both start
   the old exe, and you get the plain FAF game, without this engine. Here the six Forged Alliance operations play.
   What to expect:
@@ -142,6 +150,7 @@ Does not work, or not checked:
   - Saving in the middle of a game: the engine's save function is not written yet. Replays work.
   - The lobby option Prebuilt units (a starting base) does nothing.
   - Some effects (teleport and the like) look different: three emitter functions are not written.
+  - Co-op and LAN games were checked with two programs on one PC, not yet on two PCs, nor with 3 or 4 players.
   - Online play through FAF, and the FAF client's Coop tab: the FAF client starts its own old exe; this engine is
     separate.
   - The campaign played to an operation's end: not checked yet. Saving it: see Saving above.

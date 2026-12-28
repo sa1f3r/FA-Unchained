@@ -3204,14 +3204,39 @@ int l_GetCurrentMoveLocation(lua_State* L) {
 bool CanPath(Sim& sim, Unit* u, const Vec3& to) {
   if (!u->motion.bp || !u->motion.bp->mobile()) return false;
   if (u->motion.bp->motionType == kMotionAir) return true;
-  std::vector<Vec3> path;
   const NamedFootprint& f = UnitFootprint(u);  // (Unit:CanPathTo 0x6cba42: Entity::GetFootprint)
-  if (!sim.navigation().FindPath(f, u->position, to, &path) || path.empty()) return false;
-  // reachable only if the path ends in the goal's cell
-  int gx, gz, ex, ez;
-  GoalCell(f, to.x, to.z, &gx, &gz);
-  GoalCell(f, path.back().x, path.back().z, &ex, &ez);
-  return gx == ex && gz == ez;
+  Navigation& nav = sim.navigation();
+  auto searched = [&] {
+    std::vector<Vec3> path;
+    if (!nav.FindPath(f, u->position, to, &path) || path.empty()) return false;
+    // reachable only if the path ends in the goal's cell
+    int gx, gz, ex, ez;
+    GoalCell(f, to.x, to.z, &gx, &gz);
+    GoalCell(f, path.back().x, path.back().z, &ex, &ez);
+    return gx == ex && gz == ez;
+  };
+  // FA-Unchained: the cells marked by an earlier question answer this one (Navigation::Reaches); a question whose
+  // search was a long one marks them for the next.
+  const int known = nav.Reaches(f, u->position, to, false);
+  // MOHO64_CHECK_REACH=1: every such answer beside the search's own; a difference is an error in the log
+  static const bool check = getenv("MOHO64_CHECK_REACH") != nullptr;
+  if (known >= 0 && !check) return known != 0;
+  const uint64_t before = nav.expanded;
+  const bool result = searched();
+  if (known >= 0) {
+    static uint64_t asked = 0, wrong = 0;
+    ++asked;
+    if ((known != 0) != result) {
+      ++wrong;
+      Logf(LogLevel::Error, "reach check: unit %u to (%.2f, %.2f): marked %d, searched %d", u->id, to.x, to.z, known, result);
+    }
+    if (asked % 100 == 0) Logf(LogLevel::Info, "reach check: %llu answers beside the search, %llu different",
+                               static_cast<unsigned long long>(asked), static_cast<unsigned long long>(wrong));
+  } else if (nav.expanded - before > 20000) {
+    const int marked = nav.Reaches(f, u->position, to, true);
+    if (marked >= 0 && !check) return marked != 0;  // (as every later question of it is answered)
+  }
+  return result;
 }
 
 int l_CanPathTo(lua_State* L) {

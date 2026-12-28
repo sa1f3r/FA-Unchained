@@ -130,6 +130,18 @@ class PathGrid {
   const NamedFootprint& footprint() const { return fp_; }  // the footprint it was made from
   int sizeX = 1, sizeZ = 1;
   bool ignoreStructures = false;  // the footprint's IgnoreStructures flag (Flags & 1)
+  // Counts every change of what Passable answers (Navigation::Reaches keeps its marked cells while it stands).
+  uint64_t version = 1;
+  // The cells that can be walked to from one start cell, by FindPath's steps (Navigation::Reaches). at: the grid's
+  // version they were marked at; 0: none.
+  struct Reach {
+    uint64_t at = 0;
+    int start = -1;
+    bool startStands = false;  // the start cell itself is passable: every marked cell then has the same marks
+    std::vector<uint32_t> inside;  // the structures the unit stood in (it may walk out through them)
+    std::vector<uint8_t> cells;
+  };
+  mutable Reach reach;
 
  private:
   int w_ = 0, h_ = 0;
@@ -194,6 +206,12 @@ class Navigation {
   // Waypoints from `from` to `to` (world positions; the footprint's centre). The last waypoint is
   // `to`, or the nearest reachable cell to it. Returns false when no path exists at all.
   bool FindPath(const NamedFootprint& fp, const Vec3& from, const Vec3& to, std::vector<Vec3>* out);
+  // FA-Unchained: whether FindPath would reach the goal's own cell, for CanPathTo: 1 yes, 0 no, -1 not known here (ask
+  // FindPath). A goal that cannot be reached costs FindPath every cell that can (6 to 20 ms on a big map), and FAF's
+  // campaign AI asks for a whole map's points in one beat (BaseManagerPlatoonThreads.lua GetScoutingPath, every 35 s:
+  // X1CA_004 stood still for 6 to 9 s each time). The cells that can be walked to are marked once, by the same steps,
+  // and answer every goal until the grid changes. mark: mark them now when they are not (else -1 then).
+  int Reaches(const NamedFootprint& fp, const Vec3& from, const Vec3& to, bool mark);
   // Structures: their footprints block movement (and building) until they are gone. fpCaps: the footprint's
   // OccupancyCaps, which pick the occupancy grids (OccLayersOf); none: nothing is held.
   // The original's COGrid keeps one BIT per cell and layer (BitArray2D at ogrid+0x38 land / +0x48 water): occupying
@@ -245,6 +263,8 @@ class Navigation {
   std::vector<uint8_t> occWater_;  // water grid
   std::vector<uint64_t> occBandStamp_;  // (OccBandStamp)
   uint64_t occStamp_ = 0;
+  std::vector<OccupiedRect> Escapes(const PathGrid& g, float x, float z) const;
+  bool PassEscaping(const PathGrid& g, const std::vector<OccupiedRect>& escape, int x, int z) const;
   // Set (on) or clear the bits of [x0, x1) x [z0, z1) in the grids `occ`; each origin's count of held cells in its
   // footprint (PathGrid::blocked_) follows every bit that changes.
   void SetCells(int x0, int z0, int x1, int z1, uint8_t occ, bool on);
